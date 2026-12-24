@@ -1,0 +1,229 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Millions of Americans Hit the Road for the Holidays",
+ "titleZh": "數千萬美國人假期開車出遊",
+ "source": {
+  "name": "Carrier Management",
+  "url": "https://carriermanagement.com/news/2026/12/22/294964.htm",
+  "date": "2026-12-22"
+ },
+ "paragraphs": [
+  {
+   "en": "The end of the year is a busy time for travel in the United States. A travel group called AAA thinks that more than 121 million Americans will take a trip this holiday season.",
+   "zh": "年底是美國的旅遊旺季。旅遊組織 AAA 預估，這個假期將有超過 1.21 億名美國人出遊。"
+  },
+  {
+   "en": "The group counts trips of 50 miles or more from December 23 to January 3. The number is a little lower than last year, but it is still very high.",
+   "zh": "該組織計算的是 12 月 23 日到 1 月 3 日之間、50 英里以上的旅程。今年的數字比去年略低，但仍然非常高。"
+  },
+  {
+   "en": "Most people will drive. Almost 90 percent of the travelers will go by car. About 8 million people will fly inside the country. More people will also travel by bus, train, or ship this year.",
+   "zh": "大多數人會開車，將近九成的旅客會自行開車前往。大約 800 萬人會搭國內線班機。今年搭巴士、火車或郵輪的人也會增加。"
+  },
+  {
+   "en": "Roads in big cities will be crowded. In some places, a trip may take twice as long as usual. Drivers should leave in the morning, because the afternoon is often the worst time.",
+   "zh": "大城市的道路會很擁擠，有些地方的車程可能是平常的兩倍。駕駛人最好早上出發，因為下午通常是最塞的時候。"
+  },
+  {
+   "en": "Do you want a quiet road? Try Christmas Day or New Year's Day. Traffic should be light then.",
+   "zh": "想要道路順暢嗎？可以試試聖誕節當天或元旦，那時車流量應該不大。"
+  }
+ ],
+ "cloze": "Notice to passengers\nThe 3:00 p.m. bus to the airport is full. We have added (5) bus at 3:30 p.m. Tickets are the same price. We are sorry (6) the change.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The morning train is ____ than the afternoon train.",
+   "options": [
+    "quiet",
+    "quieter",
+    "quietest",
+    "quietly"
+   ],
+   "answer": 1,
+   "explain": "句中有 than，要用比較級 quieter。",
+   "notes": [
+    "quiet 是原級，不能配 than。",
+    "quieter 是比較級，正確。",
+    "quietest 是最高級。",
+    "quietly 是副詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Many people travel ____ car during the holidays.",
+   "options": [
+    "with",
+    "on",
+    "by",
+    "at"
+   ],
+   "answer": 2,
+   "explain": "表示交通方式用 by 加交通工具，中間不加冠詞。",
+   "notes": [
+    "with 不用來表示交通方式。",
+    "on 會用在 on a bus 等說法。",
+    "by car 是「開車」，正確。",
+    "at 接地點或時間點。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The roads were ____, so we arrived late.",
+   "options": [
+    "crowded",
+    "light",
+    "free",
+    "empty"
+   ],
+   "answer": 0,
+   "explain": "遲到的原因是道路擁擠，所以選 crowded。",
+   "notes": [
+    "crowded 是「擁擠的」，正確。",
+    "light 指車流量少，不會造成遲到。",
+    "free 是「免費的、暢通的」，語意不合。",
+    "empty 是「空的」，語意不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Each passenger ____ show a ticket before the trip.",
+   "options": [
+    "are",
+    "have",
+    "being",
+    "must"
+   ],
+   "answer": 3,
+   "explain": "空格後是原形動詞 show，需要助動詞 must（必須）。",
+   "notes": [
+    "are 後面不能直接接原形動詞。",
+    "主詞是單數，而且需要說 has to。",
+    "being 不能當主要動詞。",
+    "must 接原形動詞，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "other",
+    "others",
+    "another",
+    "each other"
+   ],
+   "answer": 2,
+   "explain": "another 接單數可數名詞，表示「再一個」。",
+   "notes": [
+    "other 後面通常接複數名詞。",
+    "others 是代名詞，後面不接名詞。",
+    "another bus 是「另一班巴士」，正確。",
+    "each other 是「彼此」。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "for",
+    "to",
+    "by",
+    "in"
+   ],
+   "answer": 0,
+   "explain": "be sorry for 加名詞，表示「為……感到抱歉」。",
+   "notes": [
+    "sorry for the change 正確。",
+    "sorry to 後面接動詞。",
+    "by 不和 sorry 搭配。",
+    "in 不和 sorry 搭配。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How will most people travel?",
+   "options": [
+    "By plane",
+    "By train",
+    "By ship",
+    "By car"
+   ],
+   "answer": 3,
+   "explain": "第三段說將近九成的旅客會開車。",
+   "notes": [
+    "搭飛機的約 800 萬人，不是多數。",
+    "搭火車的人增加，但不是多數。",
+    "搭船的人增加，但不是多數。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the number of travelers this year?",
+   "options": [
+    "It is much higher than last year.",
+    "It is a little lower than last year.",
+    "It is the lowest ever.",
+    "It is not known."
+   ],
+   "answer": 1,
+   "explain": "第二段說 a little lower than last year, but it is still very high。",
+   "notes": [
+    "今年是略低，不是高很多。",
+    "和第二段一致，正確。",
+    "數字仍然很高，不是最低。",
+    "文章給了預估數字。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When should drivers leave?",
+   "options": [
+    "In the morning",
+    "In the afternoon",
+    "At night",
+    "At any time"
+   ],
+   "answer": 0,
+   "explain": "第四段建議早上出發，因為下午通常最塞。",
+   "notes": [
+    "和第四段一致，正確。",
+    "下午通常是最糟的時間。",
+    "文章沒有提到晚上。",
+    "文章明確建議了時段。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the article say about New Year's Day?",
+   "options": [
+    "All roads will be closed.",
+    "Tickets will be free.",
+    "Traffic should be light.",
+    "It will be the busiest day."
+   ],
+   "answer": 2,
+   "explain": "最後一段說聖誕節和元旦的車流量應該不大。",
+   "notes": [
+    "文章沒有說道路封閉。",
+    "文章沒有提到免費票。",
+    "和最後一段一致，正確。",
+    "正好相反。"
+   ]
+  }
+ ],
+ "senses": {
+  "then": "那時",
+  "hit": "上路（hit the road）",
+  "time": "時期、時間",
+  "state": "州（the United States 美國）",
+  "call": "稱為",
+  "count": "計算",
+  "last": "上一個的",
+  "drive": "開車",
+  "train": "火車",
+  "place": "地方",
+  "light": "（車流）少的"
+ }
+}

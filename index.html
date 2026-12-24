@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>En Learn｜每日英文新聞</title>
+<meta name="description" content="每天 9 篇分級英文新聞，附中文翻譯、多益式測驗與單字本。">
+<meta name="theme-color" content="#f3f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121715" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23ffe45c'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%2316201d'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  // 在畫面出現前先套用深淺色與字級，避免閃爍。
+  try {
+    const p = JSON.parse(localStorage.getItem('enlearn.prefs') || '{}');
+    if (p.theme) document.documentElement.dataset.theme = p.theme;
+    if (p.size) document.documentElement.dataset.size = p.size;
+  } catch {}
+</script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" id="skip">跳到內容</a>
+<header class="bar">
+  <a class="brand" href="#/" lang="en">En Learn</a>
+  <nav aria-label="主選單">
+    <a href="#/archive" data-nav="archive">歷史文章</a>
+    <a href="#/words" data-nav="words">單字本<span id="word-count" class="count" hidden></span></a>
+    <button type="button" id="theme" class="icon-btn" aria-label="切換深色模式"></button>
+    <button type="button" id="account" class="text-btn" hidden></button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><p class="state">載入中…</p></main>
+<footer class="foot">
+  <p>文章由 AI 依據真實新聞改寫，可能有錯，請以各篇附上的原始報導為準。測驗為模擬練習，並非多益官方試題。</p>
+</footer>
+<section id="popup" class="popup" role="dialog" aria-label="單字解析" tabindex="-1" hidden></section>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

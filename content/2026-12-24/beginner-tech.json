@@ -1,0 +1,231 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "Old Forests Become Homes for Fish",
+ "titleZh": "古老森林變成魚的家",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+  "date": "2026-12-22"
+ },
+ "paragraphs": [
+  {
+   "en": "Long ago, forests grew along the coast of Mozambique in Africa. Then the sea rose and covered them. Today, those old forests are full of fish.",
+   "zh": "很久以前，非洲莫三比克的海岸邊長著森林。後來海平面上升，淹沒了它們。如今，那些古老森林裡滿是魚群。"
+  },
+  {
+   "en": "Scientists studied three of these places under the water. The ground there is made of peat, a dark soil that forms from dead plants. The peat is between 300 and 5,000 years old.",
+   "zh": "科學家研究了其中三處水下地點。那裡的地面由泥炭構成，這是一種由死去植物形成的深色土壤。這些泥炭的年齡在 300 到 5,000 年之間。"
+  },
+  {
+   "en": "The team also visited a coral reef near the old forests. The peat has no living coral, but it has many of the same kinds of fish. Each place had 26 to 36 kinds of small fish.",
+   "zh": "研究團隊也造訪了古老森林附近的一處珊瑚礁。泥炭上沒有活珊瑚，卻有許多相同種類的魚。每個地點都有 26 到 36 種小型魚類。"
+  },
+  {
+   "en": "Young fish live there, and sea plants grow on top of the peat. But storms and moving sand can break or cover these homes.",
+   "zh": "幼魚住在那裡，海洋植物則長在泥炭上面。不過，暴風雨和流動的沙子可能會破壞或掩蓋這些棲地。"
+  },
+  {
+   "en": "There may be more places like this in other parts of the world, but most of them are not on any map yet. Scientists still have a lot to learn about them.",
+   "zh": "世界其他地區可能還有更多類似的地方，但大多數都還沒有出現在地圖上。關於它們，科學家還有很多要了解。"
+  }
+ ],
+ "cloze": "Dear visitors,\nThe boat to the reef will (5) at 9:00 a.m. Please arrive ten minutes early. The water can be cold, (6) we suggest that you bring a warm jacket.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The science team ____ the reef three times last month.",
+   "options": [
+    "visit",
+    "visits",
+    "visiting",
+    "visited"
+   ],
+   "answer": 3,
+   "explain": "last month 表示過去，動詞用過去式 visited。",
+   "notes": [
+    "visit 是原形，時態不對。",
+    "visits 是現在式。",
+    "visiting 不能單獨當主要動詞。",
+    "visited 是過去式，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "There are many ____ of fish in this part of the sea.",
+   "options": [
+    "kinds",
+    "kind",
+    "kindly",
+    "kindness"
+   ],
+   "answer": 0,
+   "explain": "many 後面接複數名詞，many kinds of 是「許多種類的」。",
+   "notes": [
+    "kinds 是複數名詞，正確。",
+    "kind 是單數，不能配 many。",
+    "kindly 是副詞「親切地」。",
+    "kindness 是「善意」，意思不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The visitors were ____ to see so many fish near the coast.",
+   "options": [
+    "surprise",
+    "surprising",
+    "surprised",
+    "surprisingly"
+   ],
+   "answer": 2,
+   "explain": "形容人的感受用過去分詞形容詞 surprised（感到驚訝的）。",
+   "notes": [
+    "surprise 是名詞或動詞原形。",
+    "surprising 形容令人驚訝的事物。",
+    "surprised 形容人的感受，正確。",
+    "surprisingly 是副詞，不能接在 were 後當補語。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The old map is ____ the table, next to the lamp.",
+   "options": [
+    "on",
+    "into",
+    "during",
+    "from"
+   ],
+   "answer": 0,
+   "explain": "表示東西在桌面上，用介系詞 on。",
+   "notes": [
+    "on the table 表示在桌上，正確。",
+    "into 表示進入的動作。",
+    "during 接一段時間。",
+    "from 表示來源。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "leaves",
+    "leave",
+    "leaving",
+    "left"
+   ],
+   "answer": 1,
+   "explain": "will 後面接原形動詞 leave（出發）。",
+   "notes": [
+    "leaves 是第三人稱單數形。",
+    "leave 是原形，正確。",
+    "leaving 前面需要 be 動詞。",
+    "left 是過去式。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "because",
+    "but",
+    "so",
+    "or"
+   ],
+   "answer": 2,
+   "explain": "水可能很冷是原因，建議帶外套是結果，用 so 連接。",
+   "notes": [
+    "because 後面接原因，這裡是結果。",
+    "but 表示轉折，語意不合。",
+    "so 表示結果，正確。",
+    "or 表示選擇，語意不合。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happened to the old forests?",
+   "options": [
+    "People cut them down.",
+    "Fire burned them.",
+    "The sea covered them.",
+    "They moved to a new place."
+   ],
+   "answer": 2,
+   "explain": "第一段說 the sea rose and covered them。",
+   "notes": [
+    "文章沒有提到砍樹。",
+    "文章沒有提到火災。",
+    "和第一段一致，正確。",
+    "森林不會移動，文章也沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is peat made from?",
+   "options": [
+    "Dead plants",
+    "Living coral",
+    "Small fish",
+    "White sand"
+   ],
+   "answer": 0,
+   "explain": "第二段說泥炭是由死去的植物形成的深色土壤。",
+   "notes": [
+    "和第二段一致，正確。",
+    "泥炭上沒有活珊瑚。",
+    "魚住在那裡，但不是泥炭的成分。",
+    "沙子會掩蓋泥炭，不是它的成分。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the scientists find on the peat?",
+   "options": [
+    "Very cold water",
+    "Many of the same fish as on the reef",
+    "Coral that was 5,000 years old",
+    "No fish at all"
+   ],
+   "answer": 1,
+   "explain": "第三段說泥炭上沒有活珊瑚，卻有許多和珊瑚礁相同種類的魚。",
+   "notes": [
+    "文章沒有提到水溫很低。",
+    "和第三段一致，正確。",
+    "5,000 年是泥炭的年齡，不是珊瑚。",
+    "他們找到了很多魚。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the article say about other places like this?",
+   "options": [
+    "They are only in Africa.",
+    "They have no fish.",
+    "They are not safe to visit.",
+    "Most of them are not on a map yet."
+   ],
+   "answer": 3,
+   "explain": "最後一段說，世界其他地區可能還有類似的地方，但大多還沒有出現在地圖上。",
+   "notes": [
+    "文章說世界其他地區可能也有。",
+    "文章沒有這樣說。",
+    "文章沒有提到參觀是否安全。",
+    "和最後一段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "then": "然後",
+  "there": "那裡；有（there may be）",
+  "cover": "覆蓋、淹沒",
+  "full": "充滿（be full of）",
+  "study": "研究",
+  "place": "地方",
+  "ground": "地面",
+  "form": "形成",
+  "plant": "植物",
+  "kind": "種類",
+  "break": "破壞",
+  "part": "地區、部分",
+  "top": "頂端、上面"
+ }
+}

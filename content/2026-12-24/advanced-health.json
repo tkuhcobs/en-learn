@@ -1,0 +1,247 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "Can a Photograph Reveal Which Emergency Patients Are at Greatest Risk?",
+ "titleZh": "一張照片，能看出哪些急診病人風險最高嗎？",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+  "date": "2026-12-19"
+ },
+ "paragraphs": [
+  {
+   "en": "Experienced nurses often say they can sense that a patient is seriously ill before any test results arrive. Researchers at the University of Copenhagen now suggest that a computer may be able to do something similar, using nothing more than a photograph of the patient's face.",
+   "zh": "經驗豐富的護理師常說，在檢查結果出來之前，他們就能感覺到病人病情嚴重。哥本哈根大學的研究人員如今指出，電腦或許也能做到類似的事，而且只需要一張病人的臉部照片。"
+  },
+  {
+   "en": "The team trained an artificial intelligence model on 27,660 images taken when patients arrived at the emergency department of Herlev Hospital in Denmark. The hospital had originally collected the photographs to prevent staff from confusing one patient with another. By linking the images to national health records, the researchers taught the system to estimate the likelihood that a person would die within a day, a week, or a month.",
+   "zh": "研究團隊以 27,660 張照片訓練人工智慧模型，這些照片拍攝於病人抵達丹麥 Herlev 醫院急診部時。醫院當初收集照片，是為了避免工作人員認錯病人。研究人員把影像與全國健康紀錄連結，教系統估計一個人在一天、一週或一個月內死亡的可能性。"
+  },
+  {
+   "en": "According to the study, published in Nature Communications, the model identified patients at risk of early death 34 percent more accurately than the Early Warning Score. That widely used tool combines measurements such as breathing rate, heart rate, blood pressure, and oxygen level. More strikingly, the model flagged a group of patients whom staff had rated as low risk, yet whose risk of death was more than 13 times higher.",
+   "zh": "這項發表於《自然通訊》的研究指出，該模型辨識早期死亡風險病人的準確度，比「早期預警評分」高出 34%。這套廣泛使用的工具結合了呼吸速率、心率、血壓和血氧濃度等數值。更引人注目的是，模型標記出一群被工作人員評為低風險的病人，他們的死亡風險其實高出 13 倍以上。"
+  },
+  {
+   "en": "The system appears to concentrate on the eyes, nose, and mouth, as well as on the color of the skin. Its predictions were associated with conditions including heart disease, diabetes, and chronic kidney disease. Nevertheless, the researchers have not yet determined exactly which features drive its conclusions, a familiar criticism of artificial intelligence in medicine.",
+   "zh": "這套系統似乎著重於眼睛、鼻子、嘴巴，以及膚色。它的預測與心臟病、糖尿病、慢性腎臟病等疾病有關。然而，研究人員尚未確定究竟是哪些特徵促成它的結論，這也是人工智慧用於醫療時常見的批評。"
+  },
+  {
+   "en": "The authors stress that the technology is not ready for everyday use and must first be tested in real clinical settings. They also describe it as a complement to professional judgment rather than a replacement for it. In other words, a doctor or nurse would still make the final decision, with the computer offering a second opinion.",
+   "zh": "作者強調，這項技術還不能用於日常，必須先在真實的臨床環境中測試。他們也表示，它是專業判斷的輔助，而不是取代。換句話說，最後的決定仍由醫師或護理師做出，電腦只是提供第二意見。"
+  },
+  {
+   "en": "Important questions remain. A summary of the research did not discuss whether the model performs equally well for people of different backgrounds, or how patients' privacy would be protected. The issue deserves attention because the lead author has since founded a company that develops similar software. For now, the most valuable instrument at the bedside may still be an attentive nurse.",
+   "zh": "重要的問題仍然存在。研究摘要並未討論模型對不同背景的人是否同樣準確，也沒有說明如何保護病人隱私。這個議題值得關注，因為主要作者後來創立了一家開發類似軟體的公司。就目前而言，病床邊最有價值的工具，或許仍是一位細心的護理師。"
+  }
+ ],
+ "cloze": "To: Emergency department staff\nBeginning on Monday, we will conduct a three-month trial of a new monitoring system. The system is intended to support, not (5), the decisions of our medical team. All staff are required to attend a brief training session. Those who are unable to attend should notify their supervisor (6) so that another session can be arranged.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The new software can ____ patients who need immediate treatment.",
+   "options": [
+    "identity",
+    "identical",
+    "identify",
+    "identification"
+   ],
+   "answer": 2,
+   "explain": "助動詞 can 後面接原形動詞 identify（辨識）。",
+   "notes": [
+    "identity 是名詞「身分」。",
+    "identical 是形容詞「完全相同的」。",
+    "identify 是動詞，正確。",
+    "identification 是名詞「身分證明」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The device is considered a ____ to professional judgment, not a substitute for it.",
+   "options": [
+    "complement",
+    "compliment",
+    "compliant",
+    "complaint"
+   ],
+   "answer": 0,
+   "explain": "complement 是「互補、輔助之物」，和 substitute（替代品）形成對比。",
+   "notes": [
+    "complement 是輔助，正確。",
+    "compliment 拼法相近，但意思是「讚美」。",
+    "compliant 是形容詞「遵守規定的」。",
+    "complaint 是「抱怨」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The results were impressive; ____, further testing is required before the product can be sold.",
+   "options": [
+    "therefore",
+    "moreover",
+    "likewise",
+    "nevertheless"
+   ],
+   "answer": 3,
+   "explain": "前後語意轉折，用 nevertheless（然而、儘管如此）。",
+   "notes": [
+    "therefore 表示結果，語意不合。",
+    "moreover 用來補充，不表示轉折。",
+    "likewise 是「同樣地」。",
+    "nevertheless 表示轉折，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The hospital has not yet ____ which department will receive the equipment first.",
+   "options": [
+    "determination",
+    "determined",
+    "determining",
+    "determine"
+   ],
+   "answer": 1,
+   "explain": "has not yet 後面接過去分詞，構成現在完成式。",
+   "notes": [
+    "determination 是名詞「決心」。",
+    "determined 是過去分詞，正確。",
+    "determining 不能接在 has 後。",
+    "determine 是原形，不能接在 has 後。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "replaces",
+    "replacement",
+    "replace",
+    "replacing"
+   ],
+   "answer": 2,
+   "explain": "support 和 replace 都接在 intended to 之後，以 not 對比，用原形動詞。",
+   "notes": [
+    "replaces 是第三人稱單數形。",
+    "replacement 是名詞，和 support 不對等。",
+    "replace 和 support 對等，正確。",
+    "replacing 是動名詞，不能接在 to 後對等。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best phrase for blank (6).",
+   "options": [
+    "in advance",
+    "in contrast",
+    "in progress",
+    "in place"
+   ],
+   "answer": 0,
+   "explain": "無法參加的人應「事先」通知主管，用 in advance。",
+   "notes": [
+    "in advance 是「事先」，正確。",
+    "in contrast 是「相較之下」。",
+    "in progress 是「進行中」。",
+    "in place 是「就位」。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did the hospital originally take the photographs?",
+   "options": [
+    "To train a computer model",
+    "To avoid confusing patients",
+    "To advertise its services",
+    "To study skin disease"
+   ],
+   "answer": 1,
+   "explain": "第二段說醫院當初收集照片是為了避免工作人員認錯病人。",
+   "notes": [
+    "訓練模型是後來的用途。",
+    "和第二段一致，正確。",
+    "文章沒有提到廣告。",
+    "文章沒有提到研究皮膚病。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the article say about the Early Warning Score?",
+   "options": [
+    "It relies on photographs.",
+    "It was invented by the Copenhagen team.",
+    "It is no longer used in hospitals.",
+    "It uses measurements such as heart rate."
+   ],
+   "answer": 3,
+   "explain": "第三段說這項工具結合呼吸速率、心率、血壓、血氧等數值。",
+   "notes": [
+    "使用照片的是新模型。",
+    "文章沒有說是該團隊發明的。",
+    "文章說它廣泛使用。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "The word “flagged” in paragraph 3 is closest in meaning to",
+   "options": [
+    "marked",
+    "ignored",
+    "treated",
+    "decorated"
+   ],
+   "answer": 0,
+   "explain": "flagged 在這裡是「標記出來以提醒注意」，最接近 marked。",
+   "notes": [
+    "marked 是「標記」，正確。",
+    "ignored 是「忽略」，意思相反。",
+    "treated 是「治療」，模型並沒有治療病人。",
+    "decorated 是「裝飾」。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What can be inferred about the author's opinion of the technology?",
+   "options": [
+    "It should be used in every hospital immediately.",
+    "It has no value for medicine.",
+    "It is promising, but it still raises important questions.",
+    "It will soon make nurses unnecessary."
+   ],
+   "answer": 2,
+   "explain": "文章介紹了亮眼的結果，但最後兩段強調仍需測試，且有公平性與隱私問題。",
+   "notes": [
+    "文章說它還不能用於日常。",
+    "文章肯定它的準確度。",
+    "綜合全文可以推論，正確。",
+    "文章最後強調護理師仍然重要。"
+   ]
+  }
+ ],
+ "senses": {
+  "great": "最大的（greatest）",
+  "train": "訓練",
+  "patient": "病人",
+  "sense": "感覺到",
+  "suggest": "指出、顯示",
+  "face": "臉",
+  "model": "（電腦）模型",
+  "study": "研究",
+  "nature": "自然（Nature Communications 為期刊名《自然通訊》）",
+  "communication": "通訊",
+  "rate": "速率（breathing rate）；評定（had rated）",
+  "flag": "標記（以提醒注意）",
+  "time": "倍（13 times）",
+  "appear": "似乎",
+  "condition": "疾病",
+  "feature": "特徵",
+  "drive": "促成、驅動",
+  "medicine": "醫學",
+  "stress": "強調",
+  "rather": "而不是（rather than）",
+  "second": "第二的（second opinion 第二意見）",
+  "perform": "表現",
+  "issue": "議題",
+  "lead": "主要的（lead author 主要作者）",
+  "instrument": "工具、儀器"
+ }
+}

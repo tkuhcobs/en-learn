@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 每個人只能讀寫自己的那一份資料，其他路徑一律拒絕。
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['words', 'scores'])
+        && request.resource.data.get('words', {}) is map
+        && request.resource.data.get('scores', {}) is map;
+    }
+  }
+}

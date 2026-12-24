@@ -1,0 +1,242 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "US Hospitals Told to Treat Attacks on Staff as Serious Events",
+ "titleZh": "美國醫院須將員工遇襲視為重大事件",
+ "source": {
+  "name": "Becker's Hospital Review",
+  "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/joint-commission-broadens-definition-of-sentinel-events/",
+  "date": "2026-12"
+ },
+ "paragraphs": [
+  {
+   "en": "Hospitals in the United States are being asked to take violence against their workers more seriously. The Joint Commission, an organization that checks the quality of hospitals, has issued new guidance on physical and sexual assaults against staff.",
+   "zh": "美國的醫院被要求更嚴肅看待針對員工的暴力。負責評鑑醫院品質的機構「聯合委員會」（Joint Commission）發布了新指引，處理員工遭受肢體攻擊與性侵害的問題。"
+  },
+  {
+   "en": "Under the guidance, such an assault counts as a “sentinel event,” a term used for the most serious safety problems in health care. This is true even if nobody is injured and no patient is involved. The killing of a staff member is also on the list.",
+   "zh": "根據這份指引，這類攻擊會被列為「警訊事件」，也就是醫療照護中最嚴重的安全問題。即使沒有人受傷、也沒有牽涉病人，仍然適用。員工遭殺害同樣在名單上。"
+  },
+  {
+   "en": "The rules cover full-time, part-time, and contract workers while they are inside the building or on its grounds. Events that happen before a person reports for work, such as at home, are not included. Hospitals are encouraged to report every case, including those in which harm was narrowly avoided.",
+   "zh": "規定涵蓋在院內或院區內的全職、兼職與約聘人員。到班之前發生的事件，例如在家中，則不包括在內。指引鼓勵醫院通報每一起案件，包括險些造成傷害的情況。"
+  },
+  {
+   "en": "The guidance comes as violence remains a daily concern for many nurses. In a study published in November, nearly 88 percent of emergency department nurses said they had experienced violence at work during the previous month.",
+   "zh": "這份指引發布之際，暴力仍是許多護理師每天面對的憂慮。一項 11 月發表的研究中，將近 88% 的急診護理師表示，過去一個月曾在工作時遭遇暴力。"
+  },
+  {
+   "en": "Reviewers will also look at how each workplace protects its employees, for example by using security cameras. The change is part of a wider update to the organization's list of serious events, which takes effect on January 1, 2027. For hospitals, this means that keeping staff safe is no longer separate from keeping patients safe.",
+   "zh": "評鑑人員也會檢視各工作場所如何保護員工，例如是否使用監視攝影機。這項改變是該機構重大事件清單更新的一部分，將於 2027 年 1 月 1 日生效。對醫院而言，這表示保障員工安全與保障病人安全不再是兩回事。"
+  }
+ ],
+ "cloze": "To: All nursing staff\nFrom: Safety Office\nStarting next month, every case of violence must be reported (5) 24 hours, even if no one was hurt. A short online form is now (6) on the staff website. If you have any questions, please contact our office.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "All employees must ____ any safety problem to their manager immediately.",
+   "options": [
+    "report",
+    "reporter",
+    "reporting",
+    "reportedly"
+   ],
+   "answer": 0,
+   "explain": "助動詞 must 後面接原形動詞 report（通報）。",
+   "notes": [
+    "must 後接原形動詞，正確。",
+    "reporter 是名詞「記者」。",
+    "reporting 是動名詞，不能接在 must 後。",
+    "reportedly 是副詞「據報導」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new policy will take ____ on the first day of January.",
+   "options": [
+    "affect",
+    "effective",
+    "effect",
+    "effort"
+   ],
+   "answer": 2,
+   "explain": "take effect 是固定用法，意思是「生效」。",
+   "notes": [
+    "affect 是動詞「影響」。",
+    "effective 是形容詞，take 後面要接名詞。",
+    "take effect 表示生效，正確。",
+    "effort 是「努力」，語意不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Nobody was ____ in the accident, but the equipment was damaged.",
+   "options": [
+    "injury",
+    "injured",
+    "injuring",
+    "injure"
+   ],
+   "answer": 1,
+   "explain": "was 加過去分詞構成被動語態，表示「受傷」。",
+   "notes": [
+    "injury 是名詞「傷害」。",
+    "was injured 是被動語態，正確。",
+    "injuring 表示主動傷害別人，語意不合。",
+    "injure 是原形，不能接在 was 後。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The hospital hired ten nurses last year, ____ three who work part-time.",
+   "options": [
+    "include",
+    "included",
+    "inclusion",
+    "including"
+   ],
+   "answer": 3,
+   "explain": "including 當介系詞，表示「包括」，後面接名詞或代名詞。",
+   "notes": [
+    "句子已有動詞 hired，不能再放原形動詞。",
+    "included 要放在名詞後面才能表示包括在內。",
+    "inclusion 是名詞，不能接受詞。",
+    "including 是介系詞，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "within",
+    "until",
+    "since",
+    "among"
+   ],
+   "answer": 0,
+   "explain": "within 加一段時間，表示「在……之內」。",
+   "notes": [
+    "within 24 hours 是 24 小時內，正確。",
+    "until 接某個時間點，表示直到。",
+    "since 接過去的起點。",
+    "among 表示在一群之中。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "avoidable",
+    "available",
+    "availability",
+    "avoided"
+   ],
+   "answer": 1,
+   "explain": "available 表示「可取得的、可使用的」，用來說明表單已經放在網站上。",
+   "notes": [
+    "avoidable 是「可避免的」。",
+    "available 符合語意，正確。",
+    "availability 是名詞，這裡需要形容詞。",
+    "avoided 是「被避免」，語意不合。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the main purpose of the article?",
+   "options": [
+    "To advertise jobs for nurses",
+    "To explain new guidance about violence against hospital staff",
+    "To describe how to use security cameras",
+    "To compare hospitals in different countries"
+   ],
+   "answer": 1,
+   "explain": "全文說明聯合委員會針對醫院員工遇襲所發布的新指引。",
+   "notes": [
+    "文章沒有徵才內容。",
+    "符合全文主旨，正確。",
+    "攝影機只是其中一個例子。",
+    "文章只談美國的醫院。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "According to the article, when is an assault a sentinel event?",
+   "options": [
+    "Only if a patient is involved",
+    "Only if someone is badly injured",
+    "Only if it happens at night",
+    "Even if nobody is injured"
+   ],
+   "answer": 3,
+   "explain": "第二段指出，即使沒有人受傷、沒有牽涉病人也算。",
+   "notes": [
+    "不需要牽涉病人。",
+    "不需要有人受傷。",
+    "文章沒有提到夜間。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Which case is NOT covered by the rules?",
+   "options": [
+    "An attack on a contract worker in the building",
+    "An attack on a nurse in the emergency department",
+    "An attack on a worker at home before work",
+    "An attack on a part-time worker on the grounds"
+   ],
+   "answer": 2,
+   "explain": "第三段說，到班前在家中等地發生的事件不包括在內。",
+   "notes": [
+    "約聘人員在院內受保障。",
+    "急診護理師在院內受保障。",
+    "上班前在家中不適用，正確。",
+    "兼職人員在院區內受保障。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did nearly 88 percent of emergency nurses say?",
+   "options": [
+    "They had experienced violence in the previous month.",
+    "They wanted more security cameras.",
+    "They planned to leave their jobs.",
+    "They had read the new guidance."
+   ],
+   "answer": 0,
+   "explain": "第四段提到，將近 88% 的急診護理師在過去一個月曾遭遇暴力。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有說護理師要求攝影機。",
+    "文章沒有提到離職。",
+    "研究在指引之前就已發表。"
+   ]
+  }
+ ],
+ "senses": {
+  "keep": "保持",
+  "treat": "視為、看待",
+  "event": "事件",
+  "state": "州（the United States 美國）",
+  "commission": "委員會",
+  "issue": "發布",
+  "physical": "身體的、肢體的",
+  "count": "算作、被視為（count as）",
+  "term": "用語",
+  "care": "照護",
+  "patient": "病人",
+  "cover": "涵蓋",
+  "full": "全部的（full-time 全職的）",
+  "time": "時間（full-time 全職、part-time 兼職）",
+  "part": "部分（part-time 兼職的；part of 的一部分）",
+  "ground": "院區、場地",
+  "report": "報到（report for work）；通報（report every case）",
+  "work": "工作",
+  "study": "研究",
+  "look": "檢視（look at）",
+  "experience": "經歷、遭遇"
+ },
+ "forms": {
+  "experienced": "experience"
+ }
+}

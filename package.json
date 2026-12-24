@@ -1,0 +1,13 @@
+{
+  "name": "en-learn",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "missing": "node scripts/build.mjs --missing",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "cmu-pronouncing-dictionary": "^3.0.0"
+  }
+}

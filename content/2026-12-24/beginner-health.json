@@ -1,0 +1,226 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "Good Sleep May Help Your Brain Stay Young",
+ "titleZh": "睡得好，大腦可能老得慢",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+  "date": "2026-12-20"
+ },
+ "paragraphs": [
+  {
+   "en": "Do you sleep well at night? A new study says your sleep habits may be linked to the health of your brain.",
+   "zh": "你晚上睡得好嗎？一項新研究指出，睡眠習慣可能和大腦健康有關。"
+  },
+  {
+   "en": "Researchers at the University of Arizona studied more than 23,000 middle-aged and older adults. First, the adults answered questions about their sleep. About nine years later, doctors took pictures of their brains.",
+   "zh": "亞利桑那大學的研究人員研究了超過 23,000 名中老年人。他們先回答有關睡眠的問題，大約九年後，再接受腦部影像檢查。"
+  },
+  {
+   "en": "The team looked for small areas of damage that often appear as the brain gets older. People who slept less than seven hours had more damage. People who often took naps during the day, or had trouble sleeping, also had more.",
+   "zh": "研究團隊尋找大腦老化時常出現的小範圍損傷。睡不到七小時的人損傷較多，白天經常小睡或有睡眠困難的人也比較多。"
+  },
+  {
+   "en": "However, the study does not prove that poor sleep causes the damage. It also did not ask how long each nap was, so a short nap may be fine.",
+   "zh": "不過，這項研究並未證明睡不好會造成損傷。研究也沒有詢問每次小睡多久，所以短暫小睡可能沒有問題。"
+  },
+  {
+   "en": "The good news is that people can change their sleep habits. Going to bed at the same time every night is a simple way to start.",
+   "zh": "好消息是，睡眠習慣是可以改變的。每晚在同一時間上床，就是一個簡單的開始。"
+  }
+ ],
+ "cloze": "To: All staff\nOur hospital will hold a free talk about sleep this Friday. A doctor will (5) how sleep helps the brain. Seats are limited, so please sign up (6) Wednesday.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The nurse asked the patient ____ questions about his sleep.",
+   "options": [
+    "much",
+    "several",
+    "every",
+    "little"
+   ],
+   "answer": 1,
+   "explain": "questions 是可數名詞複數，前面要用能修飾複數名詞的 several（幾個）。",
+   "notes": [
+    "much 修飾不可數名詞。",
+    "several 接可數名詞複數，正確。",
+    "every 後面接單數名詞。",
+    "little 修飾不可數名詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Dr. Lee ____ more than 200 adults last year.",
+   "options": [
+    "study",
+    "studies",
+    "studied",
+    "studying"
+   ],
+   "answer": 2,
+   "explain": "last year 表示過去時間，動詞要用過去式 studied。",
+   "notes": [
+    "study 是原形，不能配 last year。",
+    "studies 是現在式第三人稱單數。",
+    "studied 是過去式，正確。",
+    "studying 不能單獨當主要動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Poor sleep may be ____ to health problems.",
+   "options": [
+    "linked",
+    "taken",
+    "asked",
+    "slept"
+   ],
+   "answer": 0,
+   "explain": "be linked to 是固定用法，意思是「和……有關」。",
+   "notes": [
+    "be linked to 表示有關聯，正確。",
+    "taken 是「被拿走」，意思不通。",
+    "asked 是「被詢問」，意思不通。",
+    "slept 是 sleep 的過去分詞，不能這樣用。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Please go to bed ____ so that you can feel fresh tomorrow.",
+   "options": [
+    "earliest",
+    "earliness",
+    "early",
+    "more early"
+   ],
+   "answer": 2,
+   "explain": "空格修飾動詞片語 go to bed，要用副詞 early。",
+   "notes": [
+    "earliest 是最高級，這裡沒有比較對象。",
+    "earliness 是名詞，不能修飾動詞。",
+    "early 可以當副詞，正確。",
+    "early 的比較級是 earlier，不說 more early。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "explain",
+    "explains",
+    "explained",
+    "explaining"
+   ],
+   "answer": 0,
+   "explain": "助動詞 will 後面接原形動詞 explain。",
+   "notes": [
+    "will 後面接原形，正確。",
+    "explains 是第三人稱單數形。",
+    "explained 是過去式。",
+    "explaining 前面需要 be 動詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "at",
+    "by",
+    "in",
+    "of"
+   ],
+   "answer": 1,
+   "explain": "by 加時間表示「在……之前」，用來說明截止期限。",
+   "notes": [
+    "at 接幾點幾分，不接星期。",
+    "by Wednesday 表示最晚在星期三，正確。",
+    "in 接月份或年份，不接星期。",
+    "of 不表示期限。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the article mainly about?",
+   "options": [
+    "A new kind of bed",
+    "The link between sleep and the brain",
+    "A hospital in Arizona",
+    "How to become a doctor"
+   ],
+   "answer": 1,
+   "explain": "第一段就說睡眠習慣可能和大腦健康有關，全文都圍繞這個主題。",
+   "notes": [
+    "文章沒有介紹新的床。",
+    "符合第一段的主旨，正確。",
+    "Arizona 是大學所在地，不是醫院。",
+    "文章沒有談如何當醫生。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When did doctors take pictures of the adults' brains?",
+   "options": [
+    "Before the adults answered questions",
+    "Every seven hours",
+    "On the same day",
+    "About nine years later"
+   ],
+   "answer": 3,
+   "explain": "第二段寫到 About nine years later, doctors took pictures of their brains。",
+   "notes": [
+    "順序相反，是先回答問題。",
+    "seven hours 是睡眠時間，不是拍攝時間。",
+    "兩件事相隔約九年。",
+    "和第二段內容一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who had more brain damage in the study?",
+   "options": [
+    "People who slept less than seven hours",
+    "People who answered fewer questions",
+    "People who lived in Arizona",
+    "People who never took naps"
+   ],
+   "answer": 0,
+   "explain": "第三段指出，睡不到七小時的人損傷較多。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有提到回答問題的多寡。",
+    "文章沒有比較居住地。",
+    "相反，經常小睡的人損傷較多。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the study NOT ask about?",
+   "options": [
+    "Trouble sleeping",
+    "Hours of sleep",
+    "The length of each nap",
+    "Naps during the day"
+   ],
+   "answer": 2,
+   "explain": "第四段說研究沒有詢問每次小睡多久。",
+   "notes": [
+    "研究有問睡眠困難。",
+    "研究有問睡眠時數。",
+    "第四段明確說沒有問，正確。",
+    "研究有問白天是否小睡。"
+   ]
+  }
+ ],
+ "senses": {
+  "look": "尋找（look for）",
+  "get": "變得",
+  "study": "研究",
+  "appear": "出現",
+  "poor": "差的、不好的",
+  "time": "時間",
+  "age": "年齡、年紀的",
+  "way": "方法"
+ }
+}

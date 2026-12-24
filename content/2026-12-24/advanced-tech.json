@@ -1,0 +1,251 @@
+{
+ "level": "advanced",
+ "topic": "tech",
+ "title": "NASA's Roman Telescope Passes a Crucial Test in the Search for Distant Worlds",
+ "titleZh": "NASA 羅曼望遠鏡通過關鍵測試，朝尋找遙遠世界邁進",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+  "date": "2026-12-15"
+ },
+ "paragraphs": [
+  {
+   "en": "Photographing a planet that orbits another star is extraordinarily difficult. The star can be hundreds of millions of times brighter than the planet beside it, so the faint object is simply lost in the glare. NASA's newest observatory has now demonstrated that it can remove almost all of that unwanted light.",
+   "zh": "要拍攝環繞其他恆星的行星極為困難。恆星可能比旁邊的行星亮上數億倍，微弱的天體因此完全淹沒在強光中。NASA 最新的天文台如今證明，它能去除幾乎所有不需要的光線。"
+  },
+  {
+   "en": "In a recent test, an instrument aboard the Nancy Grace Roman Space Telescope blocked more than 99.9999 percent of the light from a star called Beta Carinae. The star has no known planets, but it offered engineers a suitable target for adjusting their equipment. Engineers compare the process to digging a dark hole around the star, in which a faint planet could finally become visible.",
+   "zh": "在最近一次測試中，南希．葛莉絲．羅曼太空望遠鏡上的一具儀器，遮蔽了恆星 Beta Carinae 超過 99.9999% 的光。這顆恆星沒有已知的行星，但為工程師提供了適合調校設備的目標。工程師把這個過程比喻為在恆星周圍挖出一個暗洞，讓微弱的行星終於得以現身。"
+  },
+  {
+   "en": "The instrument, known as a coronagraph, works in two ways. First, tiny masks, some of which are no wider than a human hair, block the starlight. Then flexible mirrors, whose surfaces are controlled by thousands of small devices, correct whatever light escapes. The process must be repeated dozens of times. Between rounds, the telescope sends data to Earth, where computers calculate the necessary corrections in about a minute.",
+   "zh": "這具儀器稱為日冕儀，運作方式分為兩部分。首先，微小的遮罩會擋住星光，其中有些不比人類的頭髮寬。接著，表面由數千個小裝置控制的可變形鏡面，會修正漏出的光線。這個過程必須重複數十次。每輪之間，望遠鏡會把資料傳回地球，由電腦在約一分鐘內算出必要的修正。"
+  },
+  {
+   "en": "Roman was launched on August 30, and its full scientific program is scheduled to begin by January 1, 2027. The coronagraph will attempt to observe planets about the size of Jupiter that orbit stars resembling our Sun. Until now, direct images have mostly been limited to young planets that are considerably larger than Jupiter. Nearly all other known planets beyond our solar system have been detected only indirectly.",
+   "zh": "羅曼望遠鏡於 8 月 30 日發射，完整的科學計畫預定在 2027 年 1 月 1 日前展開。日冕儀將嘗試觀測環繞類太陽恆星、大小約與木星相當的行星。到目前為止，直接影像大多僅限於比木星大得多的年輕行星。太陽系以外其他已知的行星，幾乎都只是間接偵測到的。"
+  },
+  {
+   "en": "Scientists caution that the instrument is primarily a demonstration of technology. It is not sensitive enough to photograph a planet like Earth, which would be far smaller and dimmer. That ambition belongs to a proposed successor, the Habitable Worlds Observatory. To take such a picture, a future telescope would need to be far more sensitive than anything flying today.",
+   "zh": "科學家提醒，這具儀器主要是技術示範。它的靈敏度還不足以拍攝像地球這樣小得多、也暗得多的行星。這個目標屬於規劃中的後繼者「宜居世界天文台」。要拍下這樣的照片，未來的望遠鏡必須比目前任何在太空中運作的儀器都靈敏得多。"
+  },
+  {
+   "en": "Even so, the lessons learned from Roman are expected to guide the design of future missions. If the approach continues to perform well in space, the question of whether other worlds can support life may eventually be answered with a picture rather than a calculation.",
+   "zh": "即便如此，從羅曼望遠鏡學到的經驗，預料將引導未來任務的設計。如果這種方法在太空中持續表現良好，其他世界是否能孕育生命的問題，最終或許會由一張照片，而不是一次計算來回答。"
+  }
+ ],
+ "cloze": "Visitors to the observatory are advised to purchase tickets online, as same-day tickets are (5) available on weekends. Guided tours depart every hour from the main entrance. Please note that the observation deck may be closed (6) notice in the event of bad weather.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The launch is ____ to take place at the end of August.",
+   "options": [
+    "scheduled",
+    "scheduling",
+    "schedule",
+    "scheduler"
+   ],
+   "answer": 0,
+   "explain": "be scheduled to 是固定用法，意思是「預定要」。",
+   "notes": [
+    "is scheduled to 表示預定，正確。",
+    "scheduling 是主動，發射不會自己排定。",
+    "schedule 是名詞或原形動詞，不符合句型。",
+    "scheduler 是「排程人員或程式」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The second model is ____ larger than the first one.",
+   "options": [
+    "considerable",
+    "considerate",
+    "consideration",
+    "considerably"
+   ],
+   "answer": 3,
+   "explain": "修飾比較級 larger 要用副詞 considerably（相當、大幅地）。",
+   "notes": [
+    "considerable 是形容詞「相當大的」。",
+    "considerate 是「體貼的」。",
+    "consideration 是名詞「考慮」。",
+    "considerably 是副詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The company introduced a new telescope ____ lenses are made of special glass.",
+   "options": [
+    "which",
+    "whose",
+    "who",
+    "that"
+   ],
+   "answer": 1,
+   "explain": "lenses 屬於 telescope，用所有格關係代名詞 whose。",
+   "notes": [
+    "which 後面不能直接接所屬的名詞。",
+    "whose lenses 是「它的鏡片」，正確。",
+    "who 指人，而且不表示所有。",
+    "that 不能表示所有格。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Engineers must ____ the equipment before each observation.",
+   "options": [
+    "admire",
+    "advertise",
+    "adjust",
+    "adopt"
+   ],
+   "answer": 2,
+   "explain": "觀測前要「調整」設備，用 adjust。",
+   "notes": [
+    "admire 是「欣賞」。",
+    "advertise 是「廣告」。",
+    "adjust 是「調整」，正確。",
+    "adopt 是「採用」，語意不合。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "rare",
+    "rarely",
+    "rarity",
+    "rarest"
+   ],
+   "answer": 1,
+   "explain": "修飾形容詞 available 要用副詞 rarely（很少）。",
+   "notes": [
+    "rare 是形容詞，不能修飾 available。",
+    "rarely 是副詞，正確。",
+    "rarity 是名詞。",
+    "rarest 是最高級形容詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "except",
+    "beyond",
+    "against",
+    "without"
+   ],
+   "answer": 3,
+   "explain": "without notice 是「不另行通知」的固定用法。",
+   "notes": [
+    "except 是「除了」。",
+    "beyond 是「超出」。",
+    "against 是「反對、靠著」。",
+    "without notice 正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why is it difficult to photograph planets around other stars?",
+   "options": [
+    "The stars are much brighter than the planets.",
+    "The planets move too quickly.",
+    "The telescopes are too heavy.",
+    "The planets have no known names."
+   ],
+   "answer": 0,
+   "explain": "第一段說恆星可能比行星亮數億倍，行星因此淹沒在強光中。",
+   "notes": [
+    "和第一段一致，正確。",
+    "文章沒有提到行星移動太快。",
+    "文章沒有提到望遠鏡太重。",
+    "文章沒有提到名稱。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happens between rounds of the process?",
+   "options": [
+    "The masks are replaced by astronauts.",
+    "The telescope returns to Earth.",
+    "Computers on Earth calculate corrections.",
+    "The star becomes brighter."
+   ],
+   "answer": 2,
+   "explain": "第三段說望遠鏡把資料傳回地球，由電腦算出修正。",
+   "notes": [
+    "文章沒有提到太空人。",
+    "傳回地球的是資料，不是望遠鏡。",
+    "和第三段一致，正確。",
+    "文章沒有說恆星變亮。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is stated about the coronagraph on Roman?",
+   "options": [
+    "It has already photographed a planet like Earth.",
+    "It is mainly a demonstration of technology.",
+    "It was built to replace all other telescopes.",
+    "It will be launched in 2027."
+   ],
+   "answer": 1,
+   "explain": "第五段說這具儀器主要是技術示範。",
+   "notes": [
+    "它的靈敏度不足以拍攝類地行星。",
+    "和第五段一致，正確。",
+    "文章沒有說要取代其他望遠鏡。",
+    "它已在 8 月 30 日發射。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "The word “ambition” in paragraph 5 is closest in meaning to",
+   "options": [
+    "goal",
+    "mistake",
+    "budget",
+    "discovery"
+   ],
+   "answer": 0,
+   "explain": "ambition 在這裡指「拍攝類地行星」這個遠大的目標，最接近 goal。",
+   "notes": [
+    "goal 是「目標」，正確。",
+    "mistake 是「錯誤」。",
+    "budget 是「預算」。",
+    "discovery 是「發現」，但這件事尚未達成。"
+   ]
+  }
+ ],
+ "senses": {
+  "then": "然後、接著",
+  "rather": "而不是（rather than）",
+  "pass": "通過",
+  "orbit": "環繞……運行",
+  "time": "倍（times brighter）；次（dozens of times）",
+  "lost": "看不見的、淹沒的",
+  "demonstrate": "證明",
+  "light": "光",
+  "instrument": "儀器",
+  "space": "太空",
+  "block": "擋住",
+  "call": "稱為",
+  "work": "運作",
+  "way": "方式",
+  "correct": "修正",
+  "escape": "漏出",
+  "round": "一輪、回合",
+  "launch": "發射",
+  "full": "完整的",
+  "caution": "提醒",
+  "far": "……得多（修飾比較級）",
+  "lesson": "經驗、教訓",
+  "guide": "引導",
+  "approach": "方法",
+  "perform": "表現",
+  "support": "維持（生命）"
+ },
+ "forms": {
+  "limited": "limit"
+ }
+}

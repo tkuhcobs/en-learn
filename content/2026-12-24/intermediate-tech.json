@@ -1,0 +1,233 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "A Speaker That Seems to Spin Without Moving",
+ "titleZh": "不會動卻彷彿在旋轉的喇叭",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+  "date": "2026-12-18"
+ },
+ "paragraphs": [
+  {
+   "en": "In the 1930s, engineers created a special speaker that turned around inside a wooden box. As it moved, the sound seemed to rise and fall like a wave. Many musicians loved the effect, but the machines were large, heavy, and difficult to carry.",
+   "zh": "1930 年代，工程師打造出一種特別的喇叭，能在木箱裡轉動。喇叭轉動時，聲音聽起來像波浪般起伏。許多音樂家喜愛這種效果，但這種機器又大又重，不容易搬運。"
+  },
+  {
+   "en": "Now a team at the University of Nottingham in England has found a new way to produce a similar sound. Nicholas Wolstenholme, an engineering student, built a prototype that has no moving parts at all.",
+   "zh": "如今，英國諾丁漢大學的團隊找到新方法，能產生類似的聲音。工程系學生 Nicholas Wolstenholme 打造出一個完全沒有活動零件的原型機。"
+  },
+  {
+   "en": "Instead of one turning speaker, the design uses several small speakers arranged in a circle. An electronic system passes the sound quickly from one speaker to the next. To the listener, the source of the music appears to move, although nothing is actually spinning.",
+   "zh": "這項設計不用單一旋轉喇叭，而是把數個小喇叭排成一圈。電子系統會快速把聲音從一個喇叭傳到下一個。對聽眾來說，音樂的來源彷彿在移動，但其實沒有任何東西在旋轉。"
+  },
+  {
+   "en": "Digital tools have copied this effect since the 1990s, but they usually change the signal before it reaches a single speaker. The new system shapes the sound waves in the air. According to the researchers, this gives the music a more natural feeling and a greater sense of depth.",
+   "zh": "數位工具從 1990 年代起就能模仿這種效果，但通常是在訊號到達單一喇叭之前先加以改變。新系統則是在空氣中塑造聲波。研究人員表示，這讓音樂聽起來更自然，也更有層次。"
+  },
+  {
+   "en": "The team believes the technology could be affordable for ordinary music makers and could lead to completely new effects. However, a summary from the researchers did not include a price or the results of any listening tests. Until those details are published, it is hard to know how the new speaker compares with the original.",
+   "zh": "團隊相信，這項技術的價格可以讓一般音樂創作者負擔得起，也可能帶來全新的音效。不過，研究人員提供的摘要並未包含售價，也沒有任何聆聽測試的結果。在這些細節公布之前，很難判斷新喇叭和原版相比表現如何。"
+  }
+ ],
+ "cloze": "Dear Ms. Brown,\nThank you for your order. Unfortunately, the speaker you selected is (5) out of stock. We expect to receive more next week. If you would prefer a different model, please reply to this email. (6), we will send your order as soon as it arrives.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The engineers tested the ____ before they began producing the final model.",
+   "options": [
+    "listener",
+    "musician",
+    "prototype",
+    "audience"
+   ],
+   "answer": 2,
+   "explain": "在生產最終款式之前測試的東西是 prototype（原型機）。",
+   "notes": [
+    "listener 是「聽眾」。",
+    "musician 是「音樂家」。",
+    "prototype 是「原型機」，正確。",
+    "audience 是「觀眾」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The old machine was heavy and ____ to carry.",
+   "options": [
+    "difficult",
+    "difficulty",
+    "difficulties",
+    "with difficulty"
+   ],
+   "answer": 0,
+   "explain": "and 連接兩個形容詞，heavy 對應 difficult。",
+   "notes": [
+    "difficult 是形容詞，正確。",
+    "difficulty 是名詞。",
+    "difficulties 是名詞複數。",
+    "with difficulty 是片語，不能和 heavy 對等連接。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the speaker is small, it produces a powerful sound.",
+   "options": [
+    "Because",
+    "Although",
+    "Despite",
+    "However"
+   ],
+   "answer": 1,
+   "explain": "前後語意相反，且後面接完整子句，要用連接詞 Although（雖然）。",
+   "notes": [
+    "Because 表示原因，語意不合。",
+    "Although 接子句表示轉折，正確。",
+    "Despite 後面接名詞，不接子句。",
+    "However 是副詞，不能連接兩個子句。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new design is much more ____ than the original one.",
+   "options": [
+    "afford",
+    "affording",
+    "afforded",
+    "affordable"
+   ],
+   "answer": 3,
+   "explain": "be 動詞後面需要形容詞，affordable 是「價格負擔得起的」。",
+   "notes": [
+    "afford 是動詞「負擔得起」。",
+    "affording 不能這樣當形容詞。",
+    "afforded 是過去分詞，語意不合。",
+    "affordable 是形容詞，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "currently",
+    "current",
+    "currency",
+    "currents"
+   ],
+   "answer": 0,
+   "explain": "句子已經完整，要用副詞 currently（目前）修飾。",
+   "notes": [
+    "currently 是副詞，正確。",
+    "current 是形容詞，這裡不能修飾 out of stock。",
+    "currency 是「貨幣」。",
+    "currents 是「水流、電流」。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "For example",
+    "Similarly",
+    "Otherwise",
+    "In addition"
+   ],
+   "answer": 2,
+   "explain": "前句說想換款式請回信，後句說明不換時的處理方式，用 Otherwise（否則、不然）。",
+   "notes": [
+    "For example 用來舉例。",
+    "Similarly 是「同樣地」。",
+    "Otherwise 表示「若不是這樣」，正確。",
+    "In addition 用來補充資訊。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was a problem with the speakers from the 1930s?",
+   "options": [
+    "They were not popular with musicians.",
+    "They could not make a loud sound.",
+    "They needed a computer.",
+    "They were large and heavy."
+   ],
+   "answer": 3,
+   "explain": "第一段說這種機器又大又重，不容易搬運。",
+   "notes": [
+    "許多音樂家喜愛它的效果。",
+    "文章沒有提到音量不足。",
+    "1930 年代的機器不需要電腦。",
+    "和第一段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How does the new system create its effect?",
+   "options": [
+    "By turning one large speaker",
+    "By passing sound between speakers in a circle",
+    "By moving the listener around the room",
+    "By using a wooden box"
+   ],
+   "answer": 1,
+   "explain": "第三段說明電子系統把聲音在排成一圈的喇叭之間快速傳遞。",
+   "notes": [
+    "新系統沒有活動零件。",
+    "和第三段一致，正確。",
+    "聽眾不需要移動。",
+    "木箱屬於舊式設計。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "In paragraph 4, the word “copied” is closest in meaning to",
+   "options": [
+    "imitated",
+    "printed",
+    "ordered",
+    "stolen"
+   ],
+   "answer": 0,
+   "explain": "這裡的 copied 指數位工具「模仿」了旋轉喇叭的效果，最接近 imitated。",
+   "notes": [
+    "imitated 是「模仿」，正確。",
+    "printed 是「印刷」。",
+    "ordered 是「訂購」。",
+    "stolen 是「被偷走」。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What information was missing from the summary?",
+   "options": [
+    "The name of the university",
+    "The number of moving parts",
+    "The price of the speaker",
+    "The name of the student"
+   ],
+   "answer": 2,
+   "explain": "最後一段說摘要沒有提供售價，也沒有聆聽測試的結果。",
+   "notes": [
+    "文章有說是諾丁漢大學。",
+    "文章有說完全沒有活動零件。",
+    "和最後一段一致，正確。",
+    "文章有提到學生姓名。"
+   ]
+  }
+ ],
+ "senses": {
+  "great": "更大的、更多的（greater）",
+  "speaker": "喇叭",
+  "sound": "聲音",
+  "fall": "下降",
+  "wave": "波浪、聲波",
+  "way": "方法",
+  "part": "零件",
+  "arrange": "排列",
+  "pass": "傳遞",
+  "appear": "似乎、看起來",
+  "shape": "塑造",
+  "sense": "感覺",
+  "depth": "層次感",
+  "lead": "帶來、導致（lead to）",
+  "hard": "困難的"
+ }
+}
