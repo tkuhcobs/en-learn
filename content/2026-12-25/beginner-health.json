@@ -1,0 +1,229 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "Keep Squishy Toys Out of the Microwave",
+ "titleZh": "捏捏樂玩具千萬別放進微波爐",
+ "source": {
+  "name": "Smithsonian Magazine",
+  "url": "https://smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111",
+  "date": "2026-12-23"
+ },
+ "paragraphs": [
+  {
+   "en": "Squishies are popular Christmas gifts this year. These soft toys feel nice in the hand, and many children love them. But doctors have a warning.",
+   "zh": "捏捏樂是今年熱門的聖誕禮物。這種柔軟的玩具捏起來很舒服，許多孩子都喜歡。但醫生提出了警告。"
+  },
+  {
+   "en": "A popular trend tells children to heat squishies in a microwave. This is very dangerous. Most squishies have gel inside. When the gel gets hot, the toy can burst. Hot gel can burn the skin in seconds. It can also hurt the eyes.",
+   "zh": "一股流行風潮叫孩子用微波爐加熱捏捏樂，這非常危險。大多數捏捏樂裡面有凝膠，凝膠變熱時，玩具可能會爆開。高溫凝膠幾秒內就能燙傷皮膚，也可能傷害眼睛。"
+  },
+  {
+   "en": "In the US, poison centers recorded 21,007 cases linked to squishies in 2026. In October, a nine-year-old boy put his toy in a microwave. The gel burned his face, and he needed weeks to get better.",
+   "zh": "在美國，毒物中心 2026 年記錄了 21,007 起與捏捏樂有關的案例。10 月時，一名九歲男孩把玩具放進微波爐，凝膠燙傷了他的臉，他花了好幾週才復原。"
+  },
+  {
+   "en": "Microwaves are not the only danger. A squishy can also get too hot in the sun or in a hot car.",
+   "zh": "微波爐不是唯一的危險。捏捏樂在太陽下或悶熱的車子裡，也可能變得太燙。"
+  },
+  {
+   "en": "What should you do after a small burn? First, remove the hot gel with a towel. Then hold the burn under cool running water for 20 minutes. Last, cover it with a clean, dry dressing. If the burn is on the face or hands, get emergency care.",
+   "zh": "小範圍燙傷後該怎麼做？先用毛巾擦掉高溫凝膠，接著在流動的冷水下沖 20 分鐘，最後蓋上乾淨、乾燥的敷料。如果燙傷部位在臉上或手上，就要緊急就醫。"
+  }
+ ],
+ "cloze": "To: All parents\nOur school will hold a safety class next Tuesday evening. A nurse will show you how (5) small burns at home. The class is free, but you (6) sign up online before Monday.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Please keep the medicine ____ from small children.",
+   "options": [
+    "out",
+    "off",
+    "down",
+    "away"
+   ],
+   "answer": 3,
+   "explain": "keep 後接人或物，再接 away from，表示「使……遠離」。",
+   "notes": [
+    "keep out from 不是正確用法，常用的是 keep out of。",
+    "keep off 後面直接接地方，不接 from。",
+    "keep down 是「壓低」，意思不通。",
+    "keep away from 表示遠離，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The toy is ____ for young children because it can break easily.",
+   "options": [
+    "danger",
+    "dangerous",
+    "dangerously",
+    "dangers"
+   ],
+   "answer": 1,
+   "explain": "be 動詞後面要用形容詞 dangerous 描述玩具。",
+   "notes": [
+    "danger 是名詞，不能這樣描述玩具對孩子的影響。",
+    "dangerous 是形容詞，正確。",
+    "dangerously 是副詞。",
+    "dangers 是複數名詞，和單數主詞不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The nurse ____ the burn with a clean dressing an hour ago.",
+   "options": [
+    "covered",
+    "covers",
+    "cover",
+    "covering"
+   ],
+   "answer": 0,
+   "explain": "an hour ago 表示過去時間，動詞用過去式。",
+   "notes": [
+    "covered 是過去式，正確。",
+    "covers 是現在式。",
+    "cover 是原形，主詞是第三人稱單數，也不是過去式。",
+    "covering 不能單獨當主要動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Wash your hands ____ you touch the food.",
+   "options": [
+    "during",
+    "but",
+    "before",
+    "from"
+   ],
+   "answer": 2,
+   "explain": "空格後面是完整句子，且意思是「碰食物之前」，用連接詞 before。",
+   "notes": [
+    "during 後面接名詞，不接句子。",
+    "but 表示轉折，意思不通。",
+    "before 可以接句子，表示「在……之前」，正確。",
+    "from 是介系詞，不能連接兩個句子。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "treats",
+    "treated",
+    "to treat",
+    "treat"
+   ],
+   "answer": 2,
+   "explain": "how 後面接 to 加原形動詞，表示「如何做」。",
+   "notes": [
+    "treats 是第三人稱單數，缺少主詞。",
+    "treated 是過去式，不能接在 how 後面。",
+    "how to treat 表示如何處理，正確。",
+    "少了 to，句型不完整。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "must",
+    "has",
+    "are",
+    "been"
+   ],
+   "answer": 0,
+   "explain": "後面是原形動詞 sign，要用助動詞 must（必須）。",
+   "notes": [
+    "must 後面接原形動詞，正確。",
+    "has 不能配 you，也不能直接接原形動詞。",
+    "are 後面不能接原形動詞 sign。",
+    "been 不能單獨當動詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the article mainly about?",
+   "options": [
+    "How to make soft toys",
+    "Where to buy cheap gifts",
+    "A new kind of microwave",
+    "The danger of heating squishies"
+   ],
+   "answer": 3,
+   "explain": "全文說明加熱捏捏樂的危險，以及燙傷後的處理方式。",
+   "notes": [
+    "文章沒有教人做玩具。",
+    "文章沒有談便宜禮物。",
+    "文章沒有介紹新的微波爐。",
+    "符合全文主旨，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is inside most squishies?",
+   "options": [
+    "Paper",
+    "Gel",
+    "Glass",
+    "Air"
+   ],
+   "answer": 1,
+   "explain": "第二段寫到 Most squishies have gel inside。",
+   "notes": [
+    "文章沒有提到紙。",
+    "和第二段一致，正確。",
+    "文章沒有提到玻璃。",
+    "文章沒有說裡面是空氣。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Where else can a squishy get too hot?",
+   "options": [
+    "In a hot car",
+    "In cool water",
+    "Under a towel",
+    "In a school bag"
+   ],
+   "answer": 0,
+   "explain": "第四段說在太陽下或悶熱的車子裡也可能太燙。",
+   "notes": [
+    "和第四段一致，正確。",
+    "冷水是用來處理燙傷的。",
+    "毛巾是用來擦掉凝膠的。",
+    "文章沒有提到書包。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What should you do first after a small burn?",
+   "options": [
+    "Cover it with a dressing",
+    "Call the toy company",
+    "Remove the hot gel",
+    "Hold it under water"
+   ],
+   "answer": 2,
+   "explain": "第五段的順序是先擦掉凝膠，再沖水，最後蓋上敷料。",
+   "notes": [
+    "這是最後一步。",
+    "文章沒有提到打給玩具公司。",
+    "First 後面說的就是這一步，正確。",
+    "這是第二步。"
+   ]
+  }
+ ],
+ "senses": {
+  "feel": "（摸起來）感覺",
+  "keep": "使保持（在……之外）",
+  "get": "變得；接受（get emergency care）",
+  "second": "秒",
+  "face": "臉",
+  "too": "太、過於",
+  "then": "接著",
+  "hold": "（把傷口）保持在",
+  "last": "最後",
+  "cover": "覆蓋",
+  "care": "照護"
+ }
+}

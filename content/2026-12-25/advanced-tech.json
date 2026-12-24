@@ -1,0 +1,250 @@
+{
+ "level": "advanced",
+ "topic": "tech",
+ "title": "Researchers in Japan Turn Carbon Dioxide from the Air into Recyclable Plastic",
+ "titleZh": "日本研究人員把空氣中的二氧化碳變成可回收塑膠",
+ "source": {
+  "name": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/smart-news/scientists-invent-a-technique-that-pull-planet-warming-carbon-dioxide-out-of-the-air-and-repurposes-it-into-make-recyclable-plastic-180990099/",
+  "date": "2026-12-22"
+ },
+ "paragraphs": [
+  {
+   "en": "The plastics industry released about three billion US tons of carbon dioxide in 2025, a figure that is expected to rise by nearly 60 percent by 2040. Around 90 percent of the industry's greenhouse gas emissions come from production, when fossil fuels are converted into plastic. Researchers in Japan have now developed a material that uses carbon dioxide itself as an ingredient.",
+   "zh": "塑膠產業在 2025 年排放了約 30 億美噸的二氧化碳，預計到 2040 年還會增加近 60%。該產業的溫室氣體排放約有 90% 來自生產過程，也就是把化石燃料轉化為塑膠的階段。日本研究人員如今開發出一種材料，直接以二氧化碳作為原料。"
+  },
+  {
+   "en": "Making plastic from carbon dioxide is not a new idea, and some products of this kind are already on the market. However, many existing methods depend on high pressure, intense heat, and special catalysts. These requirements can cancel out the environmental benefits, and the resulting plastics often have limited mechanical properties.",
+   "zh": "用二氧化碳製造塑膠並不是新概念，市面上也已經有一些這類產品。然而，許多現有方法都需要高壓、高溫和特殊催化劑。這些條件可能抵銷環保效益，製成的塑膠機械性質也往往有限。"
+  },
+  {
+   "en": "The new approach, developed at the University of Tokyo and the research institute RIKEN, was described in the journal Science on December 17. It relies on two nitrogen-containing compounds, known as amines and guanidines. When they react with carbon dioxide, the two compounds take on opposite electrical charges and form links called salt bridges, which hold the material together. The plastic forms within seconds at room temperature, without added pressure or catalysts. It worked even with ordinary air, in which carbon dioxide accounts for only about 0.045 percent.",
+   "zh": "這種新方法由東京大學和理化學研究所（RIKEN）開發，12 月 17 日發表於《科學》期刊。它運用兩種含氮化合物：胺和胍。兩者與二氧化碳反應時，會帶有相反的電荷，形成稱為「鹽橋」的連結，把材料結合在一起。這種塑膠在室溫下幾秒內就能形成，不需要加壓或催化劑。即使使用一般空氣也能成功，而二氧化碳在空氣中只占約 0.045%。"
+  },
+  {
+   "en": "The combination also makes the material more stable. Amines alone release the captured gas at about 60 degrees Celsius, whereas with guanidines it stays trapped until about 110 degrees.",
+   "zh": "這種組合也讓材料更穩定。單獨使用胺時，捕捉到的氣體在約攝氏 60 度就會釋出；加入胍之後，氣體則會留在材料中，直到約 110 度才釋出。"
+  },
+  {
+   "en": "Equally important is what happens when the plastic is no longer needed. Yang Hong, who commented on the chemistry, compared conventional bonds to welded metal, which is difficult to separate, and the new ones to connected magnets. Placing the material in a calcium hydroxide solution breaks the salt bridges, and the two original compounds can then be recovered and used again.",
+   "zh": "同樣重要的是，這種塑膠不再需要時會如何處理。Yang Hong 在說明其中的化學原理時，把傳統鍵結比喻成焊接的金屬，很難分開；新的鍵結則像相吸的磁鐵。把材料放進氫氧化鈣溶液，就能打斷鹽橋，回收原本的兩種化合物並再次使用。"
+  },
+  {
+   "en": "Significant obstacles remain. Jia Li of Lingnan University, who was not involved in the study, warned that the plastic might be far more expensive than conventional products, which would make it difficult to persuade people to buy it. Bert Meijer of Eindhoven University of Technology, who also did not take part, was more optimistic, saying that the work opens new opportunities for sustainable materials.",
+   "zh": "重大障礙依然存在。未參與研究的嶺南大學 Jia Li 提醒，這種塑膠可能比傳統產品貴得多，因此很難說服人們購買。同樣未參與研究的恩荷芬理工大學 Bert Meijer 則較為樂觀，認為這項研究為永續材料開啟了新的機會。"
+  },
+  {
+   "en": "Takuzo Aida said the discovery offers a new route to sustainable plastics that could reduce dependence on fossil resources. If Li is right, however, its success may depend on price as much as on chemistry.",
+   "zh": "Takuzo Aida 表示，這項發現為永續塑膠提供了新途徑，可望降低對化石資源的依賴。不過，如果 Li 的看法正確，它能否成功，價格可能和化學同樣重要。"
+  }
+ ],
+ "cloze": "To: All department managers\nBeginning next month, the company will no longer purchase single-use plastic cups. Reusable cups will be provided to every employee (5) no cost. We expect this change to reduce our waste (6), and we appreciate your cooperation in explaining the new policy to your teams.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The factory has reduced its ____ on fossil fuels over the past decade.",
+   "options": [
+    "dependent",
+    "dependence",
+    "depend",
+    "dependently"
+   ],
+   "answer": 1,
+   "explain": "所有格 its 後面接名詞，dependence on 表示「對……的依賴」。",
+   "notes": [
+    "dependent 是形容詞，不能這樣接在 its 後面。",
+    "dependence 是名詞，正確。",
+    "depend 是動詞。",
+    "dependently 是副詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The old packaging was expensive, ____ the new version costs very little.",
+   "options": [
+    "whereas",
+    "therefore",
+    "despite",
+    "whether"
+   ],
+   "answer": 0,
+   "explain": "前後形成對比，且連接兩個句子，用 whereas。",
+   "notes": [
+    "whereas 表示對比，正確。",
+    "therefore 是副詞，不能直接連接兩個句子，且表示結果。",
+    "despite 後面接名詞。",
+    "whether 是「是否」，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "It was difficult to ____ customers to try the new product.",
+   "options": [
+    "discuss",
+    "suggest",
+    "persuade",
+    "mention"
+   ],
+   "answer": 2,
+   "explain": "persuade 人 to 加動詞，表示「說服某人做某事」。",
+   "notes": [
+    "discuss 後面接討論的事，不接人加 to。",
+    "suggest 不能接人加 to 加動詞。",
+    "persuade 符合句型，正確。",
+    "mention 是「提到」，不接人加 to 加動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The samples must be stored ____ a temperature below ten degrees.",
+   "options": [
+    "on",
+    "of",
+    "with",
+    "at"
+   ],
+   "answer": 3,
+   "explain": "表示「在某個溫度下」用 at a temperature。",
+   "notes": [
+    "on 不和 temperature 這樣連用。",
+    "of 前面需要名詞。",
+    "with 不表示存放的溫度條件。",
+    "at a temperature 是固定用法，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "with",
+    "in",
+    "at",
+    "for"
+   ],
+   "answer": 2,
+   "explain": "at no cost 是「免費」的固定用法。",
+   "notes": [
+    "with 不用在這個片語。",
+    "in 不用在這個片語。",
+    "at no cost 表示免費，正確。",
+    "for 不用在這個片語，可說 for free。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "considerable",
+    "considerably",
+    "considering",
+    "considered"
+   ],
+   "answer": 1,
+   "explain": "修飾動詞 reduce 要用副詞 considerably（大幅地）。",
+   "notes": [
+    "considerable 是形容詞。",
+    "considerably 是副詞，正確。",
+    "considering 是「考慮到」，語意不完整。",
+    "considered 是過去式或過去分詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is a problem with many existing methods?",
+   "options": [
+    "They require ordinary air.",
+    "They can only be used in Japan.",
+    "They take place at room temperature.",
+    "They need high pressure and intense heat."
+   ],
+   "answer": 3,
+   "explain": "第二段說許多現有方法需要高壓、高溫和特殊催化劑。",
+   "notes": [
+    "使用一般空氣是新方法的特點。",
+    "文章沒有說只能在日本使用。",
+    "室溫下形成是新方法的特點。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the role of the salt bridges?",
+   "options": [
+    "They hold the material together.",
+    "They remove salt from water.",
+    "They heat the plastic.",
+    "They produce fossil fuels."
+   ],
+   "answer": 0,
+   "explain": "第三段說鹽橋把材料結合在一起。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有提到去除水中鹽分。",
+    "文章沒有說鹽橋會加熱塑膠。",
+    "文章沒有說會產生化石燃料。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How can the original compounds be recovered?",
+   "options": [
+    "By burning the plastic",
+    "By placing the plastic in a special solution",
+    "By pressing the plastic with magnets",
+    "By storing the plastic in cold air"
+   ],
+   "answer": 1,
+   "explain": "第五段說放進氫氧化鈣溶液就能打斷鹽橋，回收兩種化合物。",
+   "notes": [
+    "文章沒有提到燃燒。",
+    "和第五段一致，正確。",
+    "磁鐵只是比喻。",
+    "文章沒有提到冷空氣。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What concern does Jia Li express?",
+   "options": [
+    "The plastic may cost too much.",
+    "The plastic may break too easily.",
+    "The study was too short.",
+    "The air may become dirtier."
+   ],
+   "answer": 0,
+   "explain": "第六段說 Li 提醒這種塑膠可能比傳統產品貴得多。",
+   "notes": [
+    "和第六段一致，正確。",
+    "Li 沒有提到容易損壞。",
+    "Li 沒有提到研究時間。",
+    "Li 沒有提到空氣變髒。"
+   ]
+  }
+ ],
+ "senses": {
+  "bond": "（化學）鍵結",
+  "figure": "數字",
+  "charge": "電荷",
+  "account": "占（account for）",
+  "degree": "度（溫度）",
+  "release": "釋放、排放",
+  "kind": "種類",
+  "property": "性質",
+  "approach": "方法",
+  "form": "形成",
+  "call": "稱為",
+  "hold": "使結合（hold together）",
+  "second": "秒",
+  "work": "成功、有效；研究成果",
+  "alone": "單獨",
+  "place": "放置",
+  "solution": "溶液",
+  "break": "打斷",
+  "then": "接著",
+  "study": "研究",
+  "part": "參與（take part）",
+  "far": "……得多（修飾比較級）",
+  "right": "正確的",
+  "much": "同樣地（as much as）"
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "Chimpanzee Makes History with a Tiny Heart Device",
+ "titleZh": "黑猩猩裝上小型心臟裝置，寫下歷史",
+ "source": {
+  "name": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
+  "date": "2026-12-21"
+ },
+ "paragraphs": [
+  {
+   "en": "Roger, a 35-year-old chimpanzee in Florida, has become the first of his species to receive a pacemaker, a small device that helps the heart beat regularly. Experts announced the case on December 17, and Roger has made a full recovery.",
+   "zh": "佛羅里達州一隻 35 歲的黑猩猩 Roger，成為同類中第一隻裝上心律調節器的個體，這種小型裝置能幫助心臟規律跳動。專家在 12 月 17 日公布這個案例，Roger 已經完全康復。"
+  },
+  {
+   "en": "Roger once lived in a research laboratory. In 2002, he was moved to a sanctuary called Save the Chimps, where he now leads a group of more than 20 animals on a three-acre island.",
+   "zh": "Roger 曾經住在研究實驗室裡。2002 年，牠被送到名為 Save the Chimps 的庇護所，如今在一座三英畝大的島上領導 20 多隻黑猩猩。"
+  },
+  {
+   "en": "About twice a week, Roger offers a finger so that staff can check his heart, and he receives a reward for taking part. In April, the tests showed that his heart was sometimes beating only 35 times a minute. The average for male chimps is about 86. Although Roger showed no physical signs of illness, he had a life-threatening condition.",
+   "zh": "Roger 大約每週兩次伸出手指，讓工作人員檢查心臟，配合檢查就能得到獎勵。4 月時，檢查顯示牠的心跳有時每分鐘只有 35 下，而雄性黑猩猩平均約為 86 下。雖然 Roger 身體上沒有任何生病的跡象，卻患有危及生命的疾病。"
+  },
+  {
+   "en": "Choosing the right device was important. Standard pacemakers use thin wires, which can move out of place in an active chimp. Roger therefore received a model without wires, donated by the company Medtronic. In early August, a team placed it in his heart at an animal heart center 80 miles from his home. Once the team reached the heart, the procedure took only about 15 minutes. Roger was himself again the next day.",
+   "zh": "選對裝置很重要。標準的心律調節器使用細導線，在活動力強的黑猩猩體內可能會移位。因此 Roger 裝的是由美敦力公司捐贈的無導線機型。8 月初，團隊在距離牠家 80 英里的動物心臟中心，把裝置放進牠的心臟。團隊到達心臟後，過程只花了約 15 分鐘。隔天 Roger 就恢復了原本的樣子。"
+  },
+  {
+   "en": "Heart disease is a leading cause of death among chimpanzees, yet great apes cannot tell people when they feel ill. Often, the first sign is sudden death. Even so, heart specialist Ilana Kutinsky said pacemakers will probably not become common for apes because of the risks, the cost, and the time involved. For cases like Roger's, however, they may be the only option.",
+   "zh": "心臟病是黑猩猩的主要死因之一，但大型猿類無法告訴人類自己不舒服，第一個徵兆往往就是猝死。即便如此，心臟專家 Ilana Kutinsky 表示，考量風險、費用和所需時間，心律調節器大概不會在猿類之間普及。不過，對 Roger 這樣的案例來說，這可能是唯一的選擇。"
+  }
+ ],
+ "cloze": "Dear Ms. Lee,\nThis is a reminder about your heart examination on Thursday at 10 a.m. Please arrive 15 minutes early (5) you can complete the necessary forms. If you are unable to attend, please call our office at least one day in advance. Patients who miss an appointment without notice may be (6) a small fee.\nCity Heart Center",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The new device was ____ by a local medical company.",
+   "options": [
+    "donated",
+    "donating",
+    "donate",
+    "donation"
+   ],
+   "answer": 0,
+   "explain": "was 後面加過去分詞構成被動語態，表示「被捐贈」。",
+   "notes": [
+    "was donated 表示被捐贈，正確。",
+    "donating 是主動進行式，裝置不會捐贈東西。",
+    "donate 是原形，不能接在 was 後面。",
+    "donation 是名詞，後面接 by 不通順，也缺少冠詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the patient felt well, the test showed a serious problem.",
+   "options": [
+    "Because",
+    "Despite",
+    "Although",
+    "Unless"
+   ],
+   "answer": 2,
+   "explain": "前後語意相反，後面又是完整句子，用連接詞 Although。",
+   "notes": [
+    "Because 表示原因，語意相反。",
+    "Despite 後面接名詞，不接句子。",
+    "Although 表示「雖然」，正確。",
+    "Unless 是「除非」，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Staff check the equipment ____ to make sure that it is safe.",
+   "options": [
+    "regular",
+    "regularly",
+    "regulation",
+    "regulate"
+   ],
+   "answer": 1,
+   "explain": "修飾動詞 check 要用副詞 regularly。",
+   "notes": [
+    "regular 是形容詞，不能修飾動詞。",
+    "regularly 是副詞，正確。",
+    "regulation 是名詞「規定」。",
+    "regulate 是動詞「管制」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The hospital chose this model ____ its low cost.",
+   "options": [
+    "because",
+    "so that",
+    "even though",
+    "because of"
+   ],
+   "answer": 3,
+   "explain": "its low cost 是名詞片語，前面用 because of。",
+   "notes": [
+    "because 後面要接完整句子。",
+    "so that 後面要接完整句子。",
+    "even though 後面要接完整句子。",
+    "because of 後面接名詞，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "so that",
+    "in case of",
+    "due to",
+    "in spite of"
+   ],
+   "answer": 0,
+   "explain": "提早到是為了「以便」填表，後面又是完整句子，用 so that。",
+   "notes": [
+    "so that 表示目的，後面接句子，正確。",
+    "in case of 後面接名詞。",
+    "due to 後面接名詞。",
+    "in spite of 後面接名詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "paid",
+    "spent",
+    "bought",
+    "charged"
+   ],
+   "answer": 3,
+   "explain": "be charged a fee 表示「被收取費用」。",
+   "notes": [
+    "be paid 是「收到付款」，意思相反。",
+    "spent 是「花費」，不能這樣用。",
+    "bought 是「購買」，意思不通。",
+    "be charged 表示被收費，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the article mainly about?",
+   "options": [
+    "The history of an island in Florida",
+    "The first chimpanzee to receive a pacemaker",
+    "A company that trains animals",
+    "A new law about research laboratories"
+   ],
+   "answer": 1,
+   "explain": "第一段點出主旨：Roger 是第一隻裝上心律調節器的黑猩猩。",
+   "notes": [
+    "島嶼只是 Roger 居住的地方。",
+    "符合全文主旨，正確。",
+    "文章提到的公司是捐贈裝置，不是訓練動物。",
+    "文章沒有提到新法律。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How did staff discover Roger's problem?",
+   "options": [
+    "He stopped eating.",
+    "He hurt his finger.",
+    "Tests showed a slow heartbeat.",
+    "Visitors reported it."
+   ],
+   "answer": 2,
+   "explain": "第三段說檢查顯示他的心跳有時每分鐘只有 35 下。",
+   "notes": [
+    "文章沒有說他不吃東西。",
+    "手指是用來做檢查的，沒有受傷。",
+    "和第三段一致，正確。",
+    "文章沒有提到訪客通報。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why was a pacemaker without wires chosen?",
+   "options": [
+    "Wires can move in an active chimp.",
+    "It was made for children.",
+    "Roger disliked the color of the wires.",
+    "Wires were too expensive."
+   ],
+   "answer": 0,
+   "explain": "第四段說導線在活動力強的黑猩猩體內可能會移位。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有說是為兒童設計。",
+    "文章沒有提到顏色。",
+    "文章沒有說導線太貴。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does Ilana Kutinsky suggest about pacemakers for apes?",
+   "options": [
+    "They should be given to every ape.",
+    "They have no risks.",
+    "They are no longer produced.",
+    "They are unlikely to become common."
+   ],
+   "answer": 3,
+   "explain": "第五段說她認為因風險、費用與時間，不太可能普及。",
+   "notes": [
+    "她認為不會普遍使用。",
+    "她提到風險是原因之一。",
+    "文章沒有說停止生產。",
+    "和第五段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "full": "完全的",
+  "call": "稱為",
+  "save": "拯救（庇護所名稱）",
+  "lead": "領導；主要的（leading）",
+  "part": "參與（take part）",
+  "time": "次；時間",
+  "physical": "身體的",
+  "sign": "徵兆、跡象",
+  "condition": "疾病",
+  "right": "合適的",
+  "place": "位置（out of place 移位）；放置",
+  "model": "機型",
+  "great": "大型的（great apes 大型猿類）"
+ }
+}

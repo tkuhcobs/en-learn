@@ -1,0 +1,223 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Giant Radishes Become Art in Mexico",
+ "titleZh": "墨西哥巨型櫻桃蘿蔔變身藝術品",
+ "source": {
+  "name": "Mexico News Daily",
+  "url": "https://mexiconewsdaily.com/culture/oaxacas-humble-radish-gets-its-big-christmas-moment/",
+  "date": "2026-12-24"
+ },
+ "paragraphs": [
+  {
+   "en": "Many people eat radishes in a salad. In the Mexican city of Oaxaca, people also turn them into art.",
+   "zh": "很多人把櫻桃蘿蔔放進沙拉裡吃。在墨西哥的瓦哈卡市，人們還把它變成藝術品。"
+  },
+  {
+   "en": "Every year on December 23, the city holds the Night of the Radishes. This year, about 23,000 people came to see it.",
+   "zh": "每年 12 月 23 日，這座城市都會舉辦「蘿蔔之夜」。今年約有 23,000 人前來參觀。"
+  },
+  {
+   "en": "Artists cut the radishes into many shapes. Their works show traditional dances, famous buildings, and Christmas scenes. Some artists use dried flowers or corn husks instead.",
+   "zh": "藝術家把蘿蔔雕刻成許多形狀，作品呈現傳統舞蹈、知名建築和聖誕場景。有些藝術家則改用乾燥花或玉米殼創作。"
+  },
+  {
+   "en": "These radishes are very big. They can be more than 50 centimeters long, and some weigh over three kilograms. This year, more than 100 farmers grew 14 tons of them near the city. Before the show, artists spray their works with water for 48 hours.",
+   "zh": "這些蘿蔔非常大，長度可超過 50 公分，有些重量超過三公斤。今年有 100 多位農民在城市附近種出 14 公噸的蘿蔔。展出前，藝術家會連續 48 小時為作品噴水。"
+  },
+  {
+   "en": "The festival began in 1897. That year, the mayor held the first show of market stalls with radish decorations. This year, two artists won first place with a radish scene about bells and music. Children can also join, because the festival has a special group for them.",
+   "zh": "這個節慶始於 1897 年。那一年，市長首次舉辦了以蘿蔔裝飾攤位的展覽。今年，兩位藝術家以一件關於鐘聲與音樂的蘿蔔作品獲得第一名。孩子也能參加，因為活動特別設有兒童組。"
+  }
+ ],
+ "cloze": "NOTICE\nThe winter market will open at 9 a.m. this Saturday in front of City Hall. More than 50 farmers will (5) fresh fruit and vegetables. Parking is limited, so we ask visitors to come (6) bus.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The market ____ every Sunday morning.",
+   "options": [
+    "open",
+    "opening",
+    "to open",
+    "opens"
+   ],
+   "answer": 3,
+   "explain": "every Sunday 表示固定習慣，主詞是單數，動詞用 opens。",
+   "notes": [
+    "主詞 The market 是單數，動詞要用第三人稱單數形。",
+    "opening 不能單獨當主要動詞。",
+    "to open 不能當主要動詞。",
+    "opens 是現在式第三人稱單數，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The artist turned an old box ____ a beautiful lamp.",
+   "options": [
+    "into",
+    "for",
+    "at",
+    "of"
+   ],
+   "answer": 0,
+   "explain": "turn 後面配 into，表示「把……變成……」。",
+   "notes": [
+    "turn into 表示變成，正確。",
+    "for 不表示變化的結果。",
+    "at 不表示變化的結果。",
+    "of 不表示變化的結果。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The city holds a ____ music festival in December.",
+   "options": [
+    "tradition",
+    "traditions",
+    "traditional",
+    "traditionally"
+   ],
+   "answer": 2,
+   "explain": "修飾名詞 music festival 要用形容詞 traditional。",
+   "notes": [
+    "tradition 是名詞。",
+    "traditions 是複數名詞。",
+    "traditional 是形容詞，正確。",
+    "traditionally 是副詞，不能修飾名詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new bag ____ only two kilograms.",
+   "options": [
+    "costs",
+    "weighs",
+    "buys",
+    "counts"
+   ],
+   "answer": 1,
+   "explain": "two kilograms 是重量，動詞用 weigh（重量為）。",
+   "notes": [
+    "costs 後面接價錢。",
+    "weighs 後面接重量，正確。",
+    "buys 是「購買」，袋子不會買東西。",
+    "counts 是「計算」，意思不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "sold",
+    "selling",
+    "sell",
+    "sells"
+   ],
+   "answer": 2,
+   "explain": "助動詞 will 後面接原形動詞 sell。",
+   "notes": [
+    "sold 是過去式或過去分詞。",
+    "selling 前面需要 be 動詞。",
+    "will 後面接原形，正確。",
+    "sells 是第三人稱單數形。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "by",
+    "on",
+    "with",
+    "in"
+   ],
+   "answer": 0,
+   "explain": "by 加交通工具（不加冠詞）表示搭乘方式。",
+   "notes": [
+    "by bus 表示搭公車，正確。",
+    "on 後面要說 a bus 或 the bus。",
+    "with bus 不是正確用法。",
+    "in bus 不是正確用法。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When is the Night of the Radishes held?",
+   "options": [
+    "On January 1",
+    "On December 23",
+    "On the last Sunday of the year",
+    "On December 24"
+   ],
+   "answer": 1,
+   "explain": "第二段寫到 Every year on December 23。",
+   "notes": [
+    "文章沒有提到 1 月 1 日。",
+    "和第二段一致，正確。",
+    "日期固定，不是看星期幾。",
+    "日期差了一天。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the radishes?",
+   "options": [
+    "They all weigh 14 tons each.",
+    "They are grown by children.",
+    "They are smaller than usual.",
+    "They can be over 50 centimeters long."
+   ],
+   "answer": 3,
+   "explain": "第四段說蘿蔔長度可超過 50 公分。",
+   "notes": [
+    "14 公噸是總產量，不是每顆的重量。",
+    "種植的是農民。",
+    "文章說這些蘿蔔非常大。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do artists do before the show?",
+   "options": [
+    "They cook the radishes.",
+    "They sell their works.",
+    "They spray the works with water.",
+    "They paint the city buildings."
+   ],
+   "answer": 2,
+   "explain": "第四段最後說展出前會噴水 48 小時。",
+   "notes": [
+    "文章沒有說烹煮蘿蔔。",
+    "文章沒有說販售作品。",
+    "和第四段一致，正確。",
+    "文章沒有說粉刷建築。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happened in 1897?",
+   "options": [
+    "The first radish show was held.",
+    "The city was built.",
+    "Children won first place.",
+    "A new kind of radish was found."
+   ],
+   "answer": 0,
+   "explain": "第五段說節慶始於 1897 年，當時市長舉辦第一次展覽。",
+   "notes": [
+    "和第五段一致，正確。",
+    "文章沒有說城市何時建立。",
+    "文章沒有說兒童得到第一名。",
+    "文章沒有提到新品種。"
+   ]
+  }
+ ],
+ "senses": {
+  "hold": "舉辦",
+  "shape": "形狀",
+  "work": "作品",
+  "weigh": "重量為",
+  "place": "名次（first place 第一名）"
+ }
+}

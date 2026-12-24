@@ -1,0 +1,248 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "Could Some Adults Under 40 Benefit from Statins?",
+ "titleZh": "40 歲以下的人也該考慮服用他汀類藥物嗎？",
+ "source": {
+  "name": "Epocrates",
+  "url": "https://www.epocrates.com/online/article/statins-before-age-40-study-adds-evidence-for-high-risk-adults",
+  "date": "2026-12-21"
+ },
+ "paragraphs": [
+  {
+   "en": "Statins, which reduce the so-called bad cholesterol in the blood, have long been known to prevent heart attacks and strokes in middle-aged and older people. Whether they offer similar protection to younger adults has been far less certain. A large study from Hong Kong now provides fresh evidence, although it stops short of proof.",
+   "zh": "他汀類藥物能降低血液中所謂的壞膽固醇，長久以來已知可為中老年人預防心臟病發作和中風。但它們是否能為較年輕的成人提供類似的保護，一直不太確定。香港一項大型研究如今提供了新證據，不過還稱不上證明。"
+  },
+  {
+   "en": "Researchers at the University of Hong Kong examined the electronic health records of 19,900 adults aged 18 to 39, all of whom were considered to be at high risk of cardiovascular disease. In addition to raised cholesterol, they had other risk factors, such as diabetes or kidney problems. The records dated from 2008 to 2021, and the participants were followed until the end of 2022.",
+   "zh": "香港大學的研究人員檢視了 19,900 名 18 至 39 歲成人的電子病歷，這些人都被認為屬於心血管疾病高風險群。除了膽固醇偏高，他們還有其他風險因素，例如糖尿病或腎臟問題。病歷資料的時間為 2008 年至 2021 年，參與者追蹤至 2022 年底。"
+  },
+  {
+   "en": "Rather than assigning patients to different treatments, the team used existing data to imitate the design of a clinical trial. It then compared people who took statins continuously with people who did not take them at all.",
+   "zh": "研究團隊並未把病人分配到不同的治療組，而是利用現有資料模擬臨床試驗的設計，再比較持續服用他汀類藥物的人與完全沒有服用的人。"
+  },
+  {
+   "en": "Over five years, continuous use was associated with a 26 percent lower relative risk of heart attack, stroke, or heart failure. In absolute terms, however, the difference was modest. The estimated risk was 1.53 percent among continuous users and 2.05 percent among nonusers, or roughly five fewer cases for every 1,000 people. The main analysis found no significant difference in deaths from all causes.",
+   "zh": "五年期間，持續用藥與心臟病發作、中風或心臟衰竭的相對風險降低 26% 有關。但從絕對數字來看，差異並不大：持續用藥者的估計風險是 1.53%，未用藥者是 2.05%，相當於每 1,000 人大約少五例。主要分析並未發現全因死亡有顯著差異。"
+  },
+  {
+   "en": "Safety was also examined. Muscle disease, a known concern with these drugs, was recorded in 1.76 percent of continuous users and 1.31 percent of nonusers, but the gap was not statistically significant. Nor was there a significant difference in liver problems.",
+   "zh": "研究也檢視了安全性。肌肉病變是這類藥物已知的疑慮，持續用藥者中有 1.76% 出現，未用藥者則為 1.31%，但差距未達統計上的顯著程度。肝臟問題方面同樣沒有顯著差異。"
+  },
+  {
+   "en": "The results should be interpreted with caution. Because the study was observational, it cannot establish that statins directly caused the reduction, and other differences between the two groups may have influenced the outcome. Longer studies are needed to determine whether the benefits last into later life and whether decades of treatment are safe.",
+   "zh": "解讀這些結果必須謹慎。由於這是觀察性研究，無法確定風險降低是他汀類藥物直接造成的，兩組之間的其他差異也可能影響了結果。還需要更長期的研究，才能確定益處是否會延續到晚年，以及數十年的治療是否安全。"
+  },
+  {
+   "en": "The findings do not suggest that every young adult needs medication, since the study looked only at people at high risk. The authors also stress that a prescription alone achieves little unless patients receive support to keep taking the medicine. For those who may qualify, the sensible first step is a conversation with a doctor about both the benefits and the side effects.",
+   "zh": "研究結果並不表示每個年輕人都需要用藥，因為研究只觀察了高風險族群。作者也強調，除非病人獲得支持、持續服藥，否則光有處方效果有限。對可能符合條件的人來說，明智的第一步是和醫生談談藥物的益處與副作用。"
+  }
+ ],
+ "cloze": "Dear Mr. Brown,\nOur records indicate that your prescription will expire at the end of this month. To avoid any interruption in your treatment, please schedule an appointment with your doctor (5). If you have recently changed your address or insurance, please bring the (6) documents with you.\nCity Medical Center",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The new treatment proved ____ more effective than the old one.",
+   "options": [
+    "significant",
+    "significance",
+    "signify",
+    "significantly"
+   ],
+   "answer": 3,
+   "explain": "修飾比較級 more effective 要用副詞 significantly。",
+   "notes": [
+    "significant 是形容詞，不能修飾比較級。",
+    "significance 是名詞。",
+    "signify 是動詞「表示」。",
+    "significantly 是副詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Patients should not stop taking the medicine ____ their doctor tells them to.",
+   "options": [
+    "unless",
+    "because",
+    "whereas",
+    "so"
+   ],
+   "answer": 0,
+   "explain": "表示「除非醫生指示，否則不要停藥」，用 unless。",
+   "notes": [
+    "unless 是「除非」，正確。",
+    "because 會變成「因為醫生叫他們停，所以不要停」，語意矛盾。",
+    "whereas 表示對比，語意不合。",
+    "so 表示結果，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the study was small, its results attracted worldwide attention.",
+   "options": [
+    "In spite",
+    "Even though",
+    "Regardless",
+    "However"
+   ],
+   "answer": 1,
+   "explain": "後面是完整句子，且前後語意相反，用 Even though。",
+   "notes": [
+    "In spite 必須加 of，且後面接名詞。",
+    "Even though 是「儘管」，後面接句子，正確。",
+    "Regardless 必須加 of 才能接名詞。",
+    "However 是副詞，不能連接這兩個句子。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The hospital plans to ____ a survey of patient satisfaction next month.",
+   "options": [
+    "contain",
+    "consist",
+    "conduct",
+    "convince"
+   ],
+   "answer": 2,
+   "explain": "conduct a survey 是固定搭配，意思是「進行調查」。",
+   "notes": [
+    "contain 是「包含」。",
+    "consist 要用 consist of，意思是「由……組成」。",
+    "conduct 是「進行」，正確。",
+    "convince 是「說服」，後面接人。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "prompt",
+    "promptly",
+    "prompted",
+    "promptness"
+   ],
+   "answer": 1,
+   "explain": "修飾動詞 schedule 要用副詞 promptly（儘快）。",
+   "notes": [
+    "prompt 在這裡是形容詞，不能修飾動詞。",
+    "promptly 是副詞，正確。",
+    "prompted 是動詞過去式或過去分詞。",
+    "promptness 是名詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "relevant",
+    "reluctant",
+    "relative",
+    "relieved"
+   ],
+   "answer": 0,
+   "explain": "「相關文件」用 relevant documents。",
+   "notes": [
+    "relevant 是「相關的」，正確。",
+    "reluctant 是「不情願的」。",
+    "relative 是「相對的」。",
+    "relieved 是「感到安心的」。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was the purpose of the study?",
+   "options": [
+    "To develop a cheaper type of statin",
+    "To compare hospitals in Hong Kong",
+    "To find out why young adults have diabetes",
+    "To examine the effects of statins in high-risk young adults"
+   ],
+   "answer": 3,
+   "explain": "第一、二段說明研究要了解他汀類藥物對高風險年輕成人的效果。",
+   "notes": [
+    "文章沒有提到開發新藥。",
+    "文章沒有比較醫院。",
+    "糖尿病只是風險因素之一。",
+    "和第一、二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is stated about the difference in risk?",
+   "options": [
+    "It was large in absolute terms.",
+    "It was found only in older people.",
+    "It was about five cases per 1,000 people.",
+    "It disappeared after one year."
+   ],
+   "answer": 2,
+   "explain": "第四段說大約每 1,000 人少五例。",
+   "notes": [
+    "文章說絕對差異不大。",
+    "研究對象是 18 至 39 歲的人。",
+    "和第四段一致，正確。",
+    "文章沒有說一年後消失。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why can the study not prove that statins caused the reduction?",
+   "options": [
+    "It was observational.",
+    "It included too few people.",
+    "It was not published.",
+    "It lasted only a few weeks."
+   ],
+   "answer": 0,
+   "explain": "第六段說因為是觀察性研究，無法確定因果關係。",
+   "notes": [
+    "和第六段一致，正確。",
+    "研究有 19,900 人，文章沒有說人數太少。",
+    "文章沒有說研究未發表。",
+    "研究觀察了五年的風險。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "The word “modest” in paragraph 4 is closest in meaning to",
+   "options": [
+    "polite",
+    "unexpected",
+    "fairly small",
+    "harmful"
+   ],
+   "answer": 2,
+   "explain": "modest 在這裡形容差異「不大」，最接近 fairly small。",
+   "notes": [
+    "modest 形容人時可指謙虛，但這裡形容差異大小。",
+    "unexpected 是「意外的」。",
+    "fairly small 是「相當小的」，正確。",
+    "harmful 是「有害的」。"
+   ]
+  }
+ ],
+ "senses": {
+  "modest": "不大的",
+  "call": "稱為（so-called 所謂的）",
+  "age": "……歲的（aged）",
+  "far": "……得多（修飾比較級）",
+  "study": "研究",
+  "raise": "偏高的（raised）",
+  "rather": "而不是（rather than）",
+  "patient": "病人",
+  "then": "接著",
+  "relative": "相對的",
+  "term": "方面（in absolute terms 從絕對數字來看）",
+  "there": "（there was）有",
+  "caution": "謹慎",
+  "last": "持續",
+  "suggest": "顯示、意味著",
+  "look": "觀察、檢視（look at）",
+  "stress": "強調",
+  "alone": "單單、僅僅",
+  "support": "支持、協助",
+  "keep": "持續（做某事）",
+  "medicine": "藥物",
+  "date": "始於（date from）"
+ }
+}

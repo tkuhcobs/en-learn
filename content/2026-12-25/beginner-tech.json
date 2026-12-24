@@ -1,0 +1,234 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "Baby Elephant Finds Her Family Again",
+ "titleZh": "走失小象重回家人身邊",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+  "date": "2026-12-23"
+ },
+ "paragraphs": [
+  {
+   "en": "One day, a baby elephant walked into a tourist camp in northern Kenya. She was only four months old, and she was alone.",
+   "zh": "有一天，一頭小象走進肯亞北部的一處觀光營地。牠只有四個月大，而且孤零零的。"
+  },
+  {
+   "en": "Workers at the camp called a team of scientists from Colorado State University. About 40 elephant families live in the nearby reserve. The team looked for a family with a missing baby.",
+   "zh": "營地的工作人員聯絡了科羅拉多州立大學的科學家團隊。附近的保護區約有 40 個大象家族，團隊便去尋找少了一頭小象的家族。"
+  },
+  {
+   "en": "The scientists gave the baby water and a mud bath to keep her cool. Then they took her to the right family. Her aunt Adelaide called out, and the baby answered. Soon the whole family stood around her and made loud sounds.",
+   "zh": "科學家給小象喝水，還讓牠洗泥巴浴降溫，然後帶牠去找牠的家族。阿姨 Adelaide 發出叫聲，小象也回應了。很快地，全家都圍在牠身邊，發出響亮的聲音。"
+  },
+  {
+   "en": "The next morning, the baby was lying still near the river. The scientists were worried, but she was only sleeping. About an hour later, she woke up and called. Her family came back and helped her.",
+   "zh": "隔天早上，小象躺在河邊一動也不動。科學家很擔心，但牠只是在睡覺。大約一小時後，牠醒來並發出叫聲，家人便回來幫助牠。"
+  },
+  {
+   "en": "Sadly, the baby's mother had died. But two aunts cared for her, and one of them gave her milk.",
+   "zh": "令人難過的是，小象的媽媽已經死了。不過有兩位阿姨照顧牠，其中一位還餵牠喝奶。"
+  },
+  {
+   "en": "The team uses drones to study elephants. Some elephants also wear GPS collars that get power from the sun.",
+   "zh": "這個團隊使用無人機研究大象。有些大象還戴著 GPS 項圈，項圈靠太陽能供電。"
+  }
+ ],
+ "cloze": "Dear Mr. Brown,\nThank you for visiting our animal park last Saturday. We hope you enjoyed (5) the elephants. Next month, we will open a new area for birds. You can buy tickets on our website (6) at the front gate.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The scientists ____ for the lost animal all day yesterday.",
+   "options": [
+    "look",
+    "looked",
+    "looks",
+    "looking"
+   ],
+   "answer": 1,
+   "explain": "yesterday 表示過去時間，動詞用過去式 looked。",
+   "notes": [
+    "look 是原形，不能配 yesterday。",
+    "looked 是過去式，正確。",
+    "looks 是現在式第三人稱單數。",
+    "looking 不能單獨當主要動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Ms. Lee takes good care ____ the animals at the park.",
+   "options": [
+    "at",
+    "with",
+    "by",
+    "of"
+   ],
+   "answer": 3,
+   "explain": "take care of 是固定用法，意思是「照顧」。",
+   "notes": [
+    "take care at 不是「照顧」的用法。",
+    "take care with 是「小心處理」，且這裡要表示照顧動物。",
+    "by 不和 take care 連用表示照顧。",
+    "take care of 表示照顧，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The baby elephant is ____ than her aunt.",
+   "options": [
+    "small",
+    "smallest",
+    "smaller",
+    "as small"
+   ],
+   "answer": 2,
+   "explain": "than 前面要用比較級 smaller。",
+   "notes": [
+    "small 是原級，不能配 than。",
+    "smallest 是最高級。",
+    "smaller 是比較級，正確。",
+    "as small 要配 as，不配 than。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The park has two gates, and ____ are open today.",
+   "options": [
+    "both",
+    "every",
+    "it",
+    "this"
+   ],
+   "answer": 0,
+   "explain": "兩個大門都開著，用代名詞 both，後面接複數動詞 are。",
+   "notes": [
+    "both 指兩者都，正確。",
+    "every 不能單獨當主詞。",
+    "it 是單數，不能配 are。",
+    "this 是單數，不能配 are。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "see",
+    "seeing",
+    "saw",
+    "to seeing"
+   ],
+   "answer": 1,
+   "explain": "enjoy 後面接動名詞 seeing。",
+   "notes": [
+    "enjoyed 後面不能接原形動詞。",
+    "enjoy 加動名詞，正確。",
+    "saw 是過去式，不能接在 enjoyed 後面。",
+    "enjoy 後面不加 to。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "so",
+    "because",
+    "but",
+    "or"
+   ],
+   "answer": 3,
+   "explain": "網站和大門是兩種買票的選擇，用 or（或者）。",
+   "notes": [
+    "so 表示結果。",
+    "because 表示原因，後面要接句子。",
+    "but 表示轉折，語意不合。",
+    "or 連接兩個選擇，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How old was the baby elephant?",
+   "options": [
+    "Four months",
+    "One year",
+    "Forty days",
+    "Two years"
+   ],
+   "answer": 0,
+   "explain": "第一段寫到 only four months old。",
+   "notes": [
+    "和第一段一致，正確。",
+    "文章沒有說一歲。",
+    "40 是大象家族的數量，不是天數。",
+    "文章沒有說兩歲。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did the team give the baby a mud bath?",
+   "options": [
+    "To make her sleep",
+    "To clean her collar",
+    "To keep her cool",
+    "To hide her smell"
+   ],
+   "answer": 2,
+   "explain": "第三段說泥巴浴是為了讓小象保持涼爽。",
+   "notes": [
+    "文章沒有說是為了讓牠睡覺。",
+    "文章沒有說小象戴著項圈。",
+    "和第三段一致，正確。",
+    "文章沒有提到氣味。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happened the next morning?",
+   "options": [
+    "The family left the reserve.",
+    "The baby woke up and called.",
+    "The mother came back.",
+    "The camp closed."
+   ],
+   "answer": 1,
+   "explain": "第四段說小象醒來並發出叫聲，家人便回來幫助牠。",
+   "notes": [
+    "文章沒有說家族離開保護區。",
+    "和第四段一致，正確。",
+    "小象的媽媽已經死了。",
+    "文章沒有說營地關閉。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who gave the baby milk?",
+   "options": [
+    "A scientist",
+    "A camp worker",
+    "Her mother",
+    "One of her aunts"
+   ],
+   "answer": 3,
+   "explain": "第五段說兩位阿姨照顧牠，其中一位餵牠喝奶。",
+   "notes": [
+    "科學家給的是水和泥巴浴。",
+    "營地人員是負責聯絡科學家。",
+    "媽媽已經死了。",
+    "和第五段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "alone": "獨自",
+  "call": "打電話聯絡；發出叫聲",
+  "state": "州",
+  "look": "尋找（look for）",
+  "keep": "使保持",
+  "then": "接著",
+  "right": "正確的",
+  "sound": "聲音",
+  "care": "照顧（care for）",
+  "study": "研究",
+  "get": "得到",
+  "reserve": "保護區"
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "Scientists Build a Christmas Tree from a Single Molecule",
+ "titleZh": "科學家用單一分子打造聖誕樹",
+ "source": {
+  "name": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
+  "date": "2026-12-21"
+ },
+ "paragraphs": [
+  {
+   "en": "It has been described as the smallest Christmas tree in the world. The tree is a single molecule made of just 56 atoms: 39 of carbon and 17 of hydrogen. It is only 1.3 nanometers tall. About 50,000 of these trees would fit across the width of a human hair.",
+   "zh": "它被形容為全世界最小的聖誕樹。這棵樹是單一分子，只由 56 個原子組成：39 個碳原子和 17 個氫原子，高度只有 1.3 奈米。大約 50,000 棵這樣的樹排在一起，才等於一根頭髮的寬度。"
+  },
+  {
+   "en": "The project began more than a year ago, when a laboratory in Portugal asked its researchers to design a holiday card. The card that year showed only a simple drawing of the molecule. A team led by physicist João Henriques then worked with partners in other countries to make a real one.",
+   "zh": "這項計畫始於一年多前，當時葡萄牙一間實驗室請研究人員設計節日賀卡。那年的賀卡上只有這個分子的簡單圖畫。後來，由物理學家 João Henriques 帶領的團隊與其他國家的夥伴合作，把它真正做了出來。"
+  },
+  {
+   "en": "First, chemists in Germany produced a starting molecule. Next, researchers in Switzerland placed it on a metal surface and heated it in a vacuum, a space with almost no air. When the temperature was carefully controlled, new bonds formed between carbon atoms, and the molecule took the shape of a tree by itself.",
+   "zh": "首先，德國的化學家製作出起始分子。接著，瑞士的研究人員把它放在金屬表面，並在幾乎沒有空氣的真空中加熱。只要仔細控制溫度，碳原子之間就會形成新的鍵結，分子便自行變成樹的形狀。"
+  },
+  {
+   "en": "In Portugal, Henriques studied the tree with two powerful microscopes. One uses an extremely sharp tip to map the surface. The other shows the molecule's quantum states, each of which has its own energy and pattern. By changing the voltage between the tip and the molecule, he could reveal different states.",
+   "zh": "在葡萄牙，Henriques 用兩台強大的顯微鏡研究這棵樹。其中一台使用極尖的探針描繪表面，另一台則顯示分子的量子態，每種量子態都有自己的能量和圖案。藉由改變探針與分子之間的電壓，他就能呈現不同的量子態。"
+  },
+  {
+   "en": "The researchers then gave each state its own color. As a result, the tree seems to light up in time with the song “Carol of the Bells.”",
+   "zh": "研究人員接著為每種量子態指定一種顏色。於是，這棵樹看起來就像隨著歌曲〈Carol of the Bells〉的節奏亮起來。"
+  },
+  {
+   "en": "The work also has a serious side. Henriques says quantum physics can often seem abstract, and he believes the tree brings its ideas closer to everyday life. Some team members are also developing carbon-based quantum systems for future technologies.",
+   "zh": "這項研究也有嚴肅的一面。Henriques 說，量子物理常讓人覺得抽象，他認為這棵樹能讓相關概念更貼近日常生活。部分團隊成員也正在為未來科技開發以碳為基礎的量子系統。"
+  }
+ ],
+ "cloze": "To: Laboratory staff\nThe microscope in Room 204 will be out of service this Wednesday (5) engineers install a new camera. If you need to use a microscope that day, please reserve (6) in Room 310. We are sorry for any trouble this may cause.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The surface must be ____ cleaned before the test begins.",
+   "options": [
+    "careful",
+    "care",
+    "carefully",
+    "caring"
+   ],
+   "answer": 2,
+   "explain": "修飾動詞 cleaned 要用副詞 carefully。",
+   "notes": [
+    "careful 是形容詞。",
+    "care 是名詞或動詞。",
+    "carefully 是副詞，正確。",
+    "caring 是形容詞「關懷的」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new laboratory is made ____ glass and metal.",
+   "options": [
+    "of",
+    "at",
+    "by",
+    "to"
+   ],
+   "answer": 0,
+   "explain": "be made of 表示「由……材料製成」。",
+   "notes": [
+    "be made of 接材料，正確。",
+    "at 不接材料。",
+    "by 後面接製作的人，不接材料。",
+    "to 不接材料。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The team ____ on this project since last year.",
+   "options": [
+    "works",
+    "has worked",
+    "is working",
+    "will work"
+   ],
+   "answer": 1,
+   "explain": "since last year 表示從過去持續到現在，用現在完成式。",
+   "notes": [
+    "works 是現在簡單式，不能配 since last year。",
+    "has worked 是現在完成式，正確。",
+    "is working 是現在進行式，不能配 since last year。",
+    "will work 是未來式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Each researcher must wear ____ own safety mask.",
+   "options": [
+    "them",
+    "they",
+    "theirs",
+    "their"
+   ],
+   "answer": 3,
+   "explain": "own 前面用所有格 their，可指不特定性別的單數。",
+   "notes": [
+    "them 是受格。",
+    "they 是主格。",
+    "theirs 後面不能再接名詞。",
+    "their own 表示自己的，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "during",
+    "until",
+    "while",
+    "despite"
+   ],
+   "answer": 2,
+   "explain": "後面是完整句子，表示「在工程師安裝的同時」，用 while。",
+   "notes": [
+    "during 後面接名詞，不接句子。",
+    "until 會變成「停用到安裝時才恢復」，語意不合。",
+    "while 表示同時，正確。",
+    "despite 後面接名詞，不接句子。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "one",
+    "it",
+    "them",
+    "other"
+   ],
+   "answer": 0,
+   "explain": "one 代替前面提到的不特定的 a microscope。",
+   "notes": [
+    "one 指任何一台顯微鏡，正確。",
+    "it 會指特定的那一台，也就是停用的那台，語意不合。",
+    "them 是複數，不能代替 a microscope。",
+    "other 是形容詞，不能單獨這樣用。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the tree made of?",
+   "options": [
+    "Wood and metal",
+    "Carbon and hydrogen atoms",
+    "Glass and paper",
+    "Human hair"
+   ],
+   "answer": 1,
+   "explain": "第一段說它由 39 個碳原子和 17 個氫原子組成。",
+   "notes": [
+    "金屬只是放置分子的表面。",
+    "和第一段一致，正確。",
+    "文章沒有提到玻璃或紙是材料。",
+    "頭髮只是用來比較大小。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did the project begin?",
+   "options": [
+    "A school needed a new tree.",
+    "A company wanted to sell lamps.",
+    "A song became popular online.",
+    "A laboratory wanted a holiday card."
+   ],
+   "answer": 3,
+   "explain": "第二段說實驗室請研究人員設計節日賀卡。",
+   "notes": [
+    "文章沒有提到學校。",
+    "文章沒有提到賣燈的公司。",
+    "歌曲是後來搭配的，不是起因。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the researchers in Switzerland do?",
+   "options": [
+    "They heated the molecule on a metal surface.",
+    "They designed the holiday card.",
+    "They wrote a song about the tree.",
+    "They bought two microscopes."
+   ],
+   "answer": 0,
+   "explain": "第三段說瑞士的研究人員把分子放在金屬表面上加熱。",
+   "notes": [
+    "和第三段一致，正確。",
+    "賀卡是葡萄牙實驗室要求設計的。",
+    "文章沒有說他們寫歌。",
+    "顯微鏡是在葡萄牙使用，文章也沒說是買的。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is suggested about the colors of the tree?",
+   "options": [
+    "They can be seen without a microscope.",
+    "They change with the weather.",
+    "They were chosen by the researchers.",
+    "They come from small lamps."
+   ],
+   "answer": 2,
+   "explain": "第五段說研究人員為每種量子態指定一種顏色。",
+   "notes": [
+    "這棵樹要用顯微鏡才能研究。",
+    "文章沒有提到天氣。",
+    "和第五段一致，正確。",
+    "文章沒有說用了小燈。"
+   ]
+  }
+ ],
+ "senses": {
+  "bond": "（化學）鍵結",
+  "state": "狀態（quantum state 量子態）",
+  "tip": "尖端、探針",
+  "lead": "帶領",
+  "then": "後來、接著",
+  "work": "合作；研究工作",
+  "place": "放置",
+  "space": "空間",
+  "form": "形成",
+  "shape": "形狀",
+  "study": "研究",
+  "sharp": "尖銳的",
+  "light": "亮起（light up）",
+  "time": "節奏（in time with 隨著……的節奏）",
+  "close": "貼近的"
+ }
+}
