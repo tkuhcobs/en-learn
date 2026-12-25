@@ -1,0 +1,223 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "COVID-19 Vaccines Still Work Well, Experts Say",
+ "titleZh": "專家：新冠疫苗保護力依然良好",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/23/covid-19-vaccines-remain-effective-against-severe-illness-and-death",
+  "date": "2026-12-23"
+ },
+ "paragraphs": [
+  {
+   "en": "COVID-19 is still with us. In 2026, it made people around the world seriously ill, and some of them died. But there is good news. The vaccines still work well.",
+   "zh": "新冠肺炎仍然存在。2026 年，世界各地都有人因此重病，也有人死亡。不過有個好消息：疫苗的效果依然良好。"
+  },
+  {
+   "en": "On Wednesday, the World Health Organization shared advice from a group of experts. The group met in December. It said that the vaccines still give strong protection against serious illness and death. They also work against the types of the virus that are spreading now.",
+   "zh": "星期三，世界衛生組織公布了一個專家小組的建議。該小組在 12 月開會，表示疫苗對重症和死亡仍有很強的保護力，對目前正在傳播的病毒類型也有效。"
+  },
+  {
+   "en": "The virus keeps changing. One type is becoming more common in several countries in Europe and the Americas. These countries also report more positive tests, and more people are going into the hospital.",
+   "zh": "病毒不斷改變。有一種類型在歐洲和美洲的幾個國家越來越常見。這些國家也通報陽性檢驗增加，住院的人也變多。"
+  },
+  {
+   "en": "Who needs the vaccine most? The organization says it is very important for people at high risk. They should not wait for a newer vaccine.",
+   "zh": "誰最需要接種疫苗？世界衛生組織表示，疫苗對高風險的人非常重要，他們不應該等待更新的疫苗。"
+  },
+  {
+   "en": "Experts have not found a clear season for COVID-19 yet. The disease began to spread in late 2019. The organization believes that it has killed about 20 million people.",
+   "zh": "專家還沒有發現新冠肺炎有明確的流行季節。這種疾病在 2019 年底開始傳播，世界衛生組織估計已造成約 2,000 萬人死亡。"
+  }
+ ],
+ "cloze": "To: All staff\nFree flu vaccines will be available in the meeting room this Friday. A nurse will be there (5) 9 a.m. to noon. You do not need an appointment, but please (6) your health card with you.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The doctor gave me some good ____ about my health.",
+   "options": [
+    "advise",
+    "advice",
+    "advised",
+    "adviser"
+   ],
+   "answer": 1,
+   "explain": "some good 後面要接名詞 advice（建議），而且它不可數。",
+   "notes": [
+    "advise 是動詞。",
+    "advice 是名詞，正確。",
+    "advised 是過去式。",
+    "adviser 是「顧問」，前面不用 some good 這樣的說法。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Many people are ____ for the bus in the rain.",
+   "options": [
+    "waiting",
+    "waited",
+    "wait",
+    "waits"
+   ],
+   "answer": 0,
+   "explain": "are 後面接現在分詞，表示正在進行。",
+   "notes": [
+    "are waiting 是現在進行式，正確。",
+    "waited 是過去式，不能接在 are 後面。",
+    "wait 是原形，不能接在 are 後面。",
+    "waits 是第三人稱單數，不能接在 are 後面。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This medicine is ____ than the old one.",
+   "options": [
+    "strong",
+    "strongest",
+    "stronger",
+    "strongly"
+   ],
+   "answer": 2,
+   "explain": "有 than，要用比較級。",
+   "notes": [
+    "strong 是原級，不能配 than。",
+    "strongest 是最高級，不能配 than。",
+    "stronger 是比較級，正確。",
+    "strongly 是副詞，也不是比較級。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The clinic is closed today, ____ you can come back tomorrow.",
+   "options": [
+    "because",
+    "if",
+    "than",
+    "but"
+   ],
+   "answer": 3,
+   "explain": "前後語意轉折：今天休息，但明天可以再來。",
+   "notes": [
+    "because 表示原因，語意不通。",
+    "if 表示條件，語意不通。",
+    "than 用在比較，不能連接這兩句。",
+    "but 表示轉折，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "from",
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": 0,
+   "explain": "from 和後面的 to 連用，表示「從……到……」。",
+   "notes": [
+    "from 9 a.m. to noon 表示時間範圍，正確。",
+    "at 只表示一個時間點，不能配後面的 to。",
+    "in 不接幾點鐘。",
+    "on 接日期或星期。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "brings",
+    "brought",
+    "bring",
+    "bringing"
+   ],
+   "answer": 2,
+   "explain": "please 後面用原形動詞，表示請求。",
+   "notes": [
+    "brings 是第三人稱單數。",
+    "brought 是過去式。",
+    "please bring 是祈使句，正確。",
+    "bringing 不能接在 please 後面當主要動詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the good news in the article?",
+   "options": [
+    "The virus is gone.",
+    "The vaccines still work well.",
+    "A new hospital is open.",
+    "Tests are now free."
+   ],
+   "answer": 1,
+   "explain": "第一段說好消息是疫苗的效果依然良好。",
+   "notes": [
+    "第一段說病毒仍然存在。",
+    "和第一段一致，正確。",
+    "文章沒有提到新醫院。",
+    "文章沒有提到檢驗免費。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When did the group of experts meet?",
+   "options": [
+    "In January",
+    "In October",
+    "In November",
+    "In December"
+   ],
+   "answer": 3,
+   "explain": "第二段寫到 The group met in December。",
+   "notes": [
+    "文章沒有提到 1 月。",
+    "文章沒有提到 10 月。",
+    "文章沒有提到 11 月。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What should people at high risk do?",
+   "options": [
+    "Get the vaccine without waiting",
+    "Stay in the hospital",
+    "Wait for a newer vaccine",
+    "Travel to another country"
+   ],
+   "answer": 0,
+   "explain": "第四段說疫苗對高風險的人很重要，而且不應該等待更新的疫苗。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有叫人待在醫院。",
+    "文章說不應該等。",
+    "文章沒有建議出國。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do experts still not know about COVID-19?",
+   "options": [
+    "When it began to spread",
+    "If it can kill people",
+    "If it has a clear season",
+    "If vaccines can help"
+   ],
+   "answer": 2,
+   "explain": "第五段說專家還沒有發現明確的流行季節。",
+   "notes": [
+    "文章說在 2019 年底開始傳播。",
+    "文章說已有許多人死亡。",
+    "和第五段一致，正確。",
+    "文章說疫苗有保護力。"
+   ]
+  }
+ ],
+ "senses": {
+  "work": "（疫苗）有效",
+  "there": "（there is）有",
+  "keep": "一直、持續",
+  "report": "通報",
+  "positive": "陽性的"
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "level": "intermediate",
+ "topic": "culture",
+ "title": "India Turns Government Buildings into a Giant Museum",
+ "titleZh": "印度把政府大樓變成巨型博物館",
+ "source": {
+  "name": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/smart-news/india-is-turning-new-delhis-colonial-era-government-complex-into-the-worlds-largest-museum-telling-5000-years-of-history-180990087/",
+  "date": "2026-12-18"
+ },
+ "paragraphs": [
+  {
+   "en": "For decades, two huge red buildings in New Delhi were at the center of India's government. In the future, they will be full of visitors. India is turning them into a national museum that will be larger than the Louvre in Paris.",
+   "zh": "數十年來，新德里兩棟巨大的紅色建築一直是印度政府的中心。將來，裡面會擠滿遊客。印度正把它們改建成國家博物館，規模將超過巴黎的羅浮宮。"
+  },
+  {
+   "en": "The British built North Block and South Block in 1931. After India became independent, its own government used them for important ministries. The last offices had moved out by November 2026.",
+   "zh": "英國人在 1931 年建造了北區大樓和南區大樓。印度獨立後，政府把它們當作重要部會的辦公室。到 2026 年 11 月，最後一批辦公室已經遷出。"
+  },
+  {
+   "en": "The project will cost about $345 million. The first gallery is expected to open in late 2027, and the whole museum should be finished in 2031. It will cover about one million square feet and is designed for up to 30,000 visitors a day. Seven courtyards will get glass roofs, and a building once used for horses will become a safe place to store objects.",
+   "zh": "這項計畫將花費約 3.45 億美元。第一個展廳預計在 2027 年底開放，整座博物館則預計在 2031 年完工。館區面積約 100 萬平方英尺，設計上每天最多可接待 3 萬名遊客。七個庭院將加上玻璃屋頂，舊馬廄則會變成安全存放文物的地方。"
+  },
+  {
+   "en": "The museum will tell the story of more than 5,000 years. However, its 900 rooms will not follow the order of time. They will be organized around 12 themes instead. The first gallery will be about beauty. It will show more than 1,000 objects, including jewels and the famous Dancing Girl, which is 4,500 years old.",
+   "zh": "博物館將述說超過 5,000 年的故事。不過，館內 900 間展室不會依照時間順序安排，而是以 12 個主題來規劃。第一個展廳的主題與美有關，將展出 1,000 多件物品，包括珠寶和有 4,500 年歷史的著名文物《跳舞女孩》。"
+  },
+  {
+   "en": "The collection will include about 1.8 million objects, but only 7,000 to 8,000 will be on display at any one time. To help visitors plan their route, a gallery that uses AI will work like a table of contents. Designer Kulapat Yantrasast believes that museums should do more than give information. He says they are now in “the business of inspiration.”",
+   "zh": "館藏將包括約 180 萬件文物，但同一時間只會展出 7,000 到 8,000 件。為了幫助遊客規劃路線，一個運用 AI 的展廳會發揮像目錄一樣的功能。設計師 Kulapat Yantrasast 認為，博物館不應該只是提供資訊。他說，博物館現在做的是「啟發人心的事業」。"
+  }
+ ],
+ "cloze": "Notice to visitors: The East Gallery will be closed from March 1 (5) we repair the roof. During this time, some paintings will be moved to the main hall. We are sorry for any trouble this may cause and look forward to (6) you again soon.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The new library is now ____ to the public every day.",
+   "options": [
+    "openly",
+    "open",
+    "opens",
+    "openness"
+   ],
+   "answer": 1,
+   "explain": "be open to the public 表示「對大眾開放」。",
+   "notes": [
+    "openly 是副詞，意思是「公開地」，不能描述圖書館的狀態。",
+    "open to the public 是固定用法，正確。",
+    "opens 是動詞，前面不能再有 is。",
+    "openness 是名詞，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The bridge ____ in 1931 by a British company.",
+   "options": [
+    "built",
+    "was built",
+    "has built",
+    "builds"
+   ],
+   "answer": 1,
+   "explain": "橋是被建造的，且有過去時間，用過去式被動語態。",
+   "notes": [
+    "少了 be 動詞，變成主動。",
+    "was built 是過去被動，正確。",
+    "has built 是主動，也不能配 in 1931。",
+    "builds 是現在主動。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Visitors can choose ____ three different routes.",
+   "options": [
+    "among",
+    "during",
+    "toward",
+    "since"
+   ],
+   "answer": 0,
+   "explain": "在三者或以上之中選擇，用 among。",
+   "notes": [
+    "choose among 表示從多個之中選擇，正確。",
+    "during 接一段時間。",
+    "toward 表示方向。",
+    "since 表示時間起點或原因。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The project is expected ____ in 2031.",
+   "options": [
+    "finish",
+    "finishing",
+    "to be finished",
+    "be finished"
+   ],
+   "answer": 2,
+   "explain": "be expected 後面接 to 加動詞，計畫是「被完成」。",
+   "notes": [
+    "少了 to，也不是被動。",
+    "be expected 後面不接現在分詞或動名詞。",
+    "to be finished 是正確句型。",
+    "少了 to。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "during",
+    "despite",
+    "unless",
+    "while"
+   ],
+   "answer": 3,
+   "explain": "後面是完整句子，表示「在……期間」，用 while。",
+   "notes": [
+    "during 後面接名詞。",
+    "despite 後面接名詞。",
+    "unless 是「除非」，語意不通。",
+    "while 接句子，表示同時進行，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "seeing",
+    "see",
+    "saw",
+    "seen"
+   ],
+   "answer": 0,
+   "explain": "look forward to 的 to 是介系詞，後面接動名詞。",
+   "notes": [
+    "look forward to seeing 正確。",
+    "see 是原形，不能接在介系詞 to 後面。",
+    "saw 是過去式。",
+    "seen 是過去分詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What were the two buildings used for before?",
+   "options": [
+    "Hotels",
+    "Private homes",
+    "Government offices",
+    "Schools"
+   ],
+   "answer": 2,
+   "explain": "第一、二段說它們是印度政府的中心，也是重要部會的辦公室。",
+   "notes": [
+    "文章沒有提到飯店。",
+    "文章沒有提到私人住宅。",
+    "和文章一致，正確。",
+    "文章沒有提到學校。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When is the first gallery expected to open?",
+   "options": [
+    "In November 2026",
+    "In late 2027",
+    "In early 2030",
+    "In 2031"
+   ],
+   "answer": 1,
+   "explain": "第三段說第一個展廳預計在 2027 年底開放。",
+   "notes": [
+    "這是最後一批辦公室遷出的時間。",
+    "和第三段一致，正確。",
+    "文章沒有提到 2030 年。",
+    "這是整座博物館預計完工的時間。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How will the rooms be organized?",
+   "options": [
+    "By the age of the objects",
+    "By the size of the objects",
+    "By the names of the artists",
+    "By theme"
+   ],
+   "answer": 3,
+   "explain": "第四段說展室以 12 個主題來規劃。",
+   "notes": [
+    "文章說不會依照時間順序。",
+    "文章沒有提到大小。",
+    "文章沒有提到藝術家名字。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the collection?",
+   "options": [
+    "Only a small part will be shown at one time.",
+    "All of it will be in the first gallery.",
+    "It comes only from Paris.",
+    "It has fewer than 8,000 objects."
+   ],
+   "answer": 0,
+   "explain": "第五段說館藏約 180 萬件，但同一時間只展出 7,000 到 8,000 件。",
+   "notes": [
+    "和第五段一致，正確。",
+    "第一個展廳只展出 1,000 多件。",
+    "文章提到巴黎只是比較規模。",
+    "這是展出的數量，不是館藏總數。"
+   ]
+  }
+ ],
+ "senses": {
+  "full": "滿的（full of 充滿）",
+  "block": "大樓（North Block 北區大樓）",
+  "last": "最後的",
+  "cover": "占地、涵蓋（面積）",
+  "square": "平方的",
+  "foot": "英尺",
+  "get": "得到、加裝",
+  "place": "地方",
+  "store": "存放",
+  "order": "順序（the order of time 時間順序）",
+  "time": "時間；（at any one time）同一時間",
+  "work": "發揮功能、運作"
+ }
+}

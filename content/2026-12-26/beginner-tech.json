@@ -1,0 +1,230 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "Parts of a Deer Can Glow, Scientists Find",
+ "titleZh": "科學家發現：鹿的身體有些部位會發光",
+ "source": {
+  "name": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+  "date": "2026-12-22"
+ },
+ "paragraphs": [
+  {
+   "en": "In a famous Christmas song, Rudolph the reindeer has a bright red nose. Real deer are different, but a new study has a surprise. Some parts of a deer can glow.",
+   "zh": "在一首有名的聖誕歌裡，馴鹿魯道夫有個發亮的紅鼻子。真正的鹿不一樣，但一項新研究帶來驚喜：鹿的身體有些部位會發光。"
+  },
+  {
+   "en": "Scientists studied the bodies of 48 white-tailed deer. In a lab, they used special light that is common at dawn and dusk. Deer are most active at these times.",
+   "zh": "科學家研究了 48 隻白尾鹿的遺體。他們在實驗室裡使用一種在黎明和黃昏時很常見的特殊光線。鹿在這些時候最活躍。"
+  },
+  {
+   "en": "The tail glowed. Some parts of the legs and feet glowed too. Young deer were less bright than adults. The glow was strongest in fall, when deer look for a mate.",
+   "zh": "鹿的尾巴會發光，腿和腳的一些部位也會。小鹿沒有成年鹿那麼亮。光在秋天最強，那正是鹿尋找伴侶的時候。"
+  },
+  {
+   "en": "How can this help deer? When they are afraid, they lift their tails and show the white part. The glow may help other deer see the tail and run the same way. People usually cannot see this glow.",
+   "zh": "這對鹿有什麼幫助？鹿害怕時會舉起尾巴，露出白色的部分。這種光也許能幫助其他鹿看見尾巴，往同一個方向跑。人類通常看不到這種光。"
+  },
+  {
+   "en": "There is still a lot to learn. The tests happened in a lab, not in nature. The team also did not test if deer can really see the glow. They hope to study it in the wild later.",
+   "zh": "還有很多事情需要了解。這些測試是在實驗室做的，不是在大自然中。研究團隊也沒有測試鹿是否真的看得到這種光。他們希望以後能在野外研究。"
+  }
+ ],
+ "cloze": "Come to the Night Walk at Green Park! You can see many animals that are active (5) night. Please wear warm clothes and good shoes. Do not use a bright light, because it can (6) the animals.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The stars are very ____ tonight.",
+   "options": [
+    "bright",
+    "brightly",
+    "brightness",
+    "brighten"
+   ],
+   "answer": 0,
+   "explain": "are 後面用形容詞描述主詞 stars。",
+   "notes": [
+    "bright 是形容詞，正確。",
+    "brightly 是副詞。",
+    "brightness 是名詞，不能這樣描述星星。",
+    "brighten 是動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "My sister is ____ of big dogs.",
+   "options": [
+    "interested",
+    "good",
+    "afraid",
+    "ready"
+   ],
+   "answer": 2,
+   "explain": "be afraid of 表示「害怕……」。",
+   "notes": [
+    "interested 要接 in。",
+    "good 要接 at。",
+    "be afraid of 是固定用法，正確。",
+    "ready 要接 for。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "We ____ a small deer in the park last night.",
+   "options": [
+    "see",
+    "saw",
+    "seen",
+    "sees"
+   ],
+   "answer": 1,
+   "explain": "last night 表示過去，用過去式 saw。",
+   "notes": [
+    "see 是現在式。",
+    "saw 是過去式，正確。",
+    "seen 是過去分詞，前面要有 have 或 be。",
+    "sees 是第三人稱單數現在式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "I hope ____ the zoo next week.",
+   "options": [
+    "visit",
+    "visiting",
+    "visited",
+    "to visit"
+   ],
+   "answer": 3,
+   "explain": "hope 後面接 to 加原形動詞。",
+   "notes": [
+    "兩個動詞不能直接連用。",
+    "hope 後面不接現在分詞或動名詞。",
+    "visited 是過去式，和 next week 不合。",
+    "hope to visit 是正確用法。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "of"
+   ],
+   "answer": 2,
+   "explain": "「在夜晚」的固定說法是 at night。",
+   "notes": [
+    "on 不能直接接 night。",
+    "in 要說 in the night，這裡沒有 the。",
+    "at night 是固定用法，正確。",
+    "of 語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "scare",
+    "scares",
+    "scaring",
+    "to scare"
+   ],
+   "answer": 0,
+   "explain": "助動詞 can 後面接原形動詞。",
+   "notes": [
+    "can scare 表示可能嚇到，正確。",
+    "can 後面不用第三人稱單數形。",
+    "can 後面不接現在分詞或動名詞。",
+    "can 後面不接 to。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the scientists study?",
+   "options": [
+    "Songs about animals",
+    "The bodies of deer",
+    "Lights in a city",
+    "Food for deer"
+   ],
+   "answer": 1,
+   "explain": "第二段說科學家研究了 48 隻白尾鹿的遺體。",
+   "notes": [
+    "歌曲只是文章開頭的例子。",
+    "和第二段一致，正確。",
+    "文章沒有提到城市燈光。",
+    "文章沒有提到鹿的食物。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When was the glow strongest?",
+   "options": [
+    "In spring",
+    "In summer",
+    "In winter",
+    "In fall"
+   ],
+   "answer": 3,
+   "explain": "第三段說光在秋天最強。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章說最強的是秋天。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do deer do when they are afraid?",
+   "options": [
+    "They lift their tails.",
+    "They close their eyes.",
+    "They make a loud sound.",
+    "They lie down."
+   ],
+   "answer": 0,
+   "explain": "第四段說鹿害怕時會舉起尾巴。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有提到閉眼睛。",
+    "文章沒有提到發出大聲音。",
+    "文章沒有提到躺下。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do the scientists still not know?",
+   "options": [
+    "If deer have white tails",
+    "If young deer can glow",
+    "If people can hear deer",
+    "If deer can see the glow"
+   ],
+   "answer": 3,
+   "explain": "第五段說團隊沒有測試鹿是否真的看得到這種光。",
+   "notes": [
+    "文章說尾巴有白色的部分。",
+    "文章說小鹿也會發光，只是較弱。",
+    "文章沒有談到這件事。",
+    "和第五段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "part": "部位",
+  "study": "研究",
+  "body": "遺體、身體",
+  "light": "光線",
+  "time": "時候",
+  "foot": "腳",
+  "too": "也",
+  "fall": "秋天",
+  "look": "尋找（look for）",
+  "way": "方向",
+  "there": "（there is）有",
+  "nature": "大自然"
+ }
+}

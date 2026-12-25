@@ -1,0 +1,226 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Two Dogs Help Protect Museum Objects",
+ "titleZh": "兩隻狗幫忙保護博物館藏品",
+ "source": {
+  "name": "Smithsonian Magazine",
+  "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/",
+  "date": "2026-12-22"
+ },
+ "paragraphs": [
+  {
+   "en": "Tarlie and Stan have an unusual job. They are Labrador dogs, and they work with museum objects in Adelaide, Australia. Tarlie is six years old, and Stan is seven.",
+   "zh": "塔莉和史丹有一份特別的工作。牠們是拉布拉多犬，在澳洲阿得雷德為博物館的藏品工作。塔莉六歲，史丹七歲。"
+  },
+  {
+   "en": "Museums often worry about small insects. Some young beetles and moths eat wool, fur, feathers, and silk. They can damage old objects.",
+   "zh": "博物館常常擔心小昆蟲。有些甲蟲和蛾的幼蟲會吃羊毛、毛皮、羽毛和絲綢，可能損壞古老的物品。"
+  },
+  {
+   "en": "These insects are hard to find. Some are only about two millimeters wide, and they hide in small cracks. People often notice them only after there is some damage. But the dogs can smell them early, even when there are only one or two.",
+   "zh": "這些昆蟲很難找。有些只有大約兩公釐寬，還會躲在小裂縫裡。人們常常等到出現損壞才注意到。但狗很早就能聞到牠們，即使只有一、兩隻也行。"
+  },
+  {
+   "en": "The two dogs work in different ways. Tarlie is careful and smells every box. Stan is quick. Together, they have checked more than 25,000 objects.",
+   "zh": "這兩隻狗的工作方式不同。塔莉很仔細，每個箱子都會聞。史丹則動作很快。牠們一起檢查了超過 25,000 件物品。"
+  },
+  {
+   "en": "Before this job, the dogs learned to find COVID-19. Their first tests with insects began in 2023. The team plans to share a full report in early 2027. This work may also help libraries and galleries in the future.",
+   "zh": "在做這份工作之前，兩隻狗學過找出新冠肺炎。牠們在 2023 年開始第一批昆蟲測試。團隊計劃在 2027 年初公布完整報告。這項工作將來也許還能幫助圖書館和美術館。"
+  }
+ ],
+ "cloze": "Welcome to the City Library. Please do not eat or drink near the old books. Food can bring insects, and they may (5) the paper. If you see an insect, please tell a member of our staff (6).",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "There are ____ old paintings in this museum.",
+   "options": [
+    "much",
+    "many",
+    "a little",
+    "every"
+   ],
+   "answer": 1,
+   "explain": "paintings 是可數複數名詞，用 many。",
+   "notes": [
+    "much 接不可數名詞。",
+    "many 接可數複數名詞，正確。",
+    "a little 接不可數名詞。",
+    "every 接單數名詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "My cat likes to hide ____ the bed.",
+   "options": [
+    "during",
+    "between",
+    "under",
+    "until"
+   ],
+   "answer": 2,
+   "explain": "貓躲在床底下，用 under。",
+   "notes": [
+    "during 接一段時間。",
+    "between 要有兩個東西。",
+    "under 表示「在……下面」，正確。",
+    "until 接時間。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The children ____ the museum every summer.",
+   "options": [
+    "visits",
+    "visiting",
+    "to visit",
+    "visit"
+   ],
+   "answer": 3,
+   "explain": "主詞 children 是複數，every summer 表示習慣，用現在式原形。",
+   "notes": [
+    "visits 配單數主詞。",
+    "visiting 不能單獨當主要動詞。",
+    "to visit 不能當主要動詞。",
+    "visit 配複數主詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new worker is very ____ and never breaks anything.",
+   "options": [
+    "careful",
+    "dirty",
+    "late",
+    "angry"
+   ],
+   "answer": 0,
+   "explain": "從不打破東西的人很「小心」。",
+   "notes": [
+    "careful 是「小心的」，正確。",
+    "dirty 是「骯髒的」，和後文無關。",
+    "late 是「遲到的」，和後文無關。",
+    "angry 是「生氣的」，和後文無關。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "damaged",
+    "damage",
+    "damages",
+    "damaging"
+   ],
+   "answer": 1,
+   "explain": "助動詞 may 後面接原形動詞。",
+   "notes": [
+    "may 後面不接過去式。",
+    "may damage 表示可能損壞，正確。",
+    "may 後面不用第三人稱單數形。",
+    "may 後面不接現在分詞或動名詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "yesterday",
+    "ago",
+    "so far",
+    "right away"
+   ],
+   "answer": 3,
+   "explain": "看到昆蟲要「馬上」告訴館員，用 right away。",
+   "notes": [
+    "yesterday 是昨天，不能用在這個請求。",
+    "ago 前面要有一段時間。",
+    "so far 是「到目前為止」，不能用在這個請求。",
+    "right away 表示馬上，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do Tarlie and Stan do?",
+   "options": [
+    "They look for insects.",
+    "They guard the door.",
+    "They carry boxes.",
+    "They play with visitors."
+   ],
+   "answer": 0,
+   "explain": "文章說牠們用鼻子找出會損壞藏品的昆蟲。",
+   "notes": [
+    "符合全文內容，正確。",
+    "文章沒有說牠們看門。",
+    "塔莉只是聞箱子，沒有搬。",
+    "文章沒有提到和遊客玩。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why are the insects hard to find?",
+   "options": [
+    "They can fly fast.",
+    "They come only at night.",
+    "They are very small and hide.",
+    "They look like feathers."
+   ],
+   "answer": 2,
+   "explain": "第三段說有些只有約兩公釐寬，還會躲在小裂縫裡。",
+   "notes": [
+    "文章沒有提到飛得快。",
+    "文章沒有提到只在晚上出現。",
+    "和第三段一致，正確。",
+    "文章沒有說牠們像羽毛。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How is Stan different from Tarlie?",
+   "options": [
+    "He is younger.",
+    "He works quickly.",
+    "He smells every box.",
+    "He does not like insects."
+   ],
+   "answer": 1,
+   "explain": "第四段說史丹動作很快。",
+   "notes": [
+    "史丹七歲，比塔莉大。",
+    "和第四段一致，正確。",
+    "每個箱子都聞的是塔莉。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the dogs learn to find first?",
+   "options": [
+    "Old books",
+    "Lost children",
+    "Silk",
+    "COVID-19"
+   ],
+   "answer": 3,
+   "explain": "第五段說在做這份工作之前，牠們學過找出新冠肺炎。",
+   "notes": [
+    "文章沒有提到找舊書。",
+    "文章沒有提到找走失的孩子。",
+    "絲綢是昆蟲吃的東西。",
+    "和第五段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "work": "工作",
+  "hard": "困難的",
+  "crack": "裂縫",
+  "notice": "注意到",
+  "there": "（there is）有",
+  "way": "方式",
+  "full": "完整的",
+  "report": "報告"
+ }
+}

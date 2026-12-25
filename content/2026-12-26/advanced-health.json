@@ -1,0 +1,240 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "How Fiber May Help to Control Blood Pressure",
+ "titleZh": "膳食纖維如何幫助控制血壓",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+  "date": "2026-12-24"
+ },
+ "paragraphs": [
+  {
+   "en": "High blood pressure affects one in three adults in Australia and is a leading risk factor for death worldwide. Eating more fiber is known to lower the risk of developing the condition, but the biological reasons have not been well understood. A study led by Monash University now offers a possible explanation, and it begins in the gut.",
+   "zh": "在澳洲，每三名成人就有一人有高血壓，而高血壓也是全球主要的死亡風險因子。已知多攝取膳食纖維可以降低罹患高血壓的風險，但其中的生物學原因一直不太清楚。由蒙納許大學主導的一項研究，現在提出了可能的解釋，而這要從腸道說起。"
+  },
+  {
+   "en": "When bacteria in the large intestine break down fiber, the environment there becomes more acidic. The researchers found that this acidity is itself a signal. It is detected by killer T cells, which are better known for fighting viruses and cancer. These immune cells carry a sensor called GPR65, and they use it to regulate how much inflammation they produce. Inflammation, in turn, can contribute to high blood pressure.",
+   "zh": "大腸裡的細菌分解纖維時，那裡的環境會變得更酸。研究人員發現，這種酸性本身就是一種訊號，會被殺手 T 細胞偵測到，而這種細胞較為人知的功能是對抗病毒和癌症。這些免疫細胞帶有稱為 GPR65 的感測器，並用它來調節自己產生多少發炎反應。而發炎反應又可能促成高血壓。"
+  },
+  {
+   "en": "To test the idea, the team turned to laboratory models. After only one week on a high-fiber diet, acidity in the large intestine had increased measurably. Models without the sensor, by contrast, developed high blood pressure even when nothing else had triggered it. Their hearts and kidneys became enlarged and scarred, and a high-fiber diet gave them considerably less protection.",
+   "zh": "為了驗證這個想法，團隊使用了實驗室模型。只吃了一週高纖飲食，大腸的酸性就有可測量的上升。相較之下，沒有這種感測器的模型，即使沒有其他誘因也出現了高血壓。它們的心臟和腎臟變大並形成疤痕，高纖飲食帶來的保護也明顯較少。"
+  },
+  {
+   "en": "A further experiment suggested that the immune cells were not merely reacting to the condition. When killer T cells without the sensor were transferred into models that had no immune cells of their own, blood pressure rose. The researchers concluded that these altered cells can actively drive the disease.",
+   "zh": "進一步的實驗顯示，這些免疫細胞並不只是對疾病做出反應。研究人員把缺少感測器的殺手 T 細胞，移植到本身沒有免疫細胞的模型後，血壓就上升了。他們因此認為，這些改變過的細胞能主動推動疾病發展。"
+  },
+  {
+   "en": "There are important limits, however. These experiments were not carried out in people. The human evidence comes from large genetic analyses, which linked the sensor to high blood pressure, an enlarged heart, and heart failure. Such links do not prove that the same process takes place in patients. In a separate study published earlier this year, the team also found that people with high blood pressure tend to have a less acidic gut.",
+   "zh": "不過，這項研究有重要的限制。這些實驗並不是在人身上進行的。人類方面的證據來自大型基因分析，分析結果顯示這種感測器與高血壓、心臟肥大和心臟衰竭有關。這樣的關聯並不能證明病人體內也發生同樣的過程。在今年稍早發表的另一項研究中，團隊也發現高血壓患者的腸道往往酸性較低。"
+  },
+  {
+   "en": "Professor Francine Marques, who led the research, said that the sensor could eventually become a target for new treatments, although this is a long-term prospect. Fiber itself, she noted, is cheap, safe, and widely available. Even so, fewer than one in five Australians are reported to eat enough of it.",
+   "zh": "主導研究的 Francine Marques 教授表示，這種感測器最終可能成為新療法的目標，但這是長期的展望。她指出，纖維本身便宜、安全，而且很容易取得。即便如此，據報導，攝取足夠纖維的澳洲人還不到五分之一。"
+  }
+ ],
+ "cloze": "To: All employees\nThe company cafeteria will introduce a new menu on January 11. Several dishes will be high in fiber, and nutritional information will be (5) displayed beside each item. We would appreciate your comments, (6) will help us to improve the menu further. Please send them to the cafeteria manager by the end of the month.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Regular exercise can significantly ____ the risk of heart disease.",
+   "options": [
+    "reducing",
+    "reduction",
+    "reduce",
+    "reduced"
+   ],
+   "answer": 2,
+   "explain": "助動詞 can 後面接原形動詞，中間的副詞不影響。",
+   "notes": [
+    "reducing 不能接在 can 後面。",
+    "reduction 是名詞。",
+    "reduce 是原形動詞，正確。",
+    "reduced 是過去式，不能接在 can 後面。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The committee has not yet reached a ____ on the proposal.",
+   "options": [
+    "conclusion",
+    "conclude",
+    "conclusive",
+    "conclusively"
+   ],
+   "answer": 0,
+   "explain": "a 後面接名詞，reach a conclusion 表示「得出結論」。",
+   "notes": [
+    "conclusion 是名詞，正確。",
+    "conclude 是動詞。",
+    "conclusive 是形容詞，後面缺少名詞。",
+    "conclusively 是副詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The clinic, ____ was renovated last year, now treats twice as many patients.",
+   "options": [
+    "that",
+    "where",
+    "who",
+    "which"
+   ],
+   "answer": 3,
+   "explain": "逗號後的補充子句，先行詞是物且空格當主詞，用 which。",
+   "notes": [
+    "that 不能用在逗號後的補充子句。",
+    "where 不能當子句的主詞。",
+    "who 指人。",
+    "which 指物並可當主詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Researchers warned that the results should be interpreted with ____.",
+   "options": [
+    "caution",
+    "cautious",
+    "cautiously",
+    "cautioned"
+   ],
+   "answer": 0,
+   "explain": "介系詞 with 後面接名詞，with caution 表示「謹慎地」。",
+   "notes": [
+    "with caution 是固定用法，正確。",
+    "cautious 是形容詞。",
+    "cautiously 是副詞。",
+    "cautioned 是動詞過去式。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "clear",
+    "clearly",
+    "clarity",
+    "clearer"
+   ],
+   "answer": 1,
+   "explain": "修飾過去分詞 displayed 要用副詞。",
+   "notes": [
+    "clear 是形容詞。",
+    "clearly 是副詞，正確。",
+    "clarity 是名詞。",
+    "clearer 是形容詞比較級。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "what",
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": 2,
+   "explain": "先行詞是 comments，空格在逗號後當子句主詞，用 which。",
+   "notes": [
+    "what 前面不能有先行詞。",
+    "who 指人。",
+    "which 指物，正確。",
+    "whose 後面要接名詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the main purpose of the article?",
+   "options": [
+    "To compare several high-fiber foods",
+    "To explain how fiber may affect blood pressure",
+    "To advertise a new treatment",
+    "To describe the history of Monash University"
+   ],
+   "answer": 1,
+   "explain": "全文說明纖維可能透過腸道酸性和免疫細胞影響血壓。",
+   "notes": [
+    "文章沒有比較各種食物。",
+    "符合全文主旨，正確。",
+    "文章沒有推銷療法，新療法只是長期展望。",
+    "文章沒有談大學的歷史。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "According to the article, what does GPR65 do?",
+   "options": [
+    "It breaks down fiber.",
+    "It kills bacteria in the gut.",
+    "It makes the intestine more acidic.",
+    "It allows immune cells to sense acidity."
+   ],
+   "answer": 3,
+   "explain": "第二段說 GPR65 是免疫細胞上的感測器，能偵測酸性。",
+   "notes": [
+    "分解纖維的是細菌。",
+    "文章沒有這樣說。",
+    "讓腸道變酸的是細菌分解纖維的過程。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happened when cells without the sensor were transferred?",
+   "options": [
+    "Blood pressure rose.",
+    "The heart became smaller.",
+    "Acidity disappeared.",
+    "The cells stopped working at once."
+   ],
+   "answer": 0,
+   "explain": "第四段說移植後血壓就上升了。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章提到的是心臟變大，而且是另一個實驗。",
+    "文章沒有這樣說。",
+    "文章說這些細胞能主動推動疾病。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What can be inferred about the findings?",
+   "options": [
+    "They have been confirmed in a large trial of patients.",
+    "They show that fiber is unsafe for some people.",
+    "They still need stronger evidence from humans.",
+    "They apply only to people in Australia."
+   ],
+   "answer": 2,
+   "explain": "第五段說實驗不是在人身上進行，人類證據只有基因關聯。",
+   "notes": [
+    "文章沒有提到這樣的病人試驗。",
+    "文章說纖維是安全的。",
+    "和第五段的限制相符，正確。",
+    "文章沒有這樣限制。"
+   ]
+  }
+ ],
+ "senses": {
+  "fiber": "膳食纖維",
+  "lead": "主要的；主導（研究）",
+  "condition": "疾病",
+  "study": "研究",
+  "there": "那裡；（there are）有",
+  "call": "稱為",
+  "much": "多少（how much）",
+  "contribute": "促成（contribute to）",
+  "model": "（實驗用的）模型",
+  "suggest": "顯示",
+  "drive": "推動、促成",
+  "place": "（take place）發生",
+  "patient": "病人",
+  "term": "（long-term）長期",
+  "note": "指出",
+  "australian": "澳洲人",
+  "report": "據報導、報告",
+  "break": "分解（break down）"
+ }
+}

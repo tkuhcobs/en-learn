@@ -1,0 +1,234 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "Swedish Scientists Turn Wood into a Clear, Strong Film",
+ "titleZh": "瑞典科學家把木材變成透明又堅固的薄膜",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+  "date": "2026-12-23"
+ },
+ "paragraphs": [
+  {
+   "en": "You cannot usually see through a piece of wood. Researchers at Linköping University in Sweden have changed that. They have turned wood into a material that is clear, strong, and easy to bend.",
+   "zh": "一般來說，你無法看穿一塊木頭。瑞典林雪平大學的研究人員改變了這一點。他們把木材變成一種透明、堅固又容易彎曲的材料。"
+  },
+  {
+   "en": "The team started with balsa, a very light wood that is used in boats, model planes, and the blades of wind turbines. According to Peter Olsén, an associate professor at the university, wood is mostly empty space. The researchers first removed two natural substances, lignin and hemicellulose. This left a frame made of cellulose.",
+   "zh": "團隊從輕木（巴沙木）著手，這種非常輕的木材常用於船隻、模型飛機和風力發電機的葉片。該校副教授 Peter Olsén 表示，木材大部分是空隙。研究人員先去除木質素和半纖維素這兩種天然物質，留下由纖維素構成的骨架。"
+  },
+  {
+   "en": "Next, they changed the cellulose with chemicals, washed it with acetone and water, and let it dry in the air. The process made the material denser and turned it into a transparent film. It depends only on chemistry, so the wood does not have to be pressed by a machine.",
+   "zh": "接著，他們用化學物質改變纖維素，以丙酮和水清洗，再讓它自然風乾。這個過程讓材料變得更緻密，成為透明的薄膜。整個方法只靠化學處理，因此木材不需要用機器加壓。"
+  },
+  {
+   "en": "How strong is the film? When its low density is considered, it can stand pulling forces about as well as aluminum. It is also several times stronger than common plastics such as nylon.",
+   "zh": "這種薄膜有多堅固？如果把它的低密度考慮進去，它承受拉力的能力大約和鋁相當，也比尼龍等常見塑膠強上好幾倍。"
+  },
+  {
+   "en": "The material could one day be a more sustainable choice than certain plastics and some building materials. Olsén says that the world has far more cellulose than fossil raw materials. Sweden also has large forests, so wood products could make the country less dependent on fossil resources.",
+   "zh": "與某些塑膠和部分建材相比，這種材料將來可能是更永續的選擇。Olsén 表示，世界上的纖維素遠比化石原料多。瑞典也有大片森林，因此木製產品可望降低該國對化石資源的依賴。"
+  },
+  {
+   "en": "However, the work is still at an early stage. The team can now make pieces that are thicker and slightly larger, but producing the film in factories will need more research. The process must also become better for the environment before the material can compete with others.",
+   "zh": "不過，這項研究仍在早期階段。團隊現在能做出更厚、稍微大一點的成品，但要在工廠生產薄膜，還需要更多研究。製作過程也必須對環境更友善，這種材料才能與其他材料競爭。"
+  }
+ ],
+ "cloze": "To: All customers\nWe are pleased to announce our new line of wooden office desks. Every desk is made (5) wood from local forests. Orders that are (6) before January 31 will receive free delivery.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The box is made of plastic, so it is ____ to carry.",
+   "options": [
+    "ease",
+    "easily",
+    "easy",
+    "easier than"
+   ],
+   "answer": 2,
+   "explain": "be 動詞後面用形容詞，easy to carry 表示「容易搬」。",
+   "notes": [
+    "ease 是名詞或動詞。",
+    "easily 是副詞。",
+    "easy 是形容詞，正確。",
+    "than 後面要有比較的對象。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The company plans to ____ its old machines with newer ones.",
+   "options": [
+    "replace",
+    "remain",
+    "reach",
+    "reply"
+   ],
+   "answer": 0,
+   "explain": "replace 和 with 連用，表示「用後者取代前者」。",
+   "notes": [
+    "replace 可以和後面的 with 搭配，正確。",
+    "remain 是「維持」，後面不接受詞。",
+    "reach 是「達到」，語意不通。",
+    "reply 是「回覆」，要接 to。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The windows ____ cleaned by a professional team every month.",
+   "options": [
+    "is",
+    "are",
+    "has",
+    "have"
+   ],
+   "answer": 1,
+   "explain": "主詞 windows 是複數，且窗戶是被清潔，用 are 加過去分詞。",
+   "notes": [
+    "is 配單數主詞。",
+    "are cleaned 是被動語態，正確。",
+    "has 配單數主詞，而且不能表示被動。",
+    "have cleaned 是主動，窗戶不會自己清潔。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the material is light, it is very strong.",
+   "options": [
+    "Despite",
+    "Because of",
+    "However",
+    "Although"
+   ],
+   "answer": 3,
+   "explain": "後面接完整句子，且前後語意轉折，用連接詞 Although。",
+   "notes": [
+    "Despite 後面接名詞。",
+    "Because of 後面接名詞。",
+    "However 是副詞，不能直接連接兩個句子。",
+    "Although 接句子並表示轉折，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "to",
+    "from",
+    "by",
+    "at"
+   ],
+   "answer": 1,
+   "explain": "be made from 表示「由……製成」。",
+   "notes": [
+    "be made to 後面要接動詞，語意不通。",
+    "be made from 表示取材自某原料，正確。",
+    "by 後面接製作者。",
+    "at 後面接地點。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "place",
+    "placing",
+    "placed",
+    "places"
+   ],
+   "answer": 2,
+   "explain": "that are 後面接過去分詞，訂單是「被下」的。",
+   "notes": [
+    "place 是原形，不能接在 are 後面。",
+    "placing 是主動，訂單不會自己下單。",
+    "are placed 是被動語態，正確。",
+    "places 不能接在 are 後面。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was left after lignin and hemicellulose were removed?",
+   "options": [
+    "A frame of cellulose",
+    "A layer of plastic",
+    "A piece of aluminum",
+    "A small amount of water"
+   ],
+   "answer": 0,
+   "explain": "第二段說去除這兩種物質後，留下由纖維素構成的骨架。",
+   "notes": [
+    "和第二段一致，正確。",
+    "塑膠是用來比較強度的材料。",
+    "鋁是用來比較強度的材料。",
+    "水是下一步清洗時使用的。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is special about the process?",
+   "options": [
+    "It uses very old trees.",
+    "It takes only one minute.",
+    "It needs no water.",
+    "It needs no pressing by a machine."
+   ],
+   "answer": 3,
+   "explain": "第三段說整個方法只靠化學處理，不需要用機器加壓。",
+   "notes": [
+    "文章沒有提到老樹。",
+    "文章沒有說明所需時間。",
+    "文章說會用水清洗。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the article say about nylon?",
+   "options": [
+    "It is made from wood.",
+    "It is several times weaker than the film.",
+    "It is stronger than aluminum.",
+    "It is used in wind turbines."
+   ],
+   "answer": 1,
+   "explain": "第四段說薄膜比尼龍等常見塑膠強上好幾倍。",
+   "notes": [
+    "文章把尼龍列為塑膠。",
+    "薄膜強好幾倍，也就是尼龍較弱，正確。",
+    "文章沒有這樣比較。",
+    "用在風力發電機葉片的是輕木。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What must happen before the film can compete with other materials?",
+   "options": [
+    "Sweden must plant new forests.",
+    "The price of plastic must rise.",
+    "The process must become greener.",
+    "The film must become thinner."
+   ],
+   "answer": 2,
+   "explain": "第六段說製作過程必須對環境更友善。",
+   "notes": [
+    "文章說瑞典已有大片森林。",
+    "文章沒有提到塑膠價格。",
+    "greener 就是「更環保」，與第六段一致，正確。",
+    "文章提到的是能做得更厚。"
+   ]
+  }
+ ],
+ "senses": {
+  "film": "薄膜",
+  "light": "輕的",
+  "model": "模型（model plane 模型飛機）",
+  "blade": "葉片",
+  "associate": "副的（associate professor 副教授）",
+  "space": "空隙、空間",
+  "chemical": "化學物質",
+  "force": "力、力量",
+  "time": "倍",
+  "far": "（far more）……得多",
+  "work": "研究工作",
+  "stage": "階段"
+ }
+}
