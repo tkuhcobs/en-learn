@@ -1,0 +1,227 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Berlin Swimmers Enjoy a Very Cold Christmas",
+ "titleZh": "柏林泳客享受冰冷的聖誕節",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years",
+  "date": "2026-12-25"
+ },
+ "paragraphs": [
+  {
+   "en": "On Christmas Day, many people like to stay warm at home. But in Berlin, Germany, some people went swimming in a very cold lake.",
+   "zh": "聖誕節當天，很多人喜歡待在溫暖的家裡。但在德國柏林，有些人跑到非常冷的湖裡游泳。"
+  },
+  {
+   "en": "The swimmers are part of a club called the Berlin Seals. Their Christmas swim is a tradition. This year, the water was only about 3.5 degrees.",
+   "zh": "這些泳客是「柏林海豹」俱樂部的成員，聖誕節游泳是他們的傳統。今年，湖水只有大約 3.5 度。"
+  },
+  {
+   "en": "The club began to meet in 1980. Its members swim every Sunday in winter. One of them, Wolfgang Barth, is 90 years old and has been swimming in icy water for more than 30 years.",
+   "zh": "這個俱樂部從 1980 年開始聚會，成員在冬天的每個星期日都會游泳。其中一位成員沃夫岡．巴特今年 90 歲，已經在冰冷的水裡游泳超過 30 年。"
+  },
+  {
+   "en": "In Australia, Christmas comes in summer. But this year, Sydney had its coldest Christmas Day since 2012. It was 17 degrees, but it felt like 13. There was also heavy rain and strong wind, and thousands of homes had no power.",
+   "zh": "在澳洲，聖誕節是在夏天。但今年，雪梨度過了自 2012 年以來最冷的聖誕節。氣溫是 17 度，感覺卻像 13 度。當地還有大雨和強風，數千戶人家停電。"
+  },
+  {
+   "en": "Some people still went swimming at the beach. Only a few weeks before, it was almost 40 degrees in parts of the same state.",
+   "zh": "還是有些人去海灘游泳。不過幾個星期前，同一個州的部分地區氣溫還將近 40 度。"
+  }
+ ],
+ "cloze": "To: All club members\nThe pool will be closed (5) Monday because of the bad weather. It will open again on Tuesday at 7 a.m. If you have any questions, please (6) us at the front desk. Thank you.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "My grandfather ____ in this city since 1990.",
+   "options": [
+    "lives",
+    "has lived",
+    "is living",
+    "living"
+   ],
+   "answer": 1,
+   "explain": "since 1990 表示從過去持續到現在，要用現在完成式。",
+   "notes": [
+    "lives 是現在簡單式，不配 since 1990。",
+    "has lived 是現在完成式，正確。",
+    "is living 是現在進行式，不配 since 1990。",
+    "living 不能單獨當主要動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Today is the ____ day of the year so far.",
+   "options": [
+    "cold",
+    "colder",
+    "more cold",
+    "coldest"
+   ],
+   "answer": 3,
+   "explain": "the 加上 of the year，要用最高級。",
+   "notes": [
+    "cold 是原級，不能表示一年之中最冷。",
+    "colder 是比較級。",
+    "cold 的比較級是 colder，不說 more cold。",
+    "coldest 是最高級，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The museum is open ____ day except Monday.",
+   "options": [
+    "every",
+    "all",
+    "many",
+    "some"
+   ],
+   "answer": 0,
+   "explain": "every 接單數名詞 day，表示每一天。",
+   "notes": [
+    "every day 表示每一天，正確。",
+    "all day 是「整天」，不能配 except Monday。",
+    "many 要接複數 days。",
+    "some day 是「某一天」，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "It was raining, ____ we stayed at home.",
+   "options": [
+    "because",
+    "but",
+    "so",
+    "or"
+   ],
+   "answer": 2,
+   "explain": "下雨是原因，待在家是結果，用 so。",
+   "notes": [
+    "because 後面接原因，這裡是結果。",
+    "but 表示轉折，語意不順。",
+    "so 後面接結果，正確。",
+    "or 表示選擇，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "at",
+    "in",
+    "by",
+    "on"
+   ],
+   "answer": 3,
+   "explain": "星期幾前面用 on。",
+   "notes": [
+    "at 接時間點，例如 at 7 a.m.。",
+    "in 接月份或年份。",
+    "by Monday 是「在星期一之前」，但公告說星期一休息、星期二再開。",
+    "on Monday 正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "ask",
+    "asks",
+    "asked",
+    "asking"
+   ],
+   "answer": 0,
+   "explain": "please 後面用原形動詞。",
+   "notes": [
+    "please ask us 正確。",
+    "asks 是第三人稱單數。",
+    "asked 是過去式。",
+    "asking 不能接在 please 後面當主要動詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What are the Berlin Seals?",
+   "options": [
+    "Animals in a zoo",
+    "A swimming club",
+    "A music group",
+    "A kind of boat"
+   ],
+   "answer": 1,
+   "explain": "第二段說這是泳客參加的俱樂部。",
+   "notes": [
+    "這裡的 Seals 是俱樂部名稱，不是動物園的動物。",
+    "和第二段一致，正確。",
+    "文章沒有提到音樂。",
+    "文章沒有說它是船。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How often does the club swim in winter?",
+   "options": [
+    "Every day",
+    "Once a month",
+    "Every Sunday",
+    "Only at Christmas"
+   ],
+   "answer": 2,
+   "explain": "第三段說成員在冬天的每個星期日都會游泳。",
+   "notes": [
+    "文章不是說每天。",
+    "文章不是說每月一次。",
+    "和第三段一致，正確。",
+    "除了聖誕節，他們每個星期日也會游。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was the weather like in Sydney on Christmas Day?",
+   "options": [
+    "Cold and wet",
+    "Hot and dry",
+    "Warm and quiet",
+    "Dark and snowy"
+   ],
+   "answer": 0,
+   "explain": "第四段說那天很冷，還有大雨和強風。",
+   "notes": [
+    "和第四段一致，正確。",
+    "將近 40 度是幾個星期前的事。",
+    "當天有強風，也不溫暖。",
+    "文章沒有提到下雪。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happened a few weeks before Christmas?",
+   "options": [
+    "The beach was closed.",
+    "The club began.",
+    "It snowed in Sydney.",
+    "Parts of the state were very hot."
+   ],
+   "answer": 3,
+   "explain": "第五段說幾個星期前部分地區將近 40 度。",
+   "notes": [
+    "文章沒有說海灘關閉。",
+    "俱樂部從 1980 年開始聚會。",
+    "文章沒有提到下雪。",
+    "和第五段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "cold": "寒冷的",
+  "part": "一分子（be part of）；部分地區",
+  "call": "稱為、叫做",
+  "seal": "海豹（文中是俱樂部名稱）",
+  "degree": "度（溫度）",
+  "there": "（there was）有",
+  "state": "州",
+  "feel": "感覺起來",
+  "power": "電力"
+ }
+}

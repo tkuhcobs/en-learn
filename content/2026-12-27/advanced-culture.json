@@ -1,0 +1,234 @@
+{
+ "level": "advanced",
+ "topic": "culture",
+ "title": "X-Rays Reveal a Rewritten Name on an Ancient Egyptian Document",
+ "titleZh": "X 光揭露古埃及文件上被改寫的名字",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/23/policing-the-past-x-rays-reveal-altered-witness-statement-from-ancient-egyptian-papyrus-te",
+  "date": "2026-12-23"
+ },
+ "paragraphs": [
+  {
+   "en": "In July 236 BC, a woman named Demetria gave evidence before a police chief in Philadelphia, a town in the Fayoum region of Egypt. More than 2,200 years later, researchers in Germany have used X-rays to show that someone rewrote her name on the record with a different ink.",
+   "zh": "西元前 236 年 7 月，一位名叫德米特里亞的女子，在埃及法尤姆地區的城鎮費拉德爾菲亞向一名警長作證。兩千兩百多年後，德國的研究人員利用 X 光，證明有人用不同的墨水改寫了紀錄上她的名字。"
+  },
+  {
+   "en": "Much of her account has been lost. The lines that survive suggest that she was supporting a man named Menekrates, who had fought with another man, possibly over a house. How the case ended is unknown. The document is written in Greek, which officials in Egypt commonly used at the time. It belongs to a collection of more than 1,800 texts kept by Zenon, who managed an estate in the town. The collection also includes letters, receipts, and a report about a missing donkey.",
+   "zh": "她的證詞大多已經遺失。留存下來的幾行文字顯示，她支持一位名叫梅內克拉特斯的男子；他曾與另一名男子打架，起因可能是一棟房子。這起案件的結果不得而知。文件以希臘文寫成，那是當時埃及官員常用的文字。它屬於一批超過 1,800 份的文獻，由在鎮上管理莊園的芝諾保存，其中還有信件、收據，以及一份關於驢子走失的報告。"
+  },
+  {
+   "en": "The piece of papyrus, now kept in a library in Hamburg, is about the size of a postcard. At the end of the first line, Demetria's name appears in unusually thick letters, and part of the line seems to have been rubbed out first. To learn more, a team from the University of Hamburg mapped the metals in the ink. The iron map showed the whole passage, but the copper map showed almost nothing except her name and two letters on the next line.",
+   "zh": "這片莎草紙目前收藏在漢堡的一座圖書館，大小和明信片差不多。在第一行的末尾，德米特里亞的名字以異常粗的字母寫成，而且該行有一部分似乎先被擦掉。為了進一步了解，漢堡大學的團隊繪製了墨水中金屬的分布圖。鐵的分布圖顯示出整段文字，但銅的分布圖上，除了她的名字和下一行的兩個字母之外，幾乎什麼也沒有。"
+  },
+  {
+   "en": "The same type of ink and similar handwriting appear in a short note on the back, which confirms that she gave evidence. The researchers therefore believe that three people worked on the document. One wrote down her statement, another added the date and a summary, and a third corrected the name and wrote the note. The third person may have been Demetria herself or someone writing on her behalf. It is impossible to tell whether the name was changed or only its spelling was corrected.",
+   "zh": "背面有一則簡短的附註，確認她曾經作證，上面也出現同類的墨水和相似的筆跡。因此，研究人員認為有三個人經手這份文件：一人寫下她的證詞，另一人加上日期和摘要，第三人則修正名字並寫下附註。第三個人可能是德米特里亞本人，也可能是代她書寫的人。目前無法判斷名字究竟是被換掉，還是只修正了拼法。"
+  },
+  {
+   "en": "The ink itself may be significant. Egyptian black ink was usually made from soot or charcoal mixed with water and a binder, but this text contains iron throughout. The team believes it could be the oldest reliably dated example of carbon ink with iron on papyrus. Whether the metal was added deliberately is not clear, so the researchers are now examining other documents to find out how widely such ink was used.",
+   "zh": "墨水本身可能也有重要意義。埃及的黑色墨水通常是用煤煙或木炭，混合水和黏合劑製成，但這份文字從頭到尾都含有鐵。團隊認為，這可能是莎草紙上年代可靠、含鐵碳墨水的最古老例子。目前還不清楚這種金屬是不是刻意添加的，因此研究人員正在檢視其他文件，以了解這種墨水的使用有多普遍。"
+  }
+ ],
+ "cloze": "Dear Library Members,\nThe reading room on the second floor will be closed from January 11 to January 15 (5) new lighting is installed. During this period, rare documents may be viewed by appointment only. To make a request, please complete the form on our website and submit it at least two days (6) your visit.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The documents must be handled with great ____.",
+   "options": [
+    "careful",
+    "carefully",
+    "care",
+    "caring"
+   ],
+   "answer": 2,
+   "explain": "介系詞 with 和形容詞 great 後面接名詞。",
+   "notes": [
+    "careful 是形容詞。",
+    "carefully 是副詞。",
+    "with great care 表示非常小心，正確。",
+    "caring 是「關懷的」，語意不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "By the time we arrived, the exhibition ____.",
+   "options": [
+    "had already closed",
+    "has already closed",
+    "already closes",
+    "will already close"
+   ],
+   "answer": 0,
+   "explain": "關閉發生在過去的「抵達」之前，用過去完成式。",
+   "notes": [
+    "had already closed 是過去完成式，正確。",
+    "has closed 是現在完成式，不配過去的 arrived。",
+    "closes 是現在式，時態不合。",
+    "will close 是未來式，時態不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The letter, ____ was written in 1820, is now in a museum.",
+   "options": [
+    "that",
+    "who",
+    "what",
+    "which"
+   ],
+   "answer": 3,
+   "explain": "逗號後的非限定子句，指事物要用 which。",
+   "notes": [
+    "that 不能用在逗號後的非限定子句。",
+    "who 用來指人。",
+    "what 不能接在先行詞後面。",
+    "which 指事物並可用在逗號後，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Please check the ____ of all names before the list is printed.",
+   "options": [
+    "spelled",
+    "spelling",
+    "spells",
+    "spell"
+   ],
+   "answer": 1,
+   "explain": "the 和 of 之間需要名詞，表示「拼法」。",
+   "notes": [
+    "spelled 是過去式或過去分詞。",
+    "spelling 是名詞，表示拼法，正確。",
+    "spells 是第三人稱單數動詞；當名詞是「咒語」，語意不通。",
+    "spell 是動詞；當名詞是「咒語」，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "while",
+    "during",
+    "despite",
+    "unless"
+   ],
+   "answer": 0,
+   "explain": "後面是句子，表示「在……期間」。",
+   "notes": [
+    "while 接句子，表示期間，正確。",
+    "during 後面接名詞，不接句子。",
+    "despite 後面接名詞，不接句子。",
+    "unless 表示「除非」，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "ago",
+    "since",
+    "until",
+    "before"
+   ],
+   "answer": 3,
+   "explain": "two days before your visit 表示來訪前兩天。",
+   "notes": [
+    "ago 後面不接名詞。",
+    "since 表示「自從」，語意不通。",
+    "until 表示「直到」，語意不通。",
+    "two days before your visit 正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the X-rays help the researchers discover?",
+   "options": [
+    "The result of the case",
+    "The age of Demetria",
+    "That a different ink was used for the name",
+    "That the papyrus was a copy"
+   ],
+   "answer": 2,
+   "explain": "第一段說 X 光證明有人用不同的墨水改寫名字。",
+   "notes": [
+    "第二段說案件結果不得而知。",
+    "文章沒有提到她的年齡。",
+    "和第一、三段一致，正確。",
+    "文章沒有說這是副本。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the copper map show?",
+   "options": [
+    "The whole passage",
+    "The name and two other letters",
+    "The date on the back only",
+    "Nothing at all"
+   ],
+   "answer": 1,
+   "explain": "第三段說除了名字和下一行的兩個字母之外，幾乎什麼也沒有。",
+   "notes": [
+    "顯示整段文字的是鐵的分布圖。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "銅的分布圖仍顯示了名字和兩個字母。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do the researchers think about the third person?",
+   "options": [
+    "It may have been Demetria.",
+    "It was certainly the police chief.",
+    "It was Menekrates.",
+    "It was the person who wrote the date."
+   ],
+   "answer": 0,
+   "explain": "第四段說第三個人可能是她本人或代她書寫的人。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "寫日期的是另一個人。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why might the ink be important?",
+   "options": [
+    "It was the first ink made in Europe.",
+    "It contains no carbon.",
+    "It is brighter than modern ink.",
+    "It may be a very early example of its kind."
+   ],
+   "answer": 3,
+   "explain": "第五段說這可能是年代可靠的含鐵碳墨水中最古老的例子。",
+   "notes": [
+    "文章談的是埃及，沒有這樣說。",
+    "文章說它是含鐵的碳墨水。",
+    "文章沒有比較亮度。",
+    "和第五段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "much": "許多、大部分",
+  "account": "敘述、證詞",
+  "lost": "遺失的",
+  "line": "（文字的）行",
+  "suggest": "顯示",
+  "support": "支持",
+  "official": "官員",
+  "time": "時候",
+  "keep": "保存",
+  "appear": "出現",
+  "part": "部分",
+  "note": "附註",
+  "report": "報告、通報",
+  "work": "工作（work on 處理）",
+  "date": "日期；確定年代",
+  "correct": "修正"
+ }
+}

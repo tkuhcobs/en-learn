@@ -1,0 +1,226 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "Scientists Build a Computer That Runs on Bacteria",
+ "titleZh": "科學家打造靠細菌運作的電腦",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+  "date": "2026-12-21"
+ },
+ "paragraphs": [
+  {
+   "en": "Some problems are so complex that ordinary computers must check a huge number of possible answers. This can take years or even centuries. A team led by McGill University in Canada is trying a very different approach: a living computer that uses bacteria.",
+   "zh": "有些問題非常複雜，一般電腦必須檢查數量龐大的可能答案，可能要花上好幾年，甚至幾個世紀。加拿大麥基爾大學帶領的團隊正在嘗試截然不同的方法：使用細菌的活體電腦。"
+  },
+  {
+   "en": "The researchers first turned a classic math problem into a map of choices. Then they built the map as a network of tiny channels. Each path through the network stands for one possible answer, and special junctions act as points where a choice is made.",
+   "zh": "研究人員先把一道經典數學問題轉換成一張選擇地圖，再把地圖做成由微小通道組成的網路。網路中的每條路徑代表一個可能的答案，特殊的交會點則是做出選擇的地方。"
+  },
+  {
+   "en": "When bacteria move through the channels, they explore many paths at the same time. They also multiply, so the computer gains more processors as it works. The team can change the temperature to control this growth and stop the channels from becoming too crowded. The team then follows the bacteria and uses software to find the paths that meet the rules of the problem.",
+   "zh": "細菌在通道中移動時，會同時探索許多路徑。它們也會繁殖，因此電腦在運作時會得到更多處理器。團隊可以改變溫度來控制這種生長，避免通道變得太擁擠。接著，團隊會追蹤細菌，並用軟體找出符合題目規則的路徑。"
+  },
+  {
+   "en": "Senior author Dan Nicolau compares the system to one million chips working together. Each one is slow, but a large number of them can solve a problem faster. The team says the method needs only a fraction of the memory and resources that conventional computers use.",
+   "zh": "資深作者丹．尼科勞把這套系統比喻成一百萬個晶片一起工作。每一個都很慢，但數量多就能更快解決問題。團隊表示，這種方法所需的記憶體和資源，只有傳統電腦的一小部分。"
+  },
+  {
+   "en": "The living computer is not meant to replace electronic or quantum machines. Instead, the researchers see it as a low-cost tool that could work beside them. In the future, it might help with tasks such as studying the structure of proteins.",
+   "zh": "這種活體電腦並不是要取代電子或量子電腦。研究人員認為，它是能與這些電腦並用的低成本工具，未來或許能協助研究蛋白質結構等工作。"
+  }
+ ],
+ "cloze": "To: All lab staff\nOur computer network will be updated this Saturday. The work is expected (5) about four hours. During this time, you will not be able to use email or shared files. Please save your work and turn off your computer before you (6) on Friday.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The new machine is ____ faster than the old one.",
+   "options": [
+    "very",
+    "much",
+    "too",
+    "so"
+   ],
+   "answer": 1,
+   "explain": "修飾比較級要用 much，表示「……得多」。",
+   "notes": [
+    "very 不能修飾比較級。",
+    "much faster 表示快得多，正確。",
+    "too 不能這樣修飾比較級。",
+    "so 不能這樣修飾比較級再接 than。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The results of the test ____ in a science journal last month.",
+   "options": [
+    "published",
+    "publish",
+    "were published",
+    "are publishing"
+   ],
+   "answer": 2,
+   "explain": "結果是「被發表」，又有 last month，用過去式被動。",
+   "notes": [
+    "少了 be 動詞，結果不會自己發表東西。",
+    "publish 是現在式主動，不配 last month。",
+    "were published 是過去式被動，正確。",
+    "are publishing 是現在進行式主動。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The company is looking for an engineer ____ can speak Japanese.",
+   "options": [
+    "which",
+    "whose",
+    "whom",
+    "who"
+   ],
+   "answer": 3,
+   "explain": "先行詞是人，關係代名詞在子句中當主詞，用 who。",
+   "notes": [
+    "which 用來指事物。",
+    "whose 後面要接名詞。",
+    "whom 是受詞，不能當 can speak 的主詞。",
+    "who 指人並當主詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "We need to find a ____ to this problem before Friday.",
+   "options": [
+    "solution",
+    "solve",
+    "solving",
+    "solved"
+   ],
+   "answer": 0,
+   "explain": "冠詞 a 後面接名詞。",
+   "notes": [
+    "solution 是名詞，正確。",
+    "solve 是動詞。",
+    "solving 是動名詞或現在分詞，前面不加 a。",
+    "solved 是過去式或過去分詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "take",
+    "taking",
+    "to take",
+    "took"
+   ],
+   "answer": 2,
+   "explain": "be expected 後面接 to 加原形動詞。",
+   "notes": [
+    "少了 to。",
+    "be expected 後面不接 taking。",
+    "is expected to take 正確。",
+    "took 是過去式，不能接在這裡。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "leave",
+    "will leave",
+    "left",
+    "leaving"
+   ],
+   "answer": 0,
+   "explain": "before 引導的時間子句用現在式表示未來。",
+   "notes": [
+    "before you leave 正確。",
+    "時間子句不用 will 表示未來。",
+    "left 是過去式，但這裡說的是未來。",
+    "leaving 前面不能有主詞 you。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does each path in the network stand for?",
+   "options": [
+    "A type of bacteria",
+    "A possible answer",
+    "A computer chip",
+    "A change in temperature"
+   ],
+   "answer": 1,
+   "explain": "第二段說每條路徑代表一個可能的答案。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第二段一致，正確。",
+    "晶片是用來比喻細菌的。",
+    "溫度是用來控制細菌生長的。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why does the team change the temperature?",
+   "options": [
+    "To clean the channels",
+    "To save electricity",
+    "To make the software work",
+    "To control the growth of the bacteria"
+   ],
+   "answer": 3,
+   "explain": "第三段說改變溫度可以控制生長，避免通道太擁擠。",
+   "notes": [
+    "文章沒有提到清潔。",
+    "文章沒有提到省電。",
+    "文章沒有說軟體和溫度有關。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What makes the system powerful, according to Dan Nicolau?",
+   "options": [
+    "The large number of processors",
+    "The high speed of each one",
+    "The size of the machine",
+    "The price of the chips"
+   ],
+   "answer": 0,
+   "explain": "第四段說每一個都很慢，但數量多就能更快解決問題。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章說每一個都很慢。",
+    "文章沒有提到機器大小。",
+    "文章沒有提到晶片價格。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do the researchers say about the living computer?",
+   "options": [
+    "It will replace all other computers.",
+    "It is already sold in stores.",
+    "It could be used together with other computers.",
+    "It can only study proteins."
+   ],
+   "answer": 2,
+   "explain": "第五段說它可以和其他電腦並用，不是要取代它們。",
+   "notes": [
+    "第五段說並不是要取代其他電腦。",
+    "文章沒有提到販售。",
+    "和第五段一致，正確。",
+    "研究蛋白質只是一個例子。"
+   ]
+  }
+ ],
+ "senses": {
+  "lead": "帶領；資深、主要的",
+  "approach": "方法",
+  "then": "然後",
+  "time": "時間（at the same time 同時）",
+  "work": "運作；工作",
+  "too": "太",
+  "study": "研究",
+  "stand": "代表（stand for）"
+ }
+}

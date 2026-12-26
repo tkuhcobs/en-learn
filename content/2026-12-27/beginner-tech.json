@@ -1,0 +1,228 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "Thousands of Whales Find a New Place to Eat",
+ "titleZh": "數千頭鯨魚找到新的覓食地點",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+  "date": "2026-12-25"
+ },
+ "paragraphs": [
+  {
+   "en": "Many whales are eating in the cold sea east of Greenland. Scientists think that at least 16,000 of them visited in the summer of 2024. In the past, people rarely saw these kinds of whales so far north there.",
+   "zh": "許多鯨魚正在格陵蘭東邊的寒冷海域覓食。科學家估計，2024 年夏天至少有 16,000 頭鯨魚來到這裡。過去，人們很少在那裡這麼北邊的地方看到這幾種鯨魚。"
+  },
+  {
+   "en": "How do they know? The scientists looked for whales from planes in 2015 and 2024. They also used reports from ships and from local hunters. They put small tags on 15 whales to follow them.",
+   "zh": "他們怎麼知道的？科學家在 2015 年和 2024 年從飛機上尋找鯨魚，也使用了船隻和當地獵人的回報，並在 15 頭鯨魚身上裝上小型標籤來追蹤牠們。"
+  },
+  {
+   "en": "One kind is the humpback whale. In 2007, people on ships saw only seven of them. In 2024, they saw more than 150.",
+   "zh": "其中一種是大翅鯨。2007 年，船上的人只看到 7 頭；到了 2024 年，他們看到超過 150 頭。"
+  },
+  {
+   "en": "Why did the whales come? The sea there is about two degrees warmer than in the 1990s, and there is less ice. Small fish called capelin now eat there too. It seems that the whales followed the fish.",
+   "zh": "鯨魚為什麼會來？那裡的海水比 1990 年代溫暖約兩度，冰也變少了。一種叫做毛鱗魚的小魚現在也在那裡覓食，鯨魚似乎是跟著魚來的。"
+  },
+  {
+   "en": "But the change may be bad for other animals. Narwhals live near the ice. They may have to leave or share their home with the new visitors.",
+   "zh": "但這項改變可能對其他動物不利。一角鯨生活在冰的附近，牠們可能必須離開，或和新訪客共用家園。"
+  }
+ ],
+ "cloze": "Dear visitors,\nOur boat tour starts at 10 a.m. and takes three hours. Please arrive 15 minutes (5) the tour starts. It is often windy on the sea, so bring a warm jacket. You can (6) your ticket online or at our office.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "We ____ three whales from the boat yesterday.",
+   "options": [
+    "see",
+    "seen",
+    "saw",
+    "seeing"
+   ],
+   "answer": 2,
+   "explain": "yesterday 表示過去，要用過去式 saw。",
+   "notes": [
+    "see 是現在式。",
+    "seen 是過去分詞，前面要有 have。",
+    "saw 是過去式，正確。",
+    "seeing 不能單獨當主要動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The water in this lake is ____ cold for swimming.",
+   "options": [
+    "too",
+    "many",
+    "enough",
+    "lot"
+   ],
+   "answer": 0,
+   "explain": "too 加形容詞表示「太……而不適合」。",
+   "notes": [
+    "too cold 表示太冷，正確。",
+    "many 修飾可數名詞，不能修飾形容詞。",
+    "enough 要放在形容詞後面。",
+    "要說 a lot，而且也不能這樣修飾 cold。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "There is ____ ice on the lake this winter than last winter.",
+   "options": [
+    "few",
+    "fewer",
+    "little",
+    "less"
+   ],
+   "answer": 3,
+   "explain": "ice 不可數，又有 than，要用 less。",
+   "notes": [
+    "few 接可數名詞，也不是比較級。",
+    "fewer 接可數名詞的複數。",
+    "little 是原級，不能配 than。",
+    "less 是 little 的比較級，接不可數名詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The scientists work ____ a small ship.",
+   "options": [
+    "between",
+    "on",
+    "of",
+    "to"
+   ],
+   "answer": 1,
+   "explain": "在船上用 on a ship。",
+   "notes": [
+    "between 要用在兩者之間。",
+    "on a ship 表示在船上，正確。",
+    "work of 不能接地點。",
+    "work to 不能這樣接地點。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "before",
+    "after",
+    "during",
+    "with"
+   ],
+   "answer": 0,
+   "explain": "參加行程要提早到，所以是開始前 15 分鐘。",
+   "notes": [
+    "在行程開始前 15 分鐘到達，正確。",
+    "開始後才到就來不及了，語意不通。",
+    "during 後面不接句子。",
+    "with 後面不接句子。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "bought",
+    "buys",
+    "buying",
+    "buy"
+   ],
+   "answer": 3,
+   "explain": "助動詞 can 後面用原形動詞。",
+   "notes": [
+    "bought 是過去式。",
+    "buys 是第三人稱單數，不接在 can 後面。",
+    "buying 是現在分詞。",
+    "can buy 正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How many whales visited in the summer of 2024?",
+   "options": [
+    "About 150",
+    "At least 16,000",
+    "Only seven",
+    "About 1,990"
+   ],
+   "answer": 1,
+   "explain": "第一段說至少有 16,000 頭。",
+   "notes": [
+    "超過 150 是船上看到的大翅鯨數量。",
+    "和第一段一致，正確。",
+    "7 是 2007 年看到的大翅鯨數量。",
+    "1990 年代是年代，不是數量。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How did the scientists follow some of the whales?",
+   "options": [
+    "With small boats",
+    "With loud sounds",
+    "With small tags",
+    "With bright lights"
+   ],
+   "answer": 2,
+   "explain": "第二段說他們在 15 頭鯨魚身上裝了小型標籤。",
+   "notes": [
+    "文章沒有說用小船追蹤。",
+    "文章沒有提到聲音。",
+    "和第二段一致，正確。",
+    "文章沒有提到燈光。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did the whales probably come?",
+   "options": [
+    "To follow small fish",
+    "To get away from hunters",
+    "To find more ice",
+    "To meet narwhals"
+   ],
+   "answer": 0,
+   "explain": "第四段說鯨魚似乎是跟著小魚來的。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有說牠們在躲獵人。",
+    "那裡的冰變少了。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What may happen to the narwhals?",
+   "options": [
+    "They may eat the whales.",
+    "They may lose their tags.",
+    "They may become bigger.",
+    "They may have to leave."
+   ],
+   "answer": 3,
+   "explain": "第五段說牠們可能必須離開，或和新訪客共用家園。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有說一角鯨裝了標籤。",
+    "文章沒有提到體型變化。",
+    "和第五段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "place": "地方",
+  "cold": "寒冷的",
+  "kind": "種類",
+  "far": "遠（so far north 那麼北邊）",
+  "there": "那裡；（there is）有",
+  "look": "尋找（look for）",
+  "report": "回報、紀錄",
+  "degree": "度（溫度）",
+  "call": "稱為、叫做",
+  "too": "也"
+ }
+}

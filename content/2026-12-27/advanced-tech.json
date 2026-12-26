@@ -1,0 +1,235 @@
+{
+ "level": "advanced",
+ "topic": "tech",
+ "title": "Five Minutes with a Chatbot Can Weaken a False Belief",
+ "titleZh": "和聊天機器人談五分鐘，可能動搖錯誤的信念",
+ "source": {
+  "name": "Techlicious",
+  "url": "https://www.techlicious.com/blog/ai-changing-political-beliefs-study/",
+  "date": "2026-12-23"
+ },
+ "paragraphs": [
+  {
+   "en": "It is often said that people rarely change their minds, especially when the subject is political. A study published on December 22 in the journal PNAS Nexus suggests that a short conversation with artificial intelligence can sometimes make a difference. It also shows that people respond differently depending on who they think they are talking to.",
+   "zh": "常有人說，人很少改變想法，談到政治話題時更是如此。12 月 22 日發表在《PNAS Nexus》期刊的一項研究顯示，和人工智慧短暫交談，有時能帶來改變。研究也顯示，人們的反應會因為自以為在和誰說話而有所不同。"
+  },
+  {
+   "en": "Researchers from Cornell University, the University of Toronto, and other institutions recruited 1,730 Americans in September 2024. Each participant held at least one belief that was contradicted or not supported by the best available evidence. The topics ranged from election fraud to the dangers of nuclear power. Participants then exchanged text messages for about five minutes with GPT-4o, an AI model that had been instructed to change their minds.",
+   "zh": "康乃爾大學、多倫多大學和其他機構的研究人員，在 2024 年 9 月招募了 1,730 名美國人。每位參加者都至少抱持一項與現有最佳證據相矛盾、或得不到證據支持的信念，主題從選舉舞弊到核能的危險都有。接著，參加者用文字和 GPT-4o 交談約五分鐘，這個 AI 模型事先被指示要改變他們的想法。"
+  },
+  {
+   "en": "There was one important difference among the participants. Some were told, correctly, that they were chatting with ChatGPT. Others were told that their partner was a human expert on the topic, or another participant who disagreed with them. In reality, everyone was talking to the same AI. This design allowed the researchers to separate the effect of the message from the effect of its supposed source.",
+   "zh": "參加者之間有一項重要差別。有些人被告知自己正在和 ChatGPT 聊天，這是正確的；其他人則被告知，對方是該主題的真人專家，或是另一位意見不同的參加者。事實上，每個人都在和同一個 AI 說話。這樣的設計讓研究人員能把訊息本身的影響，和訊息來源（參加者以為的來源）的影響分開。"
+  },
+  {
+   "en": "Overall, 29 percent of the participants switched to the more accurate view. The figure was 33 percent among those who believed they were speaking with an expert, 29 percent among those who knew it was ChatGPT, and 25 percent among those who thought it was another participant. On average, people also became less certain about their original beliefs. Even so, roughly 70 percent did not switch, so most participants kept their original view.",
+   "zh": "整體而言，29% 的參加者改採比較正確的看法。以為自己在和專家交談的人當中，這個比例是 33%；知道對方是 ChatGPT 的人是 29%；以為對方是另一位參加者的人則是 25%。平均來說，人們對原本信念的把握也降低了。即使如此，大約 70% 的人並沒有改變，也就是說，多數參加者仍維持原本的看法。"
+  },
+  {
+   "en": "Since the same model produced every conversation, the label itself seems to have mattered. The researchers point out that AI may have limited power to correct false information if people do not consider it a credible source, even when its arguments are effective.",
+   "zh": "由於所有對話都由同一個模型產生，標示的身分本身似乎也有影響。研究人員指出，如果人們不認為 AI 是可信的來源，那麼即使它的論點有效，它糾正錯誤資訊的力量也可能有限。"
+  },
+  {
+   "en": "The findings have important limits. Beliefs were measured only immediately after the conversation, so it is not known how long the changes lasted. In addition, the AI was always arguing for positions that were supported by evidence. Whether it would be just as persuasive when defending something false remains an open question.",
+   "zh": "這些發現有重要的限制。研究只在對話結束後立刻測量信念，因此不知道改變能維持多久。此外，AI 一直都在為有證據支持的立場辯護。如果它為錯誤的事情辯護，是否也同樣有說服力，目前仍沒有答案。"
+  }
+ ],
+ "cloze": "To: All customer service staff\nStarting next month, a chatbot will answer simple questions on our website. More difficult questions will still be (5) by our staff. A training session will be held on January 12 to explain how the system works. We believe this change will allow you to (6) more time helping customers with complex problems.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The manager was not ____ by the argument and rejected the plan.",
+   "options": [
+    "convince",
+    "convinced",
+    "convincing",
+    "convinces"
+   ],
+   "answer": 1,
+   "explain": "主管是「被說服」的一方，用過去分詞構成被動。",
+   "notes": [
+    "was 後面不接原形動詞。",
+    "was not convinced 表示沒有被說服，正確。",
+    "convincing 是「有說服力的」，不能配 by the argument。",
+    "was 後面不接第三人稱單數動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ of the two proposals was accepted by the committee.",
+   "options": [
+    "Both",
+    "All",
+    "Neither",
+    "Every"
+   ],
+   "answer": 2,
+   "explain": "兩者都不用 Neither，動詞用單數 was。",
+   "notes": [
+    "Both 要配複數動詞。",
+    "All 用於三者以上，且要配複數動詞。",
+    "Neither of the two 表示兩者都不，正確。",
+    "Every 後面不能直接接 of。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Mr. Wu has worked here longer than ____ else in the department.",
+   "options": [
+    "anyone",
+    "other",
+    "everything",
+    "nobody"
+   ],
+   "answer": 0,
+   "explain": "和部門裡其他任何人比較，用 anyone else。",
+   "notes": [
+    "longer than anyone else 表示比其他任何人都久，正確。",
+    "other 不能和 else 連用。",
+    "everything 指事物，不能和人比較。",
+    "than 後面用 nobody 語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The website will be unavailable ____ midnight and 3 a.m.",
+   "options": [
+    "from",
+    "during",
+    "until",
+    "between"
+   ],
+   "answer": 3,
+   "explain": "between 和後面的 and 連用，表示「在兩者之間」。",
+   "notes": [
+    "from 要配 to，不配 and。",
+    "during 後面接一段期間的名詞，不接兩個時間點。",
+    "until 只接一個時間點。",
+    "between midnight and 3 a.m. 正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "handled",
+    "handling",
+    "handle",
+    "handles"
+   ],
+   "answer": 0,
+   "explain": "問題是「被處理」，be 後面用過去分詞。",
+   "notes": [
+    "will still be handled by 是被動，正確。",
+    "handling 是主動，不能配後面的 by our staff。",
+    "be 後面不接原形動詞。",
+    "be 後面不接第三人稱單數動詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "cost",
+    "pay",
+    "spend",
+    "buy"
+   ],
+   "answer": 2,
+   "explain": "spend time doing 表示「花時間做……」。",
+   "notes": [
+    "cost 的主詞是事物，不能用在這裡。",
+    "pay 後面接錢，不接 time。",
+    "spend more time helping 正確。",
+    "buy time 是「拖延時間」，也不能這樣接 helping。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who were the participants actually talking to?",
+   "options": [
+    "A human expert",
+    "The researchers",
+    "Another participant",
+    "An AI model"
+   ],
+   "answer": 3,
+   "explain": "第三段說事實上每個人都在和同一個 AI 說話。",
+   "notes": [
+    "這只是部分參加者被告知的說法。",
+    "文章沒有說研究人員親自對話。",
+    "這也只是部分參加者被告知的說法。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Which group was most likely to switch to the more accurate view?",
+   "options": [
+    "Those who knew it was ChatGPT",
+    "Those who thought it was an expert",
+    "Those who thought it was another participant",
+    "Those who received no messages"
+   ],
+   "answer": 1,
+   "explain": "第四段的數字是專家組 33%，三組中最高。",
+   "notes": [
+    "這一組是 29%。",
+    "這一組是 33%，最高，正確。",
+    "這一組是 25%。",
+    "文章沒有提到這樣的一組。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do the researchers suggest about AI?",
+   "options": [
+    "People's views of it may limit its power to correct false information.",
+    "It should pretend to be human.",
+    "It is more credible than an expert.",
+    "Its arguments are not effective."
+   ],
+   "answer": 0,
+   "explain": "第五段說，如果人們不認為 AI 可信，它糾正錯誤資訊的力量可能有限。",
+   "notes": [
+    "和第五段一致，正確。",
+    "文章沒有提出這種建議。",
+    "文章指出人們可能不認為 AI 是可信的來源。",
+    "文章說它的論點可能有效。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is still unknown?",
+   "options": [
+    "How many people took part",
+    "Which AI model was used",
+    "How long the changes lasted",
+    "When the study was published"
+   ],
+   "answer": 2,
+   "explain": "第六段說不知道改變能維持多久。",
+   "notes": [
+    "第二段說有 1,730 人。",
+    "第二段說是 GPT-4o。",
+    "和第六段一致，正確。",
+    "第一段說是 12 月 22 日。"
+   ]
+  }
+ ],
+ "senses": {
+  "study": "研究",
+  "suggest": "顯示",
+  "hold": "抱持（看法）",
+  "support": "支持",
+  "then": "然後",
+  "model": "（AI）模型",
+  "there": "（there was）有",
+  "figure": "數字",
+  "matter": "重要、有影響",
+  "correct": "糾正",
+  "measure": "測量",
+  "last": "持續",
+  "keep": "維持"
+ }
+}

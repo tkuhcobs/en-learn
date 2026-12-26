@@ -1,0 +1,233 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "Exercise Program Cuts Time Spent with an Irregular Heartbeat",
+ "titleZh": "運動計畫有助減少心律不整的時間",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+  "date": "2026-12-25"
+ },
+ "paragraphs": [
+  {
+   "en": "Atrial fibrillation is a common condition in which the heart beats irregularly and often too fast. It can lead to blood clots, stroke, or heart failure. A new trial from Norway found that a year of regular exercise can reduce the problem.",
+   "zh": "心房顫動是一種常見疾病，患者的心跳不規則，而且往往過快。它可能導致血栓、中風或心臟衰竭。挪威一項新試驗發現，持續規律運動一年可以減輕這個問題。"
+  },
+  {
+   "en": "Guidelines already recommend personal exercise plans for these patients, but few people receive one. Programs are limited, and patients are not often sent to them. There was also a lack of long studies that recorded the heartbeat continuously.",
+   "zh": "治療指引早已建議為這類患者安排個人化的運動計畫，但很少人真正得到。這類計畫數量有限，患者也不常被轉介。過去也缺少持續記錄心跳的長期研究。"
+  },
+  {
+   "en": "The trial included 295 patients, with an average age of 64. None of them had been getting enough exercise in the previous three months. They were divided into two groups at random. One group received usual care, while the other also followed a 12-month program with supervised sessions and digital training. Monitors recorded every period of irregular heartbeat.",
+   "zh": "這項試驗納入 295 名患者，平均年齡 64 歲，在先前三個月裡運動量都不足。他們被隨機分成兩組：一組接受一般照護，另一組另外參加為期 12 個月的計畫，內容包括有人指導的課程和數位訓練。監測器會記錄每一次心律不整的時段。"
+  },
+  {
+   "en": "Over the year, the exercise group spent 3.9 percent of the time with an irregular heartbeat, compared with 7.1 percent in the other group. This was a reduction of 45 percent. The exercise group was also fitter after 12 months and had fewer hospital stays related to the condition.",
+   "zh": "在這一年裡，運動組有 3.9% 的時間心律不整，另一組則是 7.1%，等於減少了 45%。12 個月後，運動組的體能也比較好，因這種疾病而住院的次數也較少。"
+  },
+  {
+   "en": "However, quality of life improved in both groups, with no significant difference between them. The study had other limits, too. Both the patients and the researchers knew who was exercising, and the results may not apply to all patients or health systems. Even so, the researchers say that exercise can be a safe part of treatment.",
+   "zh": "不過，兩組的生活品質都有改善，彼此沒有顯著差異。這項研究也有其他限制：患者和研究人員都知道誰在運動，結果也未必適用於所有患者或醫療體系。即使如此，研究人員表示，運動可以安全地成為治療的一部分。"
+  }
+ ],
+ "cloze": "Dear Mr. Lee,\nThank you for joining our fitness program. Your first session will be held next Tuesday at 3 p.m. Please wear comfortable shoes and arrive ten minutes early (5) you can meet your trainer. If you are unable to attend, please let us know at least one day in (6).",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Patients should exercise ____ to stay healthy.",
+   "options": [
+    "regular",
+    "regularly",
+    "regulation",
+    "regulate"
+   ],
+   "answer": 1,
+   "explain": "修飾動詞 exercise 要用副詞。",
+   "notes": [
+    "regular 是形容詞，不能修飾動詞。",
+    "regularly 是副詞，正確。",
+    "regulation 是名詞。",
+    "regulate 是動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The hospital ____ a new heart center next year.",
+   "options": [
+    "opened",
+    "has opened",
+    "will open",
+    "opening"
+   ],
+   "answer": 2,
+   "explain": "next year 表示未來，用 will open。",
+   "notes": [
+    "opened 是過去式。",
+    "has opened 是現在完成式，不配 next year。",
+    "will open 表示未來，正確。",
+    "opening 不能單獨當主要動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Ms. Chen is responsible ____ training new nurses.",
+   "options": [
+    "for",
+    "of",
+    "to",
+    "with"
+   ],
+   "answer": 0,
+   "explain": "be responsible for 表示「負責……」。",
+   "notes": [
+    "be responsible for 是固定用法，正確。",
+    "responsible 不接 of。",
+    "be responsible to 後面接負責的對象（人），不接工作內容。",
+    "responsible 不接 with。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The medicine should be taken ____ meals, not after them.",
+   "options": [
+    "among",
+    "since",
+    "until",
+    "before"
+   ],
+   "answer": 3,
+   "explain": "和後面的 not after 相對，要用 before。",
+   "notes": [
+    "among 是「在……之中」，語意不通。",
+    "since 表示「自從」，語意不通。",
+    "until 表示「直到」，語意不通。",
+    "before meals 是飯前，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "despite",
+    "so that",
+    "because of",
+    "as well"
+   ],
+   "answer": 1,
+   "explain": "後面是句子，說明提早到的目的。",
+   "notes": [
+    "despite 後面接名詞，語意也不通。",
+    "so that 表示「以便」，正確。",
+    "because of 後面接名詞，不接句子。",
+    "as well 是「也」，不能連接句子。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "front",
+    "ahead",
+    "advance",
+    "time"
+   ],
+   "answer": 2,
+   "explain": "in advance 表示「事先」。",
+   "notes": [
+    "in front 是「在前面」，指位置。",
+    "ahead 前面不加 in。",
+    "one day in advance 表示提前一天，正確。",
+    "in time 是「及時」，不能接在 one day 後面這樣用。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the main purpose of the article?",
+   "options": [
+    "To advertise a hospital",
+    "To explain how monitors are made",
+    "To report the results of a trial",
+    "To compare two medicines"
+   ],
+   "answer": 2,
+   "explain": "文章介紹一項挪威運動試驗的做法和結果。",
+   "notes": [
+    "文章沒有宣傳醫院。",
+    "監測器只是試驗使用的工具。",
+    "和全文內容一致，正確。",
+    "文章比較的是運動和一般照護，不是藥物。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why do few patients receive an exercise plan?",
+   "options": [
+    "Programs are limited.",
+    "Doctors think it is dangerous.",
+    "It costs too much.",
+    "Patients refuse to join."
+   ],
+   "answer": 0,
+   "explain": "第二段說計畫數量有限，患者也不常被轉介。",
+   "notes": [
+    "和第二段一致，正確。",
+    "指引其實建議運動。",
+    "文章沒有提到費用。",
+    "文章沒有說患者拒絕。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did both groups have in common?",
+   "options": [
+    "They followed the same exercise program.",
+    "They spent the same time with an irregular heartbeat.",
+    "They had no hospital stays.",
+    "Their quality of life improved."
+   ],
+   "answer": 3,
+   "explain": "第五段說兩組的生活品質都有改善。",
+   "notes": [
+    "只有一組參加運動計畫。",
+    "兩組分別是 3.9% 和 7.1%。",
+    "文章只說運動組住院次數較少。",
+    "和第五段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is one limit of the study?",
+   "options": [
+    "It lasted only one week.",
+    "The patients knew which group they were in.",
+    "It included only young people.",
+    "The monitors did not record heartbeats."
+   ],
+   "answer": 1,
+   "explain": "第五段說患者和研究人員都知道誰在運動。",
+   "notes": [
+    "計畫為期 12 個月。",
+    "和第五段一致，正確。",
+    "平均年齡是 64 歲。",
+    "監測器有記錄心律不整的時段。"
+   ]
+  }
+ ],
+ "senses": {
+  "exercise": "運動",
+  "time": "時間",
+  "condition": "疾病",
+  "too": "太；也（用在句尾）",
+  "lead": "導致（lead to）",
+  "patient": "病人",
+  "there": "（there was）有",
+  "study": "研究",
+  "age": "年齡",
+  "get": "得到、做到（get enough exercise 運動量足夠）",
+  "care": "照護",
+  "monitor": "監測器",
+  "apply": "適用於（apply to）",
+  "part": "部分",
+  "fit": "體能好的"
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "People Near More Kinds of Birds May Be Happier",
+ "titleZh": "附近鳥類種類多，居民可能比較快樂",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds",
+  "date": "2026-12-25"
+ },
+ "paragraphs": [
+  {
+   "en": "Do you enjoy the songs of birds? A German study found that people are often happier with their lives in places with more kinds of birds.",
+   "zh": "你喜歡聽鳥唱歌嗎？一項德國研究發現，在鳥類種類較多的地方，居民往往對生活比較滿意。"
+  },
+  {
+   "en": "The researchers looked at information from about 26,000 people in 26 European countries. It showed how happy these people were and how much money they had. The researchers also looked at the kinds of birds in each area.",
+   "zh": "研究人員查看了 26 個歐洲國家約 26,000 人的資料，內容包括這些人有多快樂，以及收入有多少。研究人員也查看了各地區的鳥類種類。"
+  },
+  {
+   "en": "What did they find? Having 14 more kinds of birds nearby was linked to about the same rise in happiness as having 124 euros more each month. Trees and mammals did not show this link.",
+   "zh": "他們發現了什麼？附近多 14 種鳥，和每個月多 124 歐元，兩者對應的快樂程度提升差不多。樹木和哺乳動物則沒有這種關聯。"
+  },
+  {
+   "en": "But the study does not prove that birds make people happy. Places with many birds often have more nature, and this may help people too. Happiness is also hard to measure.",
+   "zh": "不過，這項研究並未證明是鳥類讓人快樂。鳥類多的地方通常也有較多自然環境，這可能也對人有幫助。而且，快樂程度很難測量。"
+  },
+  {
+   "en": "In another study from 2025, people walked in a garden for half an hour. After the walk, their heart rate and blood pressure were lower.",
+   "zh": "在 2025 年的另一項研究中，參加者在花園裡走了半小時。散步之後，他們的心率和血壓都下降了。"
+  }
+ ],
+ "cloze": "Hi Anna,\nI am going to the park this Sunday to watch birds. Would you like to come (5) me? We can meet at the front gate at 8 a.m. Please wear warm clothes (6) it will be cold in the morning.\nBen",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "There are ____ birds in the park this year than last year.",
+   "options": [
+    "many",
+    "more",
+    "most",
+    "much"
+   ],
+   "answer": 1,
+   "explain": "有 than，要用比較級 more。",
+   "notes": [
+    "many 是原級，不能配 than。",
+    "more 是 many 的比較級，正確。",
+    "most 是最高級，不能配 than。",
+    "much 接不可數名詞，也不是比較級。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "She ____ to work every day because she lives near her office.",
+   "options": [
+    "walk",
+    "walking",
+    "walks",
+    "to walk"
+   ],
+   "answer": 2,
+   "explain": "主詞 she 是第三人稱單數，現在式動詞要用 walks。",
+   "notes": [
+    "這是原形，不能配第三人稱單數的 she。",
+    "walking 前面要有 be 動詞。",
+    "walks 是第三人稱單數現在式，正確。",
+    "句子需要主要動詞，不能只用 to walk。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Please be ____ in the library because people are reading.",
+   "options": [
+    "quiet",
+    "quietly",
+    "quietness",
+    "more quietly"
+   ],
+   "answer": 0,
+   "explain": "be 後面接形容詞，描述狀態。",
+   "notes": [
+    "quiet 是形容詞，正確。",
+    "quietly 是副詞，不能接在 be 後面描述人的狀態。",
+    "quietness 是名詞，語意不通。",
+    "more quietly 是副詞比較級，不能放在這裡。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The nurse took my blood pressure ____ I sat in the chair.",
+   "options": [
+    "during",
+    "from",
+    "with",
+    "while"
+   ],
+   "answer": 3,
+   "explain": "後面是完整的句子，要用連接詞 while。",
+   "notes": [
+    "during 後面接名詞，不接句子。",
+    "from 是介系詞，不接句子。",
+    "with 是介系詞，不接句子。",
+    "while 表示「當……的時候」，可以接句子，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "for",
+    "with",
+    "at",
+    "of"
+   ],
+   "answer": 1,
+   "explain": "come with me 表示「和我一起來」。",
+   "notes": [
+    "come for me 是「來接我」，語意不合。",
+    "come with me 表示一起來，正確。",
+    "at 不能和 come 這樣連用。",
+    "of 不能和 come 這樣連用。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "so",
+    "but",
+    "because",
+    "or"
+   ],
+   "answer": 2,
+   "explain": "後半句說明要穿暖的原因。",
+   "notes": [
+    "so 後面接結果，這裡是原因。",
+    "but 表示轉折，語意不通。",
+    "because 表示原因，正確。",
+    "or 會變成「否則早上會冷」，語意不通。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the researchers look at?",
+   "options": [
+    "Birds in one city",
+    "The price of birds",
+    "Songs from 26 countries",
+    "Information about people and birds"
+   ],
+   "answer": 3,
+   "explain": "第二段說他們查看了人的資料，也查看了各地區的鳥類種類。",
+   "notes": [
+    "研究包括 26 個國家，不是一個城市。",
+    "文章沒有提到鳥的價格。",
+    "文章沒有說他們研究各國的歌曲。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was linked to a rise in happiness?",
+   "options": [
+    "More kinds of birds",
+    "More kinds of trees",
+    "More mammals",
+    "More cars"
+   ],
+   "answer": 0,
+   "explain": "第三段說附近的鳥類種類較多和快樂程度提升有關。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章說樹木沒有這種關聯。",
+    "文章說哺乳動物沒有這種關聯。",
+    "文章沒有提到汽車。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the study?",
+   "options": [
+    "It proves that birds make people happy.",
+    "It shows a link, but not a cause.",
+    "It was only about money.",
+    "It says happiness is easy to measure."
+   ],
+   "answer": 1,
+   "explain": "第四段說研究並未證明是鳥類讓人快樂。",
+   "notes": [
+    "第四段明確說沒有證明。",
+    "和第三、四段一致，正確。",
+    "研究也看了鳥類和快樂程度。",
+    "文章說快樂很難測量。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How long did people walk in the 2025 study?",
+   "options": [
+    "Ten minutes",
+    "One hour",
+    "Thirty minutes",
+    "One day"
+   ],
+   "answer": 2,
+   "explain": "第五段說走了 half an hour，也就是 30 分鐘。",
+   "notes": [
+    "比文章說的短。",
+    "比文章說的長。",
+    "half an hour 就是 30 分鐘，正確。",
+    "文章不是說走一整天。"
+   ]
+  }
+ ],
+ "senses": {
+  "kind": "種類",
+  "study": "研究",
+  "place": "地方",
+  "look": "查看（look at）",
+  "much": "多少（how much）",
+  "nature": "大自然、自然環境",
+  "too": "也",
+  "hard": "困難的",
+  "measure": "測量",
+  "rate": "速率（heart rate 心率）"
+ }
+}

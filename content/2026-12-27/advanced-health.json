@@ -1,0 +1,238 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "How Much Science Is Behind DNA-Based Diet Plans?",
+ "titleZh": "依 DNA 設計的飲食計畫，有多少科學根據？",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/24/study-questions-scientific-basis-of-dna-based-personalised-diet-plans",
+  "date": "2026-12-24"
+ },
+ "paragraphs": [
+  {
+   "en": "The idea is attractive: send a sample of your DNA to a company, and it will tell you what you should eat. Services of this kind are now sold in many parts of the world. According to a new study from Monash University in Australia, however, the scientific basis for their advice is not always clear.",
+   "zh": "這個想法很吸引人：把你的 DNA 樣本寄給一家公司，對方就會告訴你該吃什麼。這類服務目前在世界許多地方都有販售。不過，澳洲蒙納許大學的一項新研究指出，這些建議的科學根據並不總是清楚。"
+  },
+  {
+   "en": "The researchers, whose work appeared in the journal Advances in Nutrition, reviewed 104 companies operating in more than 30 countries. They found that the genes used to identify nutritional problems and make recommendations varied widely from one company to another. Only about half of the companies revealed which genes they analyzed. In addition, most based their advice on genetic data alone, without considering what customers actually ate or how they lived.",
+   "zh": "研究人員檢視了在 30 多個國家營運的 104 家公司，成果發表在《營養學進展》期刊。他們發現，各公司用來找出營養問題並提出建議的基因差異很大。只有大約一半的公司公開自己分析哪些基因。此外，大多數公司只根據基因資料提供建議，沒有考量顧客實際吃什麼、過著什麼樣的生活。"
+  },
+  {
+   "en": "Lead researcher Caitlin McCartney, who is a dietitian, said that weak regulation allows companies to set their own standards. Because the genes they test differ so much, it is also difficult for health professionals to check whether a recommendation is reliable.",
+   "zh": "主要研究者凱特琳．麥卡尼是一名營養師，她表示，由於監管薄弱，公司可以自行訂定標準。而且各公司檢測的基因差異太大，醫療專業人員也很難查核某項建議是否可靠。"
+  },
+  {
+   "en": "The study raised other concerns. Some companies included information about the risk of disease in their diet products, even though customers had not requested it. Coauthor Amy Dordevic warned that such results could cause distress, especially when no medical or psychological support is offered afterward. Many companies were also unclear about how DNA samples and health data are used and how long they are kept. A few businesses even disappeared during the months in which the research was carried out.",
+   "zh": "這項研究也提出其他疑慮。有些公司在飲食產品中附上疾病風險資訊，即使顧客並沒有要求。共同作者艾米．多德維奇警告，這類結果可能造成心理困擾，尤其是事後沒有提供醫療或心理支持的時候。許多公司也沒有說清楚如何使用 DNA 樣本和健康資料，以及會保存多久。甚至有幾家公司在研究進行的那幾個月裡就消失了。"
+  },
+  {
+   "en": "The researchers do not reject the technology itself. They believe it may prove valuable in health care one day, but they say that stronger evidence and closer supervision are needed first. The team is now comparing the genes that companies test with the findings of published studies, and it is also examining what consumers expect from these services.",
+   "zh": "研究人員並不否定這項技術本身。他們認為，它將來可能對醫療照護有價值，但首先需要更有力的證據和更嚴格的監督。團隊目前正在把各公司檢測的基因與已發表的研究結果互相比對，也在了解消費者對這類服務有什麼期待。"
+  },
+  {
+   "en": "For anyone who is considering a test, their advice is practical. Speak to a doctor or dietitian first. Find out where the analysis is performed, since local laws may offer better protection, and learn how your data will be handled. Finally, be particularly careful with tests that claim to assess the risk of disease, which should be ordered and explained by a qualified professional.",
+   "zh": "對於考慮接受檢測的人，他們的建議很實際。先和醫師或營養師談談。了解分析在哪裡進行，因為本國法律可能提供較好的保障，也要弄清楚自己的資料會如何處理。最後，對於宣稱能評估疾病風險的檢測要特別小心，這類檢測應由合格的專業人員安排並說明。"
+  }
+ ],
+ "cloze": "Dear Customer,\nThank you for ordering our health test. Your results will be sent to you within three weeks of (5) your sample. To protect your privacy, we will not share them with anyone without your written (6). If you have any questions, please contact our customer service team.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Customers are encouraged ____ the terms carefully before they sign.",
+   "options": [
+    "reading",
+    "to read",
+    "read",
+    "have read"
+   ],
+   "answer": 1,
+   "explain": "be encouraged 後面接 to 加原形動詞。",
+   "notes": [
+    "be encouraged 後面不接動名詞。",
+    "be encouraged to read 正確。",
+    "少了 to。",
+    "少了 to，時態也不對。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The report was ____ written, so everyone understood the main points.",
+   "options": [
+    "clear",
+    "clarity",
+    "clearness",
+    "clearly"
+   ],
+   "answer": 3,
+   "explain": "修飾過去分詞 written 要用副詞。",
+   "notes": [
+    "clear 是形容詞，不能修飾 written。",
+    "clarity 是名詞。",
+    "clearness 是名詞。",
+    "clearly 是副詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the price is high, many people still buy the product.",
+   "options": [
+    "Although",
+    "Despite",
+    "Because of",
+    "However"
+   ],
+   "answer": 0,
+   "explain": "後面是完整子句，且前後轉折，用 Although。",
+   "notes": [
+    "Although 接子句並表示轉折，正確。",
+    "Despite 後面接名詞。",
+    "Because of 後面接名詞，語意也不通。",
+    "However 不能這樣連接兩個子句。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The company must comply ____ the new safety rules.",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "on"
+   ],
+   "answer": 2,
+   "explain": "comply with 表示「遵守」。",
+   "notes": [
+    "comply 不接 to。",
+    "comply 不接 for。",
+    "comply with 是固定用法，正確。",
+    "comply 不接 on。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "receive",
+    "received",
+    "receipt",
+    "receiving"
+   ],
+   "answer": 3,
+   "explain": "介系詞 of 後面接動名詞，而且後面還有受詞 your sample。",
+   "notes": [
+    "介系詞後面不接原形動詞。",
+    "received 不能接在 of 後面再帶受詞。",
+    "receipt 後面要加 of 才能接 your sample。",
+    "of receiving your sample 正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "permission",
+    "permit",
+    "permitted",
+    "permanently"
+   ],
+   "answer": 0,
+   "explain": "your written 後面需要名詞，表示「書面同意」。",
+   "notes": [
+    "written permission 表示書面同意，正確。",
+    "permit 當名詞時是「許可證」，語意不合。",
+    "permitted 是過去式或過去分詞。",
+    "permanently 是副詞，意思是「永久地」。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the study find about the companies?",
+   "options": [
+    "They all tested the same genes.",
+    "They used very different genes.",
+    "They all worked in Australia.",
+    "They all revealed their methods."
+   ],
+   "answer": 1,
+   "explain": "第二段說各公司使用的基因差異很大。",
+   "notes": [
+    "與第二段相反。",
+    "和第二段一致，正確。",
+    "這些公司在 30 多個國家營運。",
+    "只有大約一半公開分析哪些基因。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do most of the companies fail to consider?",
+   "options": [
+    "Customers' daily habits",
+    "Customers' genes",
+    "The sale of their products",
+    "The name of the customer"
+   ],
+   "answer": 0,
+   "explain": "第二段說大多數公司沒有考量顧客吃什麼、如何生活。",
+   "notes": [
+    "和第二段一致，正確。",
+    "他們正是只根據基因資料。",
+    "文章沒有這樣說。",
+    "文章沒有提到顧客姓名。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do the researchers think about the technology?",
+   "options": [
+    "It should be banned at once.",
+    "It is already reliable enough.",
+    "It may be useful after more evidence is found.",
+    "It is only suitable for doctors."
+   ],
+   "answer": 2,
+   "explain": "第五段說它將來可能有價值，但需要更有力的證據。",
+   "notes": [
+    "第五段說他們並不否定這項技術。",
+    "他們認為還需要更有力的證據。",
+    "和第五段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What are people advised to do before they take a test?",
+   "options": [
+    "Change their diet",
+    "Send samples to several companies",
+    "Move to another country",
+    "Talk to a health professional"
+   ],
+   "answer": 3,
+   "explain": "第六段建議先和醫師或營養師談談。",
+   "notes": [
+    "文章沒有建議先改變飲食。",
+    "文章沒有這樣建議。",
+    "文章只說要了解分析在哪裡進行。",
+    "和第六段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "much": "多少；非常",
+  "kind": "種類",
+  "part": "地區、部分",
+  "study": "研究",
+  "work": "研究成果",
+  "appear": "發表、刊登",
+  "alone": "單單、僅僅",
+  "lead": "主要的",
+  "set": "訂定",
+  "raise": "提出",
+  "support": "支持、協助",
+  "keep": "保存",
+  "care": "照護（health care 醫療照護）",
+  "close": "嚴密的",
+  "perform": "進行",
+  "order": "安排、指示做（檢查）"
+ }
+}
