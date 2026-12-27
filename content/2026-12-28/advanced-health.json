@@ -1,0 +1,242 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "Stopping and Restarting Ozempic May Weaken Its Effect, Mouse Study Suggests",
+ "titleZh": "小鼠研究顯示：反覆停用再用 Ozempic，效果可能減弱",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+  "date": "2026-12-25"
+ },
+ "paragraphs": [
+  {
+   "en": "About one in eight adults in the United States has reportedly used a GLP-1 drug, such as Ozempic or Wegovy, to lose weight. More than half of users stop within two years, and many of them start again later. A new study in mice suggests that this pattern could make the treatment less effective.",
+   "zh": "據報導，美國大約每八名成人就有一人曾使用 GLP-1 藥物（例如 Ozempic 或 Wegovy）來減重。超過一半的使用者在兩年內停藥，其中許多人後來又重新開始。一項新的小鼠研究顯示，這種用藥模式可能會讓治療效果變差。"
+  },
+  {
+   "en": "The research was led by scientists at the University of Pennsylvania and published in the journal JCI Insight. They followed two groups of overweight mice for four months. One group received semaglutide, the active ingredient in both drugs, without interruption. The other group went through three cycles of two weeks on the drug and two weeks off it, followed by two months of continuous treatment.",
+   "zh": "這項研究由賓州大學的科學家主持，發表在《JCI Insight》期刊。他們追蹤兩組體重過重的小鼠，為期四個月。一組不間斷地接受司美格魯肽，也就是這兩種藥物的有效成分；另一組則經歷三次循環，每次用藥兩週、停藥兩週，之後再連續治療兩個月。"
+  },
+  {
+   "en": "At first, both groups lost about the same amount of weight. Whenever the drug was withdrawn, however, the mice in the second group quickly gained weight again. Each time treatment restarted, they failed to return to the lowest weight they had reached in the previous cycle. Even after 62 days of continuous treatment at the end of the study, they were still about 20 percent heavier than the mice that had never stopped.",
+   "zh": "一開始，兩組減輕的體重差不多。然而，每次停藥之後，第二組小鼠的體重很快就回升；每次重新用藥，也都無法回到前一次循環的最低體重。即使在研究最後連續治療了 62 天，牠們仍比從未停藥的小鼠重約 20%。"
+  },
+  {
+   "en": "Changes in body composition may offer an explanation. During a typical course of these drugs, about 60 percent of the weight lost is fat, while about 40 percent is lean mass, which includes muscle. The weight that returns, by contrast, is almost entirely fat. Repeated cycles could therefore leave the body with less muscle and more fat.",
+   "zh": "身體組成的改變或許可以解釋這個現象。在這類藥物的一般療程中，減掉的體重約有 60% 是脂肪，約 40% 是瘦體組織，其中包括肌肉。相較之下，回升的體重幾乎全是脂肪。因此，反覆循環可能會讓身體的肌肉變少、脂肪變多。"
+  },
+  {
+   "en": "Thomas Leung, one of the researchers, suggests that there may be a \"muscle floor.\" In other words, once muscle falls to a certain level, the body may resist losing more weight. This remains a possible explanation rather than an established fact.",
+   "zh": "研究人員之一的托馬斯．梁認為，可能有所謂的「肌肉下限」。換句話說，一旦肌肉減少到某個程度，身體可能就會抗拒繼續減重。這目前仍是一種可能的解釋，而不是已確立的事實。"
+  },
+  {
+   "en": "The most important limitation is that the experiment involved mice, not people, so human studies are needed to confirm the results. In the meantime, Leung advises patients to discuss with their doctor whether a drug that requires long-term commitment is right for them. The article adds that doctors might also help patients protect their muscle through exercise and nutrition. The team next plans to test whether tirzepatide, a related drug, shows the same pattern.",
+   "zh": "最重要的限制是，這項實驗的對象是小鼠，不是人，因此需要人體研究來證實結果。在此期間，梁醫師建議患者和醫師討論，需要長期投入的藥物是否適合自己。文章補充說，醫師或許也可以透過運動和營養，幫助患者保住肌肉。團隊接下來計劃測試另一種相關藥物替爾泊肽是否也有同樣的模式。"
+  }
+ ],
+ "cloze": "To: All members\nThe fitness center will be closed from January 4 to January 8 (5) we replace the floor in the main hall. During this period, members may use our Park Street branch free of charge. Simply show your membership card at the front desk. We (6) for the interruption and look forward to welcoming you back.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Patients should not stop taking the medicine without first ____ their doctor.",
+   "options": [
+    "consult",
+    "consulted",
+    "consulting",
+    "consultation"
+   ],
+   "answer": 2,
+   "explain": "介系詞 without 後面接動名詞。",
+   "notes": [
+    "介系詞後面不接原形動詞。",
+    "consulted 是過去式或過去分詞，不能這樣用。",
+    "without first consulting 正確。",
+    "consultation 是名詞，後面不能直接接受詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The results were ____ surprising that the team repeated the experiment.",
+   "options": [
+    "so",
+    "such",
+    "very",
+    "too"
+   ],
+   "answer": 0,
+   "explain": "so 加形容詞加 that 表示「如此……以致於」。",
+   "notes": [
+    "so surprising that 正確。",
+    "such 後面要接名詞。",
+    "very 不能和後面的 that 子句搭配。",
+    "too 要配 to 加動詞，不配 that。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "By the time the report was published, the company ____ the product.",
+   "options": [
+    "improves",
+    "will improve",
+    "has improved",
+    "had improved"
+   ],
+   "answer": 3,
+   "explain": "在過去某時間之前已完成，用過去完成式。",
+   "notes": [
+    "現在式和 was published 不合。",
+    "未來式和 was published 不合。",
+    "現在完成式不能配過去的時間點。",
+    "had improved 是過去完成式，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new treatment is considerably ____ expensive than the old one.",
+   "options": [
+    "least",
+    "less",
+    "little",
+    "fewer"
+   ],
+   "answer": 1,
+   "explain": "有 than，用 less 加形容詞表示「比較不」。",
+   "notes": [
+    "least 是最高級，不能配 than。",
+    "less expensive than 正確。",
+    "little 不能這樣修飾形容詞來做比較。",
+    "fewer 接可數名詞，不修飾形容詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "while",
+    "during",
+    "despite",
+    "unless"
+   ],
+   "answer": 0,
+   "explain": "後面是完整句子，表示「在更換地板的期間」。",
+   "notes": [
+    "while 可以接句子，表示「在……期間」，正確。",
+    "during 後面接名詞，不接句子。",
+    "despite 後面接名詞，不接句子。",
+    "unless 表示「除非」，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "thank",
+    "apologize",
+    "regret",
+    "excuse"
+   ],
+   "answer": 1,
+   "explain": "為停用造成的不便道歉，用 apologize for。",
+   "notes": [
+    "thank 後面要接人，語意也不合。",
+    "apologize for 正確。",
+    "regret 直接接受詞，不接 for。",
+    "excuse 要接人或事當受詞，語意也不合。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How was the second group of mice treated?",
+   "options": [
+    "It never received the drug.",
+    "It received a different drug.",
+    "It took the drug for only two weeks.",
+    "It stopped and restarted the drug several times."
+   ],
+   "answer": 3,
+   "explain": "第二段說第二組經歷三次用藥兩週、停藥兩週的循環。",
+   "notes": [
+    "第二組也有用藥。",
+    "兩組用的是同一種藥。",
+    "共有三次循環，之後還連續治療兩個月。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was found at the end of the study?",
+   "options": [
+    "Both groups weighed the same.",
+    "The first group was heavier.",
+    "The second group was about 20 percent heavier.",
+    "All the mice had gained muscle."
+   ],
+   "answer": 2,
+   "explain": "第三段說第二組仍比從未停藥的小鼠重約 20%。",
+   "notes": [
+    "兩組體重有差異。",
+    "較重的是第二組。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the \"muscle floor\"?",
+   "options": [
+    "A proven medical fact",
+    "A possible limit to muscle loss",
+    "A type of exercise",
+    "A place in a hospital"
+   ],
+   "answer": 1,
+   "explain": "第五段說這是一種可能的解釋：肌肉減到某程度後，身體可能抗拒繼續減重。",
+   "notes": [
+    "文章說它還不是已確立的事實。",
+    "和第五段一致，正確。",
+    "文章沒有說它是運動。",
+    "這和醫院的樓層無關。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the article say about people who use these drugs?",
+   "options": [
+    "More studies are needed before the results can be applied to them.",
+    "They should all stop treatment now.",
+    "They always lose more fat after restarting.",
+    "They do not need exercise."
+   ],
+   "answer": 0,
+   "explain": "第六段說實驗對象是小鼠，需要人體研究來證實。",
+   "notes": [
+    "和第六段一致，正確。",
+    "文章建議先和醫師討論，沒有要大家停藥。",
+    "文章沒有這樣說。",
+    "文章提到運動可能有助於保住肌肉。"
+   ]
+  }
+ ],
+ "senses": {
+  "study": "研究",
+  "suggest": "顯示；認為",
+  "state": "州（the United States 美國）",
+  "lose": "減去（體重）、失去",
+  "lead": "主持",
+  "second": "第二的",
+  "time": "次（each time 每次）；時間",
+  "fail": "未能",
+  "body": "身體",
+  "fat": "脂肪",
+  "there": "（there may be）可能有",
+  "fall": "下降",
+  "rather": "（rather than）而不是",
+  "patient": "病人",
+  "term": "（long-term）長期的",
+  "right": "適合的",
+  "exercise": "運動"
+ },
+ "forms": {
+  "lost": "lose"
+ }
+}

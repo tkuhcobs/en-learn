@@ -1,0 +1,240 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "Astronauts Replace Broken Pump on Space Station",
+ "titleZh": "太空人出艙，換掉太空站故障的冷卻幫浦",
+ "source": {
+  "name": "Spaceflight Now",
+  "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+  "date": "2026-12-27"
+ },
+ "paragraphs": [
+  {
+   "en": "Two astronauts have replaced a broken cooling pump outside the International Space Station. Anil Menon of NASA and Joshua Kutryk of Canada did the work on Sunday, December 27. It was their second spacewalk in four days.",
+   "zh": "兩名太空人在國際太空站外，換掉了一個故障的冷卻幫浦。美國航太總署的阿尼爾．梅農和加拿大的約書亞．庫特里克在 12 月 27 日星期日完成這項工作。這是他們四天內第二次太空漫步。"
+  },
+  {
+   "en": "The station has two outside systems that use ammonia to carry heat away from its electronics. On December 21, the pump in one of them failed. The pump was installed in 2006. Flight controllers turned off some equipment so that it would not get too hot.",
+   "zh": "太空站外部有兩套系統，用氨把電子設備的熱帶走。12 月 21 日，其中一套系統的幫浦故障了。這個幫浦是 2006 年安裝的。飛行控制人員關掉了一些設備，以免過熱。"
+  },
+  {
+   "en": "The astronauts first tried to change the pump on December 24. However, they could not disconnect one of the four ammonia lines, so the old pump had to stay in place. Engineers on the ground worked through Christmas to find another way.",
+   "zh": "太空人在 12 月 24 日第一次嘗試更換幫浦。然而，四條氨管線當中有一條拆不下來，舊幫浦只好留在原位。地面上的工程師在聖誕節期間持續工作，尋找其他辦法。"
+  },
+  {
+   "en": "On Sunday, Menon used a small wrench and other hand tools to remove a handle that was locking the line in place. The plan worked. The astronauts then took out the old pump, which weighs 780 pounds, and installed a new one that was stored nearby. In a short test, it worked as expected.",
+   "zh": "星期日，梅農用小扳手和其他手工具，拆下把管線卡住的把手。這個計畫成功了。接著，太空人取出重達 780 磅（約 354 公斤）的舊幫浦，裝上存放在附近的新幫浦。在短暫的測試中，新幫浦運作正常。"
+  },
+  {
+   "en": "The repair is not finished yet. The two astronauts plan to go outside again on Tuesday to connect the four ammonia lines. One cooling system can keep the station running, but it cannot cool all the equipment on board.",
+   "zh": "維修工作還沒有結束。兩人計劃星期二再次出艙，把四條氨管線接上。只靠一套冷卻系統也能讓太空站繼續運作，但無法冷卻站上所有的設備。"
+  },
+  {
+   "en": "Menon praised the NASA team for coming together in about two days. Kutryk said there was still a long way to go, but it felt good to finish the day's work.",
+   "zh": "梅農稱讚美國航太總署的團隊在大約兩天內就齊心找出辦法。庫特里克說，後面還有很長的路要走，但能完成當天的工作，感覺很好。"
+  }
+ ],
+ "cloze": "To: All staff\nThe air conditioner on the third floor is not working. A repair team will arrive tomorrow morning, and the work should be (5) by noon. Until then, you may use the meeting rooms on the second floor. We are sorry for any (6).",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The technician will ____ the new printer this afternoon.",
+   "options": [
+    "installing",
+    "installed",
+    "installs",
+    "install"
+   ],
+   "answer": 3,
+   "explain": "will 後面接原形動詞。",
+   "notes": [
+    "will 後面不接現在分詞。",
+    "will 後面不接過去式。",
+    "will 後面不接第三人稱單數動詞。",
+    "will install 正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The old machine was too heavy ____ without help.",
+   "options": [
+    "move",
+    "to move",
+    "moved",
+    "moves"
+   ],
+   "answer": 1,
+   "explain": "too 加形容詞後面接 to 加原形動詞。",
+   "notes": [
+    "缺少 to。",
+    "too heavy to move 表示「太重而搬不動」，正確。",
+    "moved 不能接在 too heavy 後面表示結果。",
+    "moves 是主要動詞，句中已有 was。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Ms. Wang has ____ finished the report, so we can read it now.",
+   "options": [
+    "already",
+    "yet",
+    "ever",
+    "still"
+   ],
+   "answer": 0,
+   "explain": "肯定句中表示「已經」用 already。",
+   "notes": [
+    "has already finished 正確。",
+    "yet 多用於否定句和問句，且通常放句尾。",
+    "ever 多用於問句，語意不通。",
+    "still 表示「仍然」，和已完成的意思不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Each of the engineers ____ a different part of the problem.",
+   "options": [
+    "study",
+    "are studying",
+    "studies",
+    "have studied"
+   ],
+   "answer": 2,
+   "explain": "Each 當主詞視為單數。",
+   "notes": [
+    "study 配複數主詞。",
+    "are 配複數主詞。",
+    "studies 是第三人稱單數，正確。",
+    "have 配複數主詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "completion",
+    "completely",
+    "completing",
+    "completed"
+   ],
+   "answer": 3,
+   "explain": "工作是「被完成」，be 後面用過去分詞。",
+   "notes": [
+    "completion 是名詞，語意不通。",
+    "completely 是副詞，不能放在這裡。",
+    "completing 是主動，缺少受詞。",
+    "should be completed 正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "convenience",
+    "inconvenience",
+    "inconvenient",
+    "conveniently"
+   ],
+   "answer": 1,
+   "explain": "為造成的「不便」道歉，any 後面接名詞。",
+   "notes": [
+    "convenience 是「方便」，意思相反。",
+    "inconvenience 是名詞「不便」，正確。",
+    "inconvenient 是形容詞，any 後面缺少名詞。",
+    "conveniently 是副詞，詞性不合。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did controllers turn off some equipment?",
+   "options": [
+    "To stop it from getting too hot",
+    "To save money",
+    "To test a new computer",
+    "To let the astronauts sleep"
+   ],
+   "answer": 0,
+   "explain": "第二段說關掉設備是為了避免過熱。",
+   "notes": [
+    "和第二段一致，正確。",
+    "文章沒有提到省錢。",
+    "文章沒有提到新電腦。",
+    "文章沒有提到睡覺。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What went wrong on December 24?",
+   "options": [
+    "The new pump was lost.",
+    "An astronaut was hurt.",
+    "One ammonia line could not be disconnected.",
+    "The station ran out of tools."
+   ],
+   "answer": 2,
+   "explain": "第三段說有一條氨管線拆不下來。",
+   "notes": [
+    "文章說新幫浦存放在附近。",
+    "文章沒有說有人受傷。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What still has to be done?",
+   "options": [
+    "The new pump must be bought.",
+    "The ammonia lines must be connected.",
+    "The old pump must be put back.",
+    "The station must be moved."
+   ],
+   "answer": 1,
+   "explain": "第五段說星期二要接上四條氨管線。",
+   "notes": [
+    "新幫浦已經裝上了。",
+    "和第五段一致，正確。",
+    "舊幫浦已經被換掉。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What can the station do with only one cooling system?",
+   "options": [
+    "Cool all of its equipment",
+    "Return to Earth",
+    "Make more ammonia",
+    "Keep running"
+   ],
+   "answer": 3,
+   "explain": "第五段說一套系統能讓太空站繼續運作，但不能冷卻所有設備。",
+   "notes": [
+    "文章說無法冷卻所有設備。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第五段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "break": "（broken）故障的",
+  "space": "太空",
+  "work": "工作；（機器、計畫）運作、奏效",
+  "second": "第二的",
+  "fail": "故障",
+  "get": "變得",
+  "too": "太",
+  "line": "管線",
+  "place": "位置（in place 在原位）",
+  "ground": "地面",
+  "way": "方法；路程",
+  "lock": "卡住、固定",
+  "then": "然後",
+  "weigh": "重量為",
+  "store": "存放",
+  "keep": "保持、讓……持續",
+  "board": "（on board）在太空站上",
+  "there": "（there was）有"
+ }
+}

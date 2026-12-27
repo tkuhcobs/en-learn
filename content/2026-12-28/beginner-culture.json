@@ -1,0 +1,222 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Neighbors Save a Town's Christmas Lights",
+ "titleZh": "鄰居齊心，救回小鎮的聖誕燭光",
+ "source": {
+  "name": "Gray News",
+  "url": "https://www.cleveland19.com/2026/12/27/christmas-tradition-nearly-went-dark-then-community-showed-up/",
+  "date": "2026-12-27"
+ },
+ "paragraphs": [
+  {
+   "en": "In Buchanan, a town in Virginia, candles light the streets on Christmas Eve. This tradition goes back to a flood in 1985.",
+   "zh": "在維吉尼亞州的布坎南鎮，聖誕夜的街道會有燭光照亮。這項傳統可以追溯到 1985 年的一場水災。"
+  },
+  {
+   "en": "This year, there was a problem. Someone had thrown away the old lights. People in the town felt that the tradition would not happen, so volunteers asked for help.",
+   "zh": "今年出了問題：舊的燭燈被丟掉了。鎮上的人覺得這項傳統辦不成了，於是志工向大家求助。"
+  },
+  {
+   "en": "About 35 volunteers came together. They cut milk jugs, put sand inside, and added candles. Candace Monaghan thought the work would take all day. It was almost finished in an hour and a half.",
+   "zh": "大約 35 名志工聚在一起。他們剪開牛奶壺，在裡面放沙子，再放上蠟燭。坎達絲．莫納漢以為要忙上一整天，結果一個半小時就快做完了。"
+  },
+  {
+   "en": "Charles Provost started the tradition with his wife. He said it felt good to see so many people working together. A school principal, Lisa Taylor, said that people in Buchanan want to help each other.",
+   "zh": "查爾斯．普羅沃斯特和妻子一起開始了這項傳統。他說，看到這麼多人同心協力，感覺很好。學校校長麗莎．泰勒說，布坎南的居民都願意互相合作。"
+  },
+  {
+   "en": "Another volunteer, Hank Mills, said he never thought he would save Christmas with a milk jug, some sand, and a candle.",
+   "zh": "另一位志工漢克．米爾斯說，他從沒想過，自己會用一個牛奶壺、一些沙子和一根蠟燭救回聖誕節。"
+  }
+ ],
+ "cloze": "Dear neighbors,\nWe are having a small party this Saturday. Everyone is welcome. Please bring (5) to eat or drink. If you can help us clean up (6) the party, please call Lisa.\nThank you!",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "We ____ our house every Christmas.",
+   "options": [
+    "decorates",
+    "decorating",
+    "decorate",
+    "to decorate"
+   ],
+   "answer": 2,
+   "explain": "主詞 we 配原形現在式動詞。",
+   "notes": [
+    "這是第三人稱單數動詞，不能配 we。",
+    "decorating 前面要有 be 動詞。",
+    "we decorate 正確。",
+    "句子需要主要動詞，不能只用 to decorate。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Please turn off the lights ____ you leave the room.",
+   "options": [
+    "when",
+    "but",
+    "or",
+    "that"
+   ],
+   "answer": 0,
+   "explain": "「離開房間的時候」用 when。",
+   "notes": [
+    "when 表示「當……的時候」，正確。",
+    "but 表示轉折，語意不通。",
+    "or 表示「否則」，語意不通。",
+    "that 不能在這裡表示時間。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Mr. Lee helped ____ carry the heavy boxes.",
+   "options": [
+    "we",
+    "our",
+    "ours",
+    "us"
+   ],
+   "answer": 3,
+   "explain": "動詞 helped 後面用受格 us。",
+   "notes": [
+    "we 是主格，不能當受詞。",
+    "our 後面要接名詞。",
+    "ours 是「我們的東西」，語意不通。",
+    "us 是受格，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The children made cards ____ their teacher.",
+   "options": [
+    "of",
+    "for",
+    "at",
+    "by"
+   ],
+   "answer": 1,
+   "explain": "「為老師做卡片」用 for。",
+   "notes": [
+    "of 不表示「為了給某人」。",
+    "make something for someone 正確。",
+    "at 不能表示對象。",
+    "by their teacher 會變成「由老師做的」，和主詞矛盾。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "anyone",
+    "nobody",
+    "something",
+    "everywhere"
+   ],
+   "answer": 2,
+   "explain": "「帶一些可以吃或喝的東西」用 something。",
+   "notes": [
+    "anyone 指人，不能吃或喝。",
+    "nobody 指人，語意不通。",
+    "something to eat or drink 正確。",
+    "everywhere 指地方，不能當 bring 的受詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "of",
+    "after",
+    "into",
+    "between"
+   ],
+   "answer": 1,
+   "explain": "派對結束後才要清理。",
+   "notes": [
+    "of 不能表示時間。",
+    "after the party 表示派對結束後，正確。",
+    "into 表示「進入」，不能表示時間。",
+    "between 需要兩個時間點。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was the problem this year?",
+   "options": [
+    "It rained on Christmas Eve.",
+    "The candles were too expensive.",
+    "The streets were closed.",
+    "The old lights had been thrown away."
+   ],
+   "answer": 3,
+   "explain": "第二段說舊的燭燈被丟掉了。",
+   "notes": [
+    "文章沒有說聖誕夜下雨。",
+    "文章沒有提到價格。",
+    "文章沒有說街道封閉。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the volunteers use?",
+   "options": [
+    "Milk jugs, sand, and candles",
+    "Paper and glue",
+    "Wood and metal",
+    "Glass bottles and water"
+   ],
+   "answer": 0,
+   "explain": "第三段列出了牛奶壺、沙子和蠟燭。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有提到這些材料。",
+    "文章沒有提到這些材料。",
+    "文章沒有提到這些材料。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who started the tradition?",
+   "options": [
+    "Hank Mills",
+    "Charles Provost and his wife",
+    "Lisa Taylor",
+    "Candace Monaghan"
+   ],
+   "answer": 1,
+   "explain": "第四段說是查爾斯．普羅沃斯特和妻子。",
+   "notes": [
+    "他是今年的志工。",
+    "和第四段一致，正確。",
+    "這個人是學校校長。",
+    "這個人是今年的志工。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How long did most of the work take?",
+   "options": [
+    "Half an hour",
+    "All day",
+    "About an hour and a half",
+    "Two weeks"
+   ],
+   "answer": 2,
+   "explain": "第三段說一個半小時就快做完了。",
+   "notes": [
+    "比文章說的短。",
+    "這是原本以為需要的時間。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "save": "拯救",
+  "light": "燈；（動詞）照亮",
+  "there": "（there was）有",
+  "work": "工作"
+ }
+}

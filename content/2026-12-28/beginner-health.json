@@ -1,0 +1,220 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "Small Food Changes May Make Meals Healthier and Cheaper",
+ "titleZh": "小小的食材改變，可能讓餐點更健康也更便宜",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+  "date": "2026-12-19"
+ },
+ "paragraphs": [
+  {
+   "en": "Do you want to eat better and spend less money? You may not need to change your whole meal.",
+   "zh": "你想吃得更好，又少花一點錢嗎？你可能不需要把整餐都換掉。"
+  },
+  {
+   "en": "Researchers at a university in California made an AI tool. They used information about more than 135,000 meals that adults in the US ate. The tool learned from these meals.",
+   "zh": "加州一所大學的研究人員做了一個 AI 工具。他們使用美國成人所吃的 135,000 多份餐點的資料，讓工具從這些餐點中學習。"
+  },
+  {
+   "en": "Then the researchers tested a simple idea. They changed only one, two, or three foods in each meal. The meals became about 10 percent healthier. The cost went down by 22 to 34 percent.",
+   "zh": "接著，研究人員測試了一個簡單的想法：每餐只換一、兩種或三種食材。結果餐點的營養品質提高約 10%，費用估計減少 22% 到 34%。"
+  },
+  {
+   "en": "What were the most common changes? The tool often added vegetables and beans. It also replaced processed foods and foods with a lot of salt.",
+   "zh": "最常見的改變是什麼？這個工具常常加入蔬菜和豆類，也會換掉加工食品和鹽分高的食物。"
+  },
+  {
+   "en": "But there is an important limit. The test was done only on a computer. Real people have not used the tool yet. Still, the researchers say that healthy eating does not have to mean giving up your favorite meals.",
+   "zh": "不過，這項研究有一個重要的限制。測試只在電腦上進行，還沒有真人用過這個工具。儘管如此，研究人員表示，吃得健康不一定要放棄你最愛的餐點。"
+  }
+ ],
+ "cloze": "Hi Tom,\nI am making dinner tonight. Can you stop (5) the store on your way home? We need some beans and two tomatoes. Please do not buy (6) bread because we still have a lot.\nMom",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "This soup is ____ than the one I made last week.",
+   "options": [
+    "good",
+    "best",
+    "better",
+    "well"
+   ],
+   "answer": 2,
+   "explain": "有 than，要用比較級 better。",
+   "notes": [
+    "good 是原級，不能配 than。",
+    "best 是最高級，不能配 than。",
+    "better 是 good 的比較級，正確。",
+    "well 是原級，不能配 than。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "My father ____ dinner for us last night.",
+   "options": [
+    "cooked",
+    "cooks",
+    "will cook",
+    "is cooking"
+   ],
+   "answer": 0,
+   "explain": "last night 是過去時間，用過去式。",
+   "notes": [
+    "cooked 是過去式，正確。",
+    "cooks 是現在式，不能配 last night。",
+    "will cook 是未來式，不能配 last night。",
+    "is cooking 是現在進行式，不能配 last night。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "How ____ salt do you put in the soup?",
+   "options": [
+    "many",
+    "long",
+    "often",
+    "much"
+   ],
+   "answer": 3,
+   "explain": "salt 是不可數名詞，問數量用 how much。",
+   "notes": [
+    "many 接可數名詞的複數。",
+    "how long 問時間或長度，後面不接 salt。",
+    "how often 問次數，後面不接 salt。",
+    "how much 接不可數名詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "She wants ____ a healthy lunch every day.",
+   "options": [
+    "eat",
+    "to eat",
+    "eating",
+    "eats"
+   ],
+   "answer": 1,
+   "explain": "want 後面接 to 加原形動詞。",
+   "notes": [
+    "want 後面不直接接原形動詞。",
+    "want to eat 正確。",
+    "want 後面不接動名詞來表示「想做」。",
+    "一個句子不能有兩個主要動詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "at",
+    "of",
+    "with",
+    "for"
+   ],
+   "answer": 0,
+   "explain": "stop at 表示「在……停一下」。",
+   "notes": [
+    "stop at the store 表示順路去商店，正確。",
+    "of 不能這樣和 stop 連用。",
+    "with 不能這樣和 stop 連用。",
+    "stop for 後面接目的，例如 stop for coffee，不是地點。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "few",
+    "any",
+    "many",
+    "a"
+   ],
+   "answer": 1,
+   "explain": "bread 不可數，否定句用 any。",
+   "notes": [
+    "few 接可數名詞的複數。",
+    "not ... any 用於否定句，可接不可數名詞，正確。",
+    "many 接可數名詞的複數。",
+    "bread 不可數，前面不能用 a。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the researchers make?",
+   "options": [
+    "A new kind of bean",
+    "A cooking class",
+    "A food store",
+    "An AI tool"
+   ],
+   "answer": 3,
+   "explain": "第二段說他們做了一個 AI 工具。",
+   "notes": [
+    "豆類是工具常加入的食材，不是他們做的東西。",
+    "文章沒有提到烹飪課。",
+    "文章沒有提到他們開店。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How many foods did they change in each meal?",
+   "options": [
+    "None",
+    "All of them",
+    "One to three",
+    "More than ten"
+   ],
+   "answer": 2,
+   "explain": "第三段說每餐只換一到三種。",
+   "notes": [
+    "他們確實換了食材。",
+    "文章說不需要改變整餐。",
+    "和第三段一致，正確。",
+    "數字太大，和文章不符。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the tool often add to meals?",
+   "options": [
+    "Vegetables and beans",
+    "Salt",
+    "Processed foods",
+    "Sweet drinks"
+   ],
+   "answer": 0,
+   "explain": "第四段說工具常加入蔬菜和豆類。",
+   "notes": [
+    "和第四段一致，正確。",
+    "鹽分高的食物是被換掉的。",
+    "加工食品是被換掉的。",
+    "文章沒有提到甜的飲料。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the test?",
+   "options": [
+    "Many families tried the tool at home.",
+    "It was done only on a computer.",
+    "It took ten years.",
+    "It was about drinks."
+   ],
+   "answer": 1,
+   "explain": "第五段說測試只在電腦上進行。",
+   "notes": [
+    "文章說還沒有真人用過。",
+    "和第五段一致，正確。",
+    "文章沒有說花了多久。",
+    "測試的是餐點，不是飲料。"
+   ]
+  }
+ ],
+ "senses": {
+  "then": "接著",
+  "there": "（there is）有"
+ }
+}

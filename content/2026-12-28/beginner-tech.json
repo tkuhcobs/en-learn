@@ -1,0 +1,229 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "Old Rock Hides a Tiny Flower from Dinosaur Times",
+ "titleZh": "老石頭裡，藏著恐龍時代的小花",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+  "date": "2026-12-25"
+ },
+ "paragraphs": [
+  {
+   "en": "Scientists have found the shape of a tiny flower inside an old rock. The flower lived about 100 million years ago, when dinosaurs were on Earth.",
+   "zh": "科學家在一塊老石頭裡，發現了一朵小花的形狀。這朵花生長在大約一億年前，當時地球上還有恐龍。"
+  },
+  {
+   "en": "The rock was collected in the US more than 130 years ago, and a museum kept it. Professor Steven Manchester borrowed it to study a different flower. He found the new one by chance.",
+   "zh": "這塊石頭是 130 多年前在美國採集的，後來由博物館保存。史蒂文．曼徹斯特教授借來這塊石頭，是要研究另一種花，卻意外發現了這朵新的花。"
+  },
+  {
+   "en": "How did he see inside the rock? He used a special kind of X-ray. It takes many pictures and turns them into a 3D model. This way, the rock is not damaged.",
+   "zh": "他怎麼看到石頭裡面？他使用一種特別的 X 光。它會拍很多張影像，再把影像變成 3D 模型。這樣一來，石頭就不會受損。"
+  },
+  {
+   "en": "The real flower is gone. It left an empty space in the rock with the same shape. The flower was very small. It was no more than 1.5 millimeters tall.",
+   "zh": "真正的花已經不在了，但它在石頭裡留下一個形狀相同的空洞。這朵花非常小，高度不超過 1.5 毫米。"
+  },
+  {
+   "en": "Its parts come in threes, like the parts of many lilies and tulips today. The scientists think it was probably a kind of palm, but they need to do more research.",
+   "zh": "它的各個部分都以三個為一組，就像現在許多百合和鬱金香一樣。科學家認為它很可能是一種棕櫚，但還需要做更多研究。"
+  }
+ ],
+ "cloze": "Dear visitors,\nWelcome to the City Museum. The new flower show is (5) the second floor. You can take pictures, but please do not (6) the plants. The museum closes at 5 p.m.\nThank you.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "There ____ a lot of old stones in this museum.",
+   "options": [
+    "is",
+    "are",
+    "be",
+    "has"
+   ],
+   "answer": 1,
+   "explain": "stones 是複數，用 there are。",
+   "notes": [
+    "is 配單數名詞。",
+    "are 配複數的 stones，正確。",
+    "be 是原形，不能直接當主要動詞。",
+    "there 後面不用 has 表示「有」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This is the book ____ I borrowed from the library.",
+   "options": [
+    "who",
+    "where",
+    "when",
+    "that"
+   ],
+   "answer": 3,
+   "explain": "先行詞是事物 book，用 that。",
+   "notes": [
+    "who 用於人。",
+    "where 用於地點，後面的句子已缺受詞，不能用。",
+    "when 用於時間。",
+    "that 可代替事物，並當 borrowed 的受詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The flowers in the garden are very ____.",
+   "options": [
+    "beautiful",
+    "beautifully",
+    "beauty",
+    "more beauty"
+   ],
+   "answer": 0,
+   "explain": "are 後面接形容詞。",
+   "notes": [
+    "beautiful 是形容詞，正確。",
+    "beautifully 是副詞，不能這樣接在 are 後面。",
+    "beauty 是名詞，不能用 very 修飾。",
+    "very 後面不能接 more beauty。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "He has lived in this town ____ 2010.",
+   "options": [
+    "for",
+    "in",
+    "since",
+    "at"
+   ],
+   "answer": 2,
+   "explain": "現在完成式加起始時間，用 since。",
+   "notes": [
+    "for 後面接一段時間，例如 ten years。",
+    "in 2010 要配過去式。",
+    "since 2010 表示從 2010 年到現在，正確。",
+    "at 接時刻，不接年份。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "in",
+    "at",
+    "to",
+    "on"
+   ],
+   "answer": 3,
+   "explain": "在某一層樓用 on。",
+   "notes": [
+    "樓層不用 in。",
+    "樓層不用 at。",
+    "to 表示方向，不能表示位置。",
+    "on the second floor 正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "touch",
+    "touches",
+    "touching",
+    "touched"
+   ],
+   "answer": 0,
+   "explain": "do not 後面接原形動詞。",
+   "notes": [
+    "do not touch 正確。",
+    "do not 後面不接第三人稱單數動詞。",
+    "do not 後面不接現在分詞。",
+    "do not 後面不接過去式。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When did the flower live?",
+   "options": [
+    "130 years ago",
+    "About 1,000 years ago",
+    "About 100 million years ago",
+    "Last year"
+   ],
+   "answer": 2,
+   "explain": "第一段說大約一億年前。",
+   "notes": [
+    "130 多年前是採集石頭的時間。",
+    "比文章說的晚很多。",
+    "和第一段一致，正確。",
+    "和文章不符。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did Professor Manchester borrow the rock?",
+   "options": [
+    "To sell it",
+    "To study a different flower",
+    "To break it",
+    "To show it to children"
+   ],
+   "answer": 1,
+   "explain": "第二段說他借來是要研究另一種花。",
+   "notes": [
+    "文章沒有說要賣。",
+    "和第二段一致，正確。",
+    "文章說他的方法不會損壞石頭。",
+    "文章沒有提到小孩。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is in the rock now?",
+   "options": [
+    "An empty space",
+    "A living flower",
+    "A dinosaur bone",
+    "Some water"
+   ],
+   "answer": 0,
+   "explain": "第四段說花已不在，只留下空洞。",
+   "notes": [
+    "和第四段一致，正確。",
+    "真正的花已經不在了。",
+    "文章沒有說裡面有骨頭。",
+    "文章沒有提到水。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What do the scientists think about the flower?",
+   "options": [
+    "It was very tall.",
+    "It was probably a kind of palm.",
+    "It was a rose.",
+    "It needs no more study."
+   ],
+   "answer": 1,
+   "explain": "第五段說它很可能是一種棕櫚。",
+   "notes": [
+    "它的高度不超過 1.5 毫米。",
+    "和第五段一致，正確。",
+    "文章沒有提到玫瑰。",
+    "文章說還需要更多研究。"
+   ]
+  }
+ ],
+ "senses": {
+  "time": "時代",
+  "shape": "形狀",
+  "keep": "保存",
+  "study": "研究",
+  "chance": "偶然（by chance 意外地）",
+  "kind": "種類",
+  "model": "模型",
+  "way": "方式（this way 這樣一來）",
+  "space": "空間",
+  "part": "部分",
+  "palm": "棕櫚"
+ }
+}

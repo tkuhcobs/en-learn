@@ -1,0 +1,243 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "New Titanium Jaw Lets Teenager Open His Mouth",
+ "titleZh": "鈦金屬下顎，讓 18 歲青年終於能張開嘴",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/26/at-turins-molinette-hospital-a-custom-titanium-jaw-lets-18-year-old-open-his-mouth",
+  "date": "2026-12-26"
+ },
+ "paragraphs": [
+  {
+   "en": "An 18-year-old in Italy can now open his mouth after surgeons rebuilt his jaw with a titanium part. The part was made specially for him, and the operation took place at Molinette hospital in Turin.",
+   "zh": "義大利一名 18 歲青年在外科醫師用鈦金屬零件重建下顎後，現在能張開嘴了。這個零件是為他量身打造的，手術在杜林的莫利內特醫院進行。"
+  },
+  {
+   "en": "The young man was born with a severe condition. Part of his jaw had never formed, and the bone that did form was joined to the base of his skull. As a result, it was hard for him to chew food and keep his mouth clean. He fed himself through straws and in other simple ways.",
+   "zh": "這名青年天生就有嚴重的疾病。他的下顎有一部分從未長成，而長出來的骨頭則和顱底連在一起。因此，他很難咀嚼食物，也很難保持口腔清潔，只能用吸管和其他簡單的方法進食。"
+  },
+  {
+   "en": "Before the operation, the team studied medical images and practiced the steps on a computer. The new jaw was also designed on a computer to match the shape of the patient's bones. An engineer, Andrea Novaresio, helped with the design. Two specialists from another hospital, who had followed the patient since birth, also took part.",
+   "zh": "手術之前，團隊研究了醫學影像，並在電腦上模擬手術步驟。新的下顎也是用電腦設計的，以符合患者骨骼的形狀。工程師安德烈亞．諾瓦雷西奧協助設計。另一家醫院的兩位專科醫師從患者出生起就持續追蹤，也參與了這次手術。"
+  },
+  {
+   "en": "The operation lasted about eight hours. First, the surgeons separated the bones that were joined to the skull. Then they used the titanium part to replace the missing section of the jaw.",
+   "zh": "手術歷時約八小時。外科醫師先把和頭骨相連的骨頭分開，再用鈦金屬零件取代下顎缺少的部分。"
+  },
+  {
+   "en": "Putting the patient to sleep safely was another major challenge. Because he could not open his mouth normally, it was difficult to control his breathing. Different groups of doctors and operating room staff had to work closely together.",
+   "zh": "讓患者安全地麻醉入睡是另一項重大挑戰。由於他無法正常張開嘴，要控制他的呼吸很困難。不同科別的醫師和手術室人員必須密切合作。"
+  },
+  {
+   "en": "Guglielmo Ramieri, who led the operation, said that this kind of surgery now depends on both medical and engineering skills. In his view, computer planning and personalized devices are especially important in very difficult cases. The report did not give any long-term results.",
+   "zh": "主持這次手術的古列爾莫．拉米耶里表示，這類手術現在同時仰賴醫療和工程技術。他認為，在非常困難的病例中，電腦規劃和個人化的器材特別重要。這篇報導沒有提供任何長期結果。"
+  }
+ ],
+ "cloze": "Dear Mr. Lin,\nYour appointment with Dr. Chen has been (5) from Monday to Thursday at 10 a.m. Please arrive 15 minutes early and bring a list of any medicine you are taking. If this time is not (6) for you, please call our office.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The surgeon explained the risks ____ before the operation.",
+   "options": [
+    "clear",
+    "clearly",
+    "clearness",
+    "clearest"
+   ],
+   "answer": 1,
+   "explain": "修飾動詞 explained 要用副詞。",
+   "notes": [
+    "clear 是形容詞，不能修飾動詞。",
+    "clearly 是副詞，正確。",
+    "clearness 是名詞，不能修飾動詞。",
+    "clearest 是形容詞最高級，不能放在這裡。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new hospital ____ in 2024 by a local company.",
+   "options": [
+    "built",
+    "was building",
+    "has built",
+    "was built"
+   ],
+   "answer": 3,
+   "explain": "醫院是「被建造」的，用過去式被動。",
+   "notes": [
+    "built 是主動，醫院不會自己建造。",
+    "was building 是主動進行式，語意不通。",
+    "has built 是主動，也不能配 in 2024。",
+    "was built 是過去式被動，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the operation was long, the patient recovered quickly.",
+   "options": [
+    "Although",
+    "Despite",
+    "Because of",
+    "However"
+   ],
+   "answer": 0,
+   "explain": "後面是完整句子，且前後語意相反。",
+   "notes": [
+    "Although 接句子，表示「雖然」，正確。",
+    "Despite 後面接名詞，不接句子。",
+    "Because of 後面接名詞，語意也不合。",
+    "However 是副詞，不能連接兩個句子。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "All patients must fill out this form before ____ the doctor.",
+   "options": [
+    "see",
+    "saw",
+    "seeing",
+    "seen"
+   ],
+   "answer": 2,
+   "explain": "before 當介系詞，後面接動名詞。",
+   "notes": [
+    "介系詞後面不接原形動詞。",
+    "saw 是過去式，前面要有主詞。",
+    "before seeing 正確。",
+    "seen 是過去分詞，不能單獨放在這裡。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "moved",
+    "cost",
+    "grown",
+    "spoken"
+   ],
+   "answer": 0,
+   "explain": "約診從星期一「改到」星期四。",
+   "notes": [
+    "be moved from ... to ... 表示改期，正確。",
+    "cost 指花費，語意不通。",
+    "grown 指成長，語意不通。",
+    "spoken 指說話，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "convenience",
+    "convenient",
+    "conveniently",
+    "more conveniently"
+   ],
+   "answer": 1,
+   "explain": "be 動詞後面接形容詞。",
+   "notes": [
+    "convenience 是名詞，不能說時間「是方便（名詞）」。",
+    "convenient for you 表示對你方便，正確。",
+    "conveniently 是副詞，不能接在這裡。",
+    "這是副詞比較級，不能接在這裡。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why was it hard for the patient to eat?",
+   "options": [
+    "He did not like the food at the hospital.",
+    "He had lost all his teeth.",
+    "His jaw had not formed normally.",
+    "He was too tired to eat."
+   ],
+   "answer": 2,
+   "explain": "第二段說下顎有一部分沒長成，又和顱底相連，所以很難咀嚼。",
+   "notes": [
+    "文章沒有提到醫院的食物。",
+    "文章沒有說牙齒掉光。",
+    "和第二段一致，正確。",
+    "文章沒有提到疲倦。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did Andrea Novaresio do?",
+   "options": [
+    "Helped with the design",
+    "Led the operation",
+    "Followed the patient since birth",
+    "Wrote the report"
+   ],
+   "answer": 0,
+   "explain": "第三段說這位工程師協助設計。",
+   "notes": [
+    "和第三段一致，正確。",
+    "主持手術的是拉米耶里。",
+    "從出生起追蹤患者的是另一家醫院的兩位專科醫師。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the surgeons do first?",
+   "options": [
+    "They replaced the missing section of the jaw.",
+    "They removed the patient's teeth.",
+    "They tested a new medicine.",
+    "They separated bones that were joined together."
+   ],
+   "answer": 3,
+   "explain": "第四段說先把和頭骨相連的骨頭分開。",
+   "notes": [
+    "這是第二個步驟。",
+    "文章沒有提到拔牙。",
+    "文章沒有提到新藥。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why was putting the patient to sleep a challenge?",
+   "options": [
+    "He was afraid of doctors.",
+    "He could not open his mouth normally.",
+    "The hospital had no staff at night.",
+    "The operation was too short."
+   ],
+   "answer": 1,
+   "explain": "第五段說他無法正常張嘴，難以控制呼吸。",
+   "notes": [
+    "文章沒有提到他害怕。",
+    "和第五段一致，正確。",
+    "文章沒有這樣說。",
+    "手術歷時約八小時，並不短。"
+   ]
+  }
+ ],
+ "senses": {
+  "part": "部分、零件（take part 參與）",
+  "operation": "手術",
+  "place": "（take place）進行、發生",
+  "condition": "疾病",
+  "form": "形成、長成",
+  "hard": "困難的",
+  "keep": "保持",
+  "straw": "吸管",
+  "way": "方式",
+  "study": "研究",
+  "practice": "練習、模擬",
+  "match": "符合",
+  "shape": "形狀",
+  "patient": "病人",
+  "last": "持續",
+  "then": "然後",
+  "work": "合作（work together）",
+  "lead": "主持",
+  "kind": "種類",
+  "report": "報導",
+  "term": "（long-term）長期的"
+ }
+}
