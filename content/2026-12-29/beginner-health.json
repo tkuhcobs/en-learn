@@ -1,0 +1,231 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "Do You Really Need Two Liters of Water a Day?",
+ "titleZh": "每天真的一定要喝兩公升的水嗎？",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/28/two-litre-a-day-water-rule-not-for-everyone-as-science-reveals-real-body-needs",
+  "date": "2026-12-28"
+ },
+ "paragraphs": [
+  {
+   "en": "Many people say that we should all drink two liters of water a day. But there is no perfect number for everyone.",
+   "zh": "很多人說，每個人每天都應該喝兩公升的水。但其實沒有一個數字適合所有人。"
+  },
+  {
+   "en": "Water does many jobs in the body. It helps to carry nutrients, remove waste, and keep the body at the right temperature. We lose water when we sweat and breathe, so we must replace it.",
+   "zh": "水在身體裡有很多功能，能幫忙運送營養、排除廢物，並讓身體維持在適當的溫度。我們流汗和呼吸時會失去水分，所以必須補充。"
+  },
+  {
+   "en": "How much do you need? It depends on the weather, your food, and how much you move. Food also gives us about 25 to 30 percent of the water we need.",
+   "zh": "你需要多少水呢？這要看天氣、你吃的食物，以及你的活動量。我們需要的水分，大約有 25% 到 30% 來自食物。"
+  },
+  {
+   "en": "Your body can give you signs. Light yellow urine often means that you are drinking enough. Very dark urine can be a warning. But medicine and some foods can change the color, too.",
+   "zh": "身體會給你一些訊號。淡黃色的尿液通常表示你喝的水足夠，顏色很深的尿液則可能是警訊。不過，藥物和某些食物也會改變尿液的顏色。"
+  },
+  {
+   "en": "Can you drink too much? Yes, but it is not common. Drinking a lot of water in a short time can be dangerous. People with heart, kidney, or liver disease should ask their doctor.",
+   "zh": "水會不會喝太多？會，但並不常見。短時間內喝下大量的水可能有危險。有心臟、腎臟或肝臟疾病的人，應該詢問醫生。"
+  }
+ ],
+ "cloze": "Dear parents,\nOur class will go to the zoo (5) Friday. It will be hot, so please give your child a hat and a bottle of water. Children can also buy drinks at the zoo, (6) they are expensive.\nMs. Lin",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "There is some milk ____ the bottle.",
+   "options": [
+    "at",
+    "of",
+    "in",
+    "to"
+   ],
+   "answer": 2,
+   "explain": "牛奶「在瓶子裡面」，用 in。",
+   "notes": [
+    "at 不表示在容器裡面。",
+    "of 不表示位置。",
+    "in the bottle 表示在瓶子裡，正確。",
+    "to 表示方向，不表示位置。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "My brother drinks milk every morning, but he ____ like tea.",
+   "options": [
+    "does not",
+    "do not",
+    "is not",
+    "not"
+   ],
+   "answer": 0,
+   "explain": "主詞是 he，一般動詞的否定句用 does not。",
+   "notes": [
+    "he 搭配 does not 加原形動詞，正確。",
+    "do not 不能配主詞 he。",
+    "後面有原形動詞 like，不能用 is not。",
+    "否定句需要助動詞，不能只用 not。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "You should ____ a coat because it is cold outside.",
+   "options": [
+    "wears",
+    "wearing",
+    "to wear",
+    "wear"
+   ],
+   "answer": 3,
+   "explain": "should 後面接原形動詞。",
+   "notes": [
+    "should 後面不能接加 s 的動詞。",
+    "should 後面不能直接接這個形式。",
+    "should 後面不加 to。",
+    "should 後面接原形動詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "I was very thirsty, ____ I drank two glasses of water.",
+   "options": [
+    "because",
+    "so",
+    "or",
+    "if"
+   ],
+   "answer": 1,
+   "explain": "前面是原因，後面是結果，用 so。",
+   "notes": [
+    "because 後面接原因，這裡是結果。",
+    "so 表示「所以」，正確。",
+    "or 表示「或者」，語意不通。",
+    "if 表示「如果」，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "of"
+   ],
+   "answer": 2,
+   "explain": "星期幾前面用 on。",
+   "notes": [
+    "in 用於月份或年份。",
+    "at 用於幾點鐘。",
+    "on Friday 是固定用法，正確。",
+    "of 不能這樣表示時間。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "but",
+    "so",
+    "or",
+    "if"
+   ],
+   "answer": 0,
+   "explain": "「可以買，但是很貴」，前後相反用 but。",
+   "notes": [
+    "but 表示「但是」，正確。",
+    "後面不是結果，語意不通。",
+    "or 表示「或者」，語意不通。",
+    "可以買飲料的條件不會是「很貴」，語意不通。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is this article about?",
+   "options": [
+    "How to make tea",
+    "Where to buy water",
+    "Why people like cold drinks",
+    "How much water people need"
+   ],
+   "answer": 3,
+   "explain": "整篇在談每天需要喝多少水。",
+   "notes": [
+    "文章沒有提到泡茶。",
+    "文章沒有談買水的地方。",
+    "文章沒有提到冷飲。",
+    "和全文主旨一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When do we lose water?",
+   "options": [
+    "When we read",
+    "When we sweat and breathe",
+    "When we eat fruit",
+    "When we feel happy"
+   ],
+   "answer": 1,
+   "explain": "第二段說流汗和呼吸時會失去水分。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第二段一致，正確。",
+    "食物會提供水分，不是失去。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What can light yellow urine often mean?",
+   "options": [
+    "You are drinking enough water.",
+    "You have heart disease.",
+    "You must stop drinking.",
+    "You need more food."
+   ],
+   "answer": 0,
+   "explain": "第四段說這通常表示水喝得足夠。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who should ask a doctor about drinking water?",
+   "options": [
+    "People who like sports",
+    "People with kidney disease",
+    "Everyone under 20",
+    "People who drink tea"
+   ],
+   "answer": 1,
+   "explain": "第五段提到有心臟、腎臟或肝臟疾病的人。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第五段一致，正確。",
+    "文章沒有提到這個年齡。",
+    "文章沒有提到喝茶的人。"
+   ]
+  }
+ ],
+ "senses": {
+  "drink": "喝",
+  "there": "（there is）有",
+  "body": "身體",
+  "waste": "廢物",
+  "keep": "保持",
+  "right": "適當的",
+  "lose": "失去",
+  "much": "多少、許多",
+  "sign": "訊號",
+  "light": "淺色的、淡的",
+  "medicine": "藥物",
+  "too": "也；太",
+  "time": "時間"
+ }
+}

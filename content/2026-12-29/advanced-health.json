@@ -1,0 +1,250 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "Could Your Voice Reveal How Fast You Are Aging?",
+ "titleZh": "你的聲音，會透露老化的速度嗎？",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+  "date": "2026-12-18"
+ },
+ "paragraphs": [
+  {
+   "en": "The way people speak may contain clues about how their brains and bodies are aging. A study from Trinity College Dublin describes a \"speech clock,\" a computer model that estimates a person's age from recorded speech. The findings were published in the journal Science Advances.",
+   "zh": "人們說話的方式，可能藏著大腦和身體如何老化的線索。都柏林三一學院的一項研究介紹了「語音時鐘」，這是一種根據錄下的語音來估計年齡的電腦模型。研究結果發表在期刊 Science Advances 上。"
+  },
+  {
+   "en": "The model examines hundreds of different features, including speaking speed, pauses, pitch, emotional expression, vocabulary, and the way people organize their thoughts. The researchers then compare the estimated age with the person's actual age and call the difference the \"speech age gap.\" A larger gap means that a person's speech sounds older than expected.",
+   "zh": "這個模型會檢視數百項特徵，包括說話速度、停頓、音高、情緒表達、詞彙，以及組織想法的方式。接著，研究人員把估計年齡和實際年齡相比，並把兩者的差距稱為「語音年齡差」。差距越大，代表這個人的語音聽起來比預期更老。"
+  },
+  {
+   "en": "The study included 2,928 Spanish speakers from Argentina, Chile, Colombia, Mexico, and Peru. Some participants were healthy, while others had mild cognitive impairment, Alzheimer's disease, or frontotemporal dementia. The choice of participants is significant because Latin America has been underrepresented in dementia research.",
+   "zh": "這項研究納入 2,928 名說西班牙語的人，分別來自阿根廷、智利、哥倫比亞、墨西哥和秘魯。其中有些人健康，有些人則有輕度認知障礙、阿茲海默症或額顳葉失智症。這樣的參與者組成很有意義，因為拉丁美洲在失智症研究中的代表性一直不足。"
+  },
+  {
+   "en": "Healthy participants had the smallest gaps, while those with Alzheimer's or frontotemporal dementia had larger ones. Larger gaps were also associated with poorer memory, thinking skills, and daily functioning. This link remained even in tests that did not involve language. In addition, larger gaps were linked to other signs of faster aging, including brain age estimated from scans and three measures based on chemical changes to DNA.",
+   "zh": "健康參與者的差距最小，患有阿茲海默症或額顳葉失智症的人差距較大。較大的差距也和較差的記憶力、思考能力及日常生活功能有關，即使在不涉及語言的測驗中，這種關聯依然存在。此外，較大的差距還和其他老化較快的跡象有關，包括由掃描影像估計的大腦年齡，以及三項根據 DNA 化學變化得出的指標。"
+  },
+  {
+   "en": "The researchers found a social pattern as well. In both healthy people and those with dementia, older-sounding speech was linked to greater hardship over a lifetime. This included problems with education, money, food, access to health care, and childhood experiences.",
+   "zh": "研究人員也發現了一種社會層面的模式。無論是健康的人還是失智症患者，聽起來較老的語音都和一生中較多的困境有關，包括教育、金錢、食物、就醫機會和童年經歷等方面的問題。"
+  },
+  {
+   "en": "Agustin Ibanez, the senior author, says that the voice appears to carry much more information about aging than scientists had recognized. Because speech can be recorded cheaply, repeatedly, and from a distance, the method could eventually complement expensive tests, especially in places without advanced medical equipment.",
+   "zh": "資深作者 Agustin Ibanez 表示，聲音所帶有的老化資訊，似乎比科學家過去所認識的多得多。由於語音可以用低廉的成本反覆錄製，還能遠端進行，這種方法最終或許能輔助昂貴的檢查，尤其是在缺乏先進醫療設備的地方。"
+  },
+  {
+   "en": "Nevertheless, the speech clock is not ready to diagnose dementia. Each person was studied at only one point in time, so the results cannot show whether an older-sounding voice predicts future decline. Further work is needed to follow people over many years and to test the method in other languages, other cultures, and more natural conversations.",
+   "zh": "儘管如此，語音時鐘還不能用來診斷失智症。每個人只在單一時間點接受研究，因此結果無法說明，聽起來較老的聲音是否能預測未來的退化。接下來還需要長期追蹤，並在其他語言、其他文化和更自然的對話中測試這種方法。"
+  }
+ ],
+ "cloze": "Dear Mr. Brown,\nThank you for agreeing to take part in our memory study. Your first visit is scheduled for January 14. The session will take (5) two hours, and lunch will be provided. Please bring a list of any medicine you are (6) taking. If you need to change the date, please call our office.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The results were so ____ that the team decided to repeat the experiment.",
+   "options": [
+    "surprise",
+    "surprising",
+    "surprisingly",
+    "surprised"
+   ],
+   "answer": 1,
+   "explain": "so 後面用形容詞，修飾事物的結果用 surprising。",
+   "notes": [
+    "surprise 是名詞或動詞，不能接在 so 後面。",
+    "surprising 形容事物令人驚訝，正確。",
+    "surprisingly 是副詞，不能當 were 的補語。",
+    "surprised 形容人感到驚訝，不形容結果。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the study was small, its findings attracted a lot of attention.",
+   "options": [
+    "Although",
+    "Despite",
+    "Because of",
+    "However"
+   ],
+   "answer": 0,
+   "explain": "前後語意相反，且後面是句子，用 Although。",
+   "notes": [
+    "Although 接句子，表示「雖然」，正確。",
+    "Despite 後面不能直接接句子。",
+    "Because of 後面接名詞。",
+    "However 不能這樣連接兩個句子。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "All recordings must be ____ in a secure place for five years.",
+   "options": [
+    "storing",
+    "storage",
+    "store",
+    "stored"
+   ],
+   "answer": 3,
+   "explain": "must be 加過去分詞，表示被動。",
+   "notes": [
+    "recordings 是被保存的，不用主動的形式。",
+    "storage 是名詞，語意不通。",
+    "be 後面不接原形動詞。",
+    "must be stored 表示必須被保存，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "If the team had more money, it ____ more people to take part.",
+   "options": [
+    "will invite",
+    "invited",
+    "would invite",
+    "has invited"
+   ],
+   "answer": 2,
+   "explain": "與現在事實相反的假設，用 would 加原形動詞。",
+   "notes": [
+    "if 子句用過去式 had，主要子句不用 will。",
+    "主要子句需要 would 這類助動詞。",
+    "與現在事實相反的假設，正確。",
+    "時態不符合這種假設句。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "approximate",
+    "approximation",
+    "more",
+    "approximately"
+   ],
+   "answer": 3,
+   "explain": "approximately 表示「大約」，修飾數字。",
+   "notes": [
+    "approximate 是形容詞，不能放在 two hours 前這樣用。",
+    "approximation 是名詞，語意不通。",
+    "more 需要加 than 才能接數字。",
+    "approximately 是副詞，修飾 two hours，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "currently",
+    "current",
+    "recent",
+    "previously"
+   ],
+   "answer": 0,
+   "explain": "「目前正在服用」，用副詞 currently。",
+   "notes": [
+    "currently 是副詞，修飾 taking，正確。",
+    "current 是形容詞，不能修飾動詞。",
+    "recent 是形容詞，不能修飾動詞。",
+    "previously 表示先前，和 are taking 的時態不合。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the \"speech age gap\"?",
+   "options": [
+    "The time between two recordings",
+    "The difference between estimated age and actual age",
+    "The pause between two words",
+    "The difference in age between two speakers"
+   ],
+   "answer": 1,
+   "explain": "第二段說是估計年齡和實際年齡的差距。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第二段一致，正確。",
+    "停頓只是其中一項特徵。",
+    "比較的是同一個人的兩種年齡。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why is the choice of participants significant?",
+   "options": [
+    "They were all doctors.",
+    "They spoke many different languages.",
+    "Latin America has been underrepresented in dementia research.",
+    "None of them had any health problems."
+   ],
+   "answer": 2,
+   "explain": "第三段說拉丁美洲在失智症研究中的代表性不足。",
+   "notes": [
+    "文章沒有這樣說。",
+    "他們都說西班牙語。",
+    "和第三段一致，正確。",
+    "有些人患有失智症。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does Agustin Ibanez say about the voice?",
+   "options": [
+    "It never changes with age.",
+    "It holds more information about aging than was recognized.",
+    "It is too expensive to record.",
+    "It can already replace all medical tests."
+   ],
+   "answer": 1,
+   "explain": "第六段說聲音帶有的老化資訊比過去認識的更多。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第六段一致，正確。",
+    "文章說錄音成本很低。",
+    "文章只說或許能輔助檢查。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is a limit of the study?",
+   "options": [
+    "Each person was studied at only one point in time.",
+    "It included only healthy people.",
+    "It examined only one feature of speech.",
+    "It did not record any speech."
+   ],
+   "answer": 0,
+   "explain": "第七段說每個人只在單一時間點接受研究。",
+   "notes": [
+    "和第七段一致，正確。",
+    "也包括失智症患者。",
+    "模型檢視數百項特徵。",
+    "模型正是分析錄下的語音。"
+   ]
+  }
+ ],
+ "senses": {
+  "well": "（as well）也",
+  "age": "年齡；老化",
+  "way": "方式",
+  "body": "身體",
+  "study": "研究",
+  "model": "模型",
+  "feature": "特徵",
+  "then": "接著",
+  "call": "稱為",
+  "sound": "聽起來",
+  "speaker": "說某種語言的人",
+  "poor": "較差的",
+  "sign": "跡象",
+  "measure": "指標",
+  "chemical": "化學的",
+  "great": "較大的、較多的",
+  "care": "照護（health care 醫療照護）",
+  "experience": "經歷",
+  "appear": "似乎",
+  "much": "……得多（much more 多得多）",
+  "recognize": "認識到",
+  "place": "地方",
+  "time": "時間（point in time 時間點）",
+  "work": "研究工作"
+ }
+}

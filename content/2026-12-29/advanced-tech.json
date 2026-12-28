@@ -1,0 +1,248 @@
+{
+ "level": "advanced",
+ "topic": "tech",
+ "title": "Moon Dust May Hold a Record of Ancient Exploding Stars",
+ "titleZh": "月球塵土，可能記錄著遠古的恆星爆炸",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+  "date": "2026-12-27"
+ },
+ "paragraphs": [
+  {
+   "en": "The surface of the moon may preserve a record of exploding stars that goes back 80 to 100 million years or more. That is the conclusion of a study led by Emily Costello of the University of Hawaii at Manoa and published in the journal Physical Review Letters.",
+   "zh": "月球表面可能保存著恆星爆炸的紀錄，時間可追溯到 8,000 萬到 1 億年前，甚至更早。這是夏威夷大學馬諾阿分校的 Emily Costello 主持的一項研究所得到的結論，研究發表在期刊 Physical Review Letters 上。"
+  },
+  {
+   "en": "These explosions are called supernovas, and traces of the material they release have reached both Earth and the moon. Scientists have found radioactive forms of certain elements in deep-ocean sediments and in samples from the Apollo missions. The evidence points to two periods of supernova activity, about 2.3 million and 7.3 million years ago, at distances of hundreds of light-years.",
+   "zh": "這些爆炸稱為超新星，所釋放的物質有少量到達了地球和月球。科學家在深海沉積物和阿波羅任務帶回的樣本中，都發現了某些元素的放射性形式。證據指出，大約在 230 萬年前和 730 萬年前，有兩段超新星活動的時期，發生地點距離我們數百光年。"
+  },
+  {
+   "en": "Earth's record, however, is limited. Deposits on the deep seafloor preserve such material for only about 10 million years. Costello describes lunar soil, by contrast, as a long-term archive of cosmic history.",
+   "zh": "不過，地球上的紀錄有限。深海海底的沉積物只能保存大約 1,000 萬年內的這類物質。相較之下，Costello 形容月球土壤是宇宙歷史的長期檔案庫。"
+  },
+  {
+   "en": "Reading that archive is not simple, because the soil does not stay still. Objects from space strike the moon, creating craters, turning over the surface, and moving material around. Scientists call this process \"impact gardening.\" Some material is buried, while other material is dug up again, so the layers become mixed over time.",
+   "zh": "要讀懂這份檔案並不簡單，因為月球的土壤不會靜止不動。來自太空的物體撞擊月球，形成坑洞、翻動表面，並讓物質四處移動。科學家把這個過程稱為「撞擊翻攪」。有些物質被埋起來，有些則又被挖出來，因此各層隨著時間混在一起。"
+  },
+  {
+   "en": "To deal with this problem, the team built a model that treats the process as a competition between burying and digging. It also considers how radioactive material decays and how conditions in space change the soil. The researchers tested the model against Apollo core samples whose ages had been established independently. It accurately predicted how iron-60, a radioactive form of iron linked to exploding stars, was distributed at different depths. According to Costello, colleagues were surprised by how closely the model matched the measurements.",
+   "zh": "為了處理這個問題，團隊建立了一個模型，把這個過程視為掩埋和挖掘之間的競爭。模型也考慮了放射性物質如何衰變，以及太空環境如何改變土壤。研究人員用阿波羅任務的岩芯樣本來測試模型，這些樣本的年代早已用其他方法獨立確定。模型準確預測了鐵-60 在不同深度的分布情形，鐵-60 是一種和恆星爆炸有關的放射性鐵。Costello 表示，模型和測量結果如此吻合，讓同事們感到驚訝。"
+  },
+  {
+   "en": "The team then extended its predictions to other radioactive traces, including a form of plutonium. The work is intended to guide the collection of core samples during NASA's Artemis program, which aims to return astronauts to the moon.",
+   "zh": "接著，團隊把預測擴展到其他放射性痕跡，包括一種鈽。這項研究的用意，是為 NASA 阿提米絲計畫採集岩芯樣本時提供指引。該計畫的目標是讓太空人重返月球。"
+  },
+  {
+   "en": "For now, the longer record remains a prediction that new samples would have to confirm. If they are collected, scientists could combine them with the model and potentially reconstruct tens of millions of years of supernova activity.",
+   "zh": "目前，這份更長的紀錄仍只是預測，還需要新樣本來證實。如果能取得這些樣本，科學家就能結合模型，或許可以重建數千萬年來的超新星活動。"
+  }
+ ],
+ "cloze": "To all members,\nThe Science Museum will open a new exhibition about the moon on March 3. Members may visit it one day (5) the public opening. Tickets are free, but the number of places is (6), so please reserve yours soon. We look forward to seeing you.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The samples were ____ examined before the report was written.",
+   "options": [
+    "carefully",
+    "careful",
+    "care",
+    "caring"
+   ],
+   "answer": 0,
+   "explain": "修飾動詞 examined 要用副詞。",
+   "notes": [
+    "carefully 是副詞，正確。",
+    "careful 是形容詞，不能修飾動詞。",
+    "care 是名詞或動詞，不能修飾動詞。",
+    "caring 是形容詞，不能修飾動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "By the time the rescue team arrived, the astronauts ____ the problem themselves.",
+   "options": [
+    "solve",
+    "will solve",
+    "had solved",
+    "are solving"
+   ],
+   "answer": 2,
+   "explain": "「到達之前就已經解決」，用過去完成式。",
+   "notes": [
+    "solve 是現在式，時間不一致。",
+    "will solve 是未來式，時間不一致。",
+    "過去完成式表示更早發生的動作，正確。",
+    "現在進行式和過去時間不一致。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The telescope, ____ was built in 1998, is still used every night.",
+   "options": [
+    "that",
+    "who",
+    "where",
+    "which"
+   ],
+   "answer": 3,
+   "explain": "逗號後補充說明事物，用 which。",
+   "notes": [
+    "逗號後的補充說明不用 that。",
+    "who 用來指人。",
+    "where 後面要接完整的句子。",
+    "which 代替 telescope，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The engineers are looking forward to ____ the new robot.",
+   "options": [
+    "test",
+    "testing",
+    "tested",
+    "be tested"
+   ],
+   "answer": 1,
+   "explain": "look forward to 後面接動名詞。",
+   "notes": [
+    "這裡的 to 是介系詞，後面不接原形動詞。",
+    "look forward to 接動名詞，正確。",
+    "to 後面不接過去式。",
+    "這裡的 to 是介系詞，後面不接原形動詞 be。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "while",
+    "until",
+    "among",
+    "before"
+   ],
+   "answer": 3,
+   "explain": "會員可在公開開幕的「前一天」參觀，用 before。",
+   "notes": [
+    "while 後面接句子，語意也不通。",
+    "one day until 不能這樣用。",
+    "among 表示在一群之中，語意不通。",
+    "one day before 表示前一天，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "limited",
+    "limit",
+    "limiting",
+    "limitation"
+   ],
+   "answer": 0,
+   "explain": "名額有限，所以要趕快預約。",
+   "notes": [
+    "limited 表示有限的，正確。",
+    "limit 是名詞或動詞，不能這樣說明 number。",
+    "limiting 表示造成限制，語意不通。",
+    "limitation 是名詞，不能這樣說明 number。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What evidence of supernovas did scientists already have?",
+   "options": [
+    "Photographs taken in ancient times",
+    "Radioactive elements in sediments and Apollo samples",
+    "Sounds recorded on the moon",
+    "Plants found in the deep ocean"
+   ],
+   "answer": 1,
+   "explain": "第二段說在深海沉積物和阿波羅樣本中發現放射性元素。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第二段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is \"impact gardening\"?",
+   "options": [
+    "Growing vegetables in space",
+    "Collecting samples by hand",
+    "The mixing of lunar soil by objects that strike the moon",
+    "The cleaning of old Apollo equipment"
+   ],
+   "answer": 2,
+   "explain": "第四段說是撞擊翻動並移動月球土壤的過程。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第四段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How did the team test the model?",
+   "options": [
+    "By comparing it with Apollo core samples",
+    "By sending a new robot to the moon",
+    "By exploding a small bomb",
+    "By asking astronauts to dig"
+   ],
+   "answer": 0,
+   "explain": "第五段說用阿波羅岩芯樣本來測試。",
+   "notes": [
+    "和第五段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What can be inferred about the 80- to 100-million-year record?",
+   "options": [
+    "It has been found on the seafloor.",
+    "It still needs to be confirmed with new samples.",
+    "It was proved by the Apollo astronauts.",
+    "It shows that the moon once had an ocean."
+   ],
+   "answer": 1,
+   "explain": "最後一段說這仍是預測，需要新樣本證實。",
+   "notes": [
+    "深海沉積物只能保存約 1,000 萬年。",
+    "和第七段一致，正確。",
+    "文章說它仍只是預測。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "hold": "保存著",
+  "study": "研究",
+  "lead": "主持",
+  "physical": "物理的（期刊名稱的一部分）",
+  "call": "稱為",
+  "release": "釋放",
+  "form": "形式",
+  "light": "光（light-year 光年）",
+  "term": "期間（long-term 長期的）",
+  "space": "太空",
+  "time": "時間",
+  "deal": "處理（deal with）",
+  "treat": "視為",
+  "model": "模型",
+  "condition": "環境、狀況",
+  "age": "年代",
+  "depth": "深度",
+  "match": "與……相符",
+  "then": "接著",
+  "work": "研究",
+  "guide": "引導、提供指引",
+  "aim": "以……為目標"
+ }
+}

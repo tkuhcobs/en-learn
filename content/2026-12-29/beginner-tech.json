@@ -1,0 +1,225 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "Los Angeles Saves Storm Water for Later",
+ "titleZh": "洛杉磯把暴風雨的雨水存起來",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+  "date": "2026-12-27"
+ },
+ "paragraphs": [
+  {
+   "en": "Los Angeles is using big storms to get more water. The city saved 3.3 billion gallons of rain between November 30 and December 2.",
+   "zh": "洛杉磯正利用大型暴風雨來增加水源。11 月 30 日到 12 月 2 日之間，這座城市存下了 33 億加侖的雨水。"
+  },
+  {
+   "en": "That is more than 12 billion liters. It could fill more than 5,000 Olympic swimming pools. It is also enough for more than 40,000 homes for one year.",
+   "zh": "這相當於超過 120 億公升，可以裝滿 5,000 多座奧運標準泳池，也足夠 4 萬多戶家庭用一年。"
+  },
+  {
+   "en": "Where does the water go? Some of it goes to large open areas. There, it moves down into the ground. Later, the city can pump the water up, clean it, and send it to homes.",
+   "zh": "這些水去了哪裡？有一部分流到大片的開放區域，在那裡往下滲入地底。之後，市政府可以把水抽上來、處理乾淨，再送到家家戶戶。"
+  },
+  {
+   "en": "People can help at home, too. They can use a barrel to catch rain. The city pays people 50 dollars for a barrel that holds at least 50 gallons.",
+   "zh": "民眾在家裡也能幫忙，他們可以用桶子接雨水。只要桶子能裝至少 50 加侖，市政府就會補助 50 美元。"
+  },
+  {
+   "en": "The city cannot save all the rain. When there is too much, the extra water goes into the ocean. But the mayor says that the city must catch as much rain as it can.",
+   "zh": "這座城市無法留住所有的雨水。雨水太多時，多出來的水會流進海裡。不過市長表示，市政府必須盡可能把雨水留下來。"
+  }
+ ],
+ "cloze": "Hi Ben,\nIt is raining a lot here today, so I (5) at home now. Do you want to come to my house (6) dinner? My mother is making soup.\nAmy",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "It ____ a lot last night, so the road is still wet.",
+   "options": [
+    "rains",
+    "rained",
+    "will rain",
+    "is raining"
+   ],
+   "answer": 1,
+   "explain": "last night 是過去時間，用過去式。",
+   "notes": [
+    "rains 是現在式，不能配 last night。",
+    "rained 是過去式，正確。",
+    "will rain 是未來式，不能配 last night。",
+    "is raining 是現在進行式，不能配 last night。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Please close the window ____ it rains.",
+   "options": [
+    "before",
+    "but",
+    "so",
+    "than"
+   ],
+   "answer": 0,
+   "explain": "「在下雨之前」把窗戶關上，用 before。",
+   "notes": [
+    "before 表示「在……之前」，正確。",
+    "but 表示「但是」，語意不通。",
+    "so 接結果，語意不通。",
+    "than 用於比較，不能這樣用。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "There are ____ chairs in the room, so everyone can sit down.",
+   "options": [
+    "no",
+    "much",
+    "a",
+    "enough"
+   ],
+   "answer": 3,
+   "explain": "大家都能坐下，表示椅子足夠。",
+   "notes": [
+    "沒有椅子就不能坐。",
+    "much 接不可數名詞。",
+    "a 後面接單數名詞。",
+    "enough 表示「足夠的」，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This river is ____ than that one.",
+   "options": [
+    "long",
+    "longest",
+    "longer",
+    "very long"
+   ],
+   "answer": 2,
+   "explain": "有 than，要用比較級。",
+   "notes": [
+    "long 是原級，不能配 than。",
+    "longest 是最高級，不能配 than。",
+    "longer 是比較級，正確。",
+    "very long 不是比較級，不能配 than。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "am staying",
+    "stayed",
+    "stays",
+    "staying"
+   ],
+   "answer": 0,
+   "explain": "有 now，主詞是 I，用 am staying。",
+   "notes": [
+    "now 配現在進行式，正確。",
+    "stayed 是過去式，不能配 now。",
+    "stays 不能配主詞 I。",
+    "少了 am，不是完整的動詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "of",
+    "at",
+    "from",
+    "for"
+   ],
+   "answer": 3,
+   "explain": "come for dinner 表示「來吃晚餐」。",
+   "notes": [
+    "of 不能這樣和 come 連用。",
+    "at 不能這樣接 dinner 表示目的。",
+    "from 表示來源，語意不通。",
+    "for dinner 表示來吃晚餐，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did Los Angeles save?",
+   "options": [
+    "Food",
+    "Money for a new school",
+    "Rain from storms",
+    "Old houses"
+   ],
+   "answer": 2,
+   "explain": "第一段說這座城市存下雨水。",
+   "notes": [
+    "文章沒有提到食物。",
+    "文章沒有提到學校。",
+    "和第一段一致，正確。",
+    "文章沒有提到老房子。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happens to water in the large open areas?",
+   "options": [
+    "It is sold in bottles.",
+    "It moves into the ground.",
+    "It becomes ice.",
+    "It is used for swimming."
+   ],
+   "answer": 1,
+   "explain": "第三段說水會往下滲入地底。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "泳池只是用來說明水量。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How can people help at home?",
+   "options": [
+    "They can catch rain in a barrel.",
+    "They can clean the ocean.",
+    "They can build a road.",
+    "They can stop drinking water."
+   ],
+   "answer": 0,
+   "explain": "第四段說可以用桶子接雨水。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Where does the extra water go?",
+   "options": [
+    "To another country",
+    "Into the ocean",
+    "To a swimming pool",
+    "Into a lake"
+   ],
+   "answer": 1,
+   "explain": "第五段說多出來的水會流進海裡。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第五段一致，正確。",
+    "泳池只是用來說明水量。",
+    "文章沒有提到湖。"
+   ]
+  }
+ ],
+ "senses": {
+  "save": "存下、儲存",
+  "get": "取得",
+  "there": "在那裡；（there is）有",
+  "ground": "地面、地下",
+  "too": "也；太",
+  "hold": "容納、裝得下",
+  "much": "多"
+ }
+}

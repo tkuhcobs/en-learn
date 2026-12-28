@@ -1,0 +1,233 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "Skin-Like Coating Protects Materials from Fire and Water",
+ "titleZh": "仿皮膚塗層，能防火又防水",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+  "date": "2026-12-27"
+ },
+ "paragraphs": [
+  {
+   "en": "Human skin has inspired a new coating that can protect materials from both fire and water. A team led by Professor Wendong Liu at Dalian University of Technology in China described the work in the journal Nano Research.",
+   "zh": "人類的皮膚啟發了一種新塗層，能保護材料不受火和水的傷害。中國大連理工大學 Wendong Liu 教授帶領的團隊，在期刊 Nano Research 上發表了這項成果。"
+  },
+  {
+   "en": "Skin has two main layers, and so does the coating. The outer layer keeps water away. The inner layer slows down fire. When it gets hot, it expands and forms a barrier that limits the heat and oxygen reaching the material. Because each layer has its own job, one coating can do two very different things.",
+   "zh": "皮膚有兩個主要的層次，這種塗層也一樣。外層負責把水擋在外面，內層負責減緩火勢。內層受熱時會膨脹，形成屏障，減少到達材料的熱和氧氣。由於兩層各司其職，一種塗層就能做到兩件截然不同的事。"
+  },
+  {
+   "en": "In laboratory tests, the surface kept off coffee, tea, and cola. It also remained stable in both strong acids and strong bases. After a coated plastic was bent 1,000 times, the researchers saw no significant change in the tiny structures on its surface.",
+   "zh": "在實驗室測試中，塗層表面能擋住咖啡、茶和可樂，在強酸和強鹼中也都保持穩定。有塗層的塑膠彎折 1,000 次之後，研究人員沒有發現表面的微小結構出現明顯變化。"
+  },
+  {
+   "en": "The fire tests were also promising. The highest rate at which the material gave off heat fell by 59.4 percent. A measure of how fast a fire grows fell by 73.5 percent. The team also sprayed the coating onto cardboard, fabric, and foam, and reported that it protected all three effectively.",
+   "zh": "防火測試的結果也令人期待。材料釋放熱的最高速率降低了 59.4%，衡量火勢擴大速度的指標則降低了 73.5%。團隊也把塗層噴在紙板、布料和泡棉上，並表示三者都得到有效的保護。"
+  },
+  {
+   "en": "The researchers say that the process is simple and could be suitable for large-scale production. The coating might be useful for flexible devices and for materials that are often bent.",
+   "zh": "研究人員表示，製作過程很簡單，可能適合大規模生產。這種塗層或許能用在可彎曲的裝置，以及經常彎折的材料上。"
+  },
+  {
+   "en": "For now, however, all the results come from experiments in the laboratory. The report does not describe any tests in real buildings or real fires.",
+   "zh": "不過，目前所有結果都來自實驗室的實驗，報導並未提到在真實建築或真實火災中的測試。"
+  }
+ ],
+ "cloze": "To all staff,\nThe elevators in Building B will be (5) this weekend. Please use the stairs or the elevators in Building A. We are sorry for any trouble this may (6). If you have questions, please contact the front desk.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The paint dries ____ than the old kind.",
+   "options": [
+    "quick",
+    "more quickly",
+    "most quickly",
+    "quickly"
+   ],
+   "answer": 1,
+   "explain": "有 than，要用比較級。",
+   "notes": [
+    "quick 是原級，不能配 than。",
+    "副詞的比較級，修飾 dries，正確。",
+    "這是最高級，不能配 than。",
+    "quickly 是原級，不能配 than。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The phone still works ____ it fell into the water.",
+   "options": [
+    "even though",
+    "despite",
+    "because of",
+    "so that"
+   ],
+   "answer": 0,
+   "explain": "前後語意相反，用 even though。",
+   "notes": [
+    "even though 接句子，表示「即使」，正確。",
+    "despite 後面不能直接接句子。",
+    "because of 後面接名詞，語意也不通。",
+    "so that 表示目的，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Neither the manager nor the workers ____ hurt in the fire.",
+   "options": [
+    "was",
+    "is",
+    "has",
+    "were"
+   ],
+   "answer": 3,
+   "explain": "neither A nor B 的動詞配合靠近的主詞 workers。",
+   "notes": [
+    "was 不能配複數的 workers。",
+    "is 不能配複數的 workers。",
+    "has 不能配複數主詞。",
+    "were 配合複數的 workers，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The company tests its products carefully to make sure they are ____.",
+   "options": [
+    "safely",
+    "safety",
+    "safe",
+    "save"
+   ],
+   "answer": 2,
+   "explain": "are 後面要用形容詞。",
+   "notes": [
+    "safely 是副詞，不能當主詞的說明。",
+    "safety 是名詞，產品不是「安全性」。",
+    "safe 是形容詞，正確。",
+    "save 是動詞，意思是拯救、節省。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "open",
+    "free",
+    "new",
+    "closed"
+   ],
+   "answer": 3,
+   "explain": "請大家走樓梯，表示電梯關閉。",
+   "notes": [
+    "若開放，就不用改走樓梯。",
+    "免費和改走樓梯無關。",
+    "語意和後面的指示不合。",
+    "關閉，所以請大家改走樓梯，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "cause",
+    "causes",
+    "caused",
+    "to cause"
+   ],
+   "answer": 0,
+   "explain": "cause trouble 表示「造成麻煩」。",
+   "notes": [
+    "cause 表示造成，正確。",
+    "may 後面要接原形動詞。",
+    "may 後面不接過去式。",
+    "may 後面不加 to。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What inspired the new coating?",
+   "options": [
+    "A plant leaf",
+    "A fish",
+    "Human skin",
+    "A bird's feather"
+   ],
+   "answer": 2,
+   "explain": "第一段說靈感來自人類的皮膚。",
+   "notes": [
+    "文章沒有提到葉子。",
+    "文章沒有提到魚。",
+    "和第一段一致，正確。",
+    "文章沒有提到羽毛。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happens to the inner layer when it gets hot?",
+   "options": [
+    "It turns into water.",
+    "It expands and forms a barrier.",
+    "It falls off the material.",
+    "It gives off oxygen."
+   ],
+   "answer": 1,
+   "explain": "第二段說內層受熱會膨脹並形成屏障。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第二段一致，正確。",
+    "文章沒有這樣說。",
+    "屏障會減少氧氣到達材料。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the bending test show?",
+   "options": [
+    "The plastic broke quickly.",
+    "The tiny structures did not change significantly.",
+    "The coating changed color.",
+    "The coating became thicker."
+   ],
+   "answer": 1,
+   "explain": "第三段說彎折 1,000 次後，微小結構沒有明顯變化。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is an important limit of the results?",
+   "options": [
+    "All the tests were done in a laboratory.",
+    "The process is too expensive.",
+    "The coating works only on paper.",
+    "The coating cannot be sprayed."
+   ],
+   "answer": 0,
+   "explain": "最後一段說結果都來自實驗室。",
+   "notes": [
+    "和第六段一致，正確。",
+    "文章沒有提到費用太高。",
+    "也噴在布料、泡棉等材料上。",
+    "團隊正是用噴的。"
+   ]
+  }
+ ],
+ "senses": {
+  "base": "鹼",
+  "lead": "帶領",
+  "work": "研究成果",
+  "keep": "使……保持（keep away、keep off 擋住）",
+  "get": "變得",
+  "form": "形成",
+  "time": "次",
+  "rate": "速率",
+  "fall": "下降",
+  "measure": "衡量的指標",
+  "report": "報告、報導；表示"
+ }
+}

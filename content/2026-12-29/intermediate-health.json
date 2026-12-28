@@ -1,0 +1,231 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "A Gentle Signal to the Neck May Help People Eat Less",
+ "titleZh": "輕輕刺激頸部神經，可能讓人吃得更少",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/23/new-wearable-device-may-help-people-eat-less-by-stimulating-a-nerve-in-the-neck",
+  "date": "2026-12-23"
+ },
+ "paragraphs": [
+  {
+   "en": "A small device on the neck may help people eat less without medicine. Researchers at Cornell University in the US tested the idea with 24 people and published their early results in a computer science journal.",
+   "zh": "戴在脖子上的小型裝置，或許能讓人不靠藥物就吃得更少。美國康乃爾大學的研究人員找來 24 人測試這個想法，並把初步結果發表在一份電腦科學期刊上。"
+  },
+  {
+   "en": "The device sends light electrical signals to the vagus nerve. This nerve runs from the brain through the neck to organs such as the heart, lungs, and stomach. It carries messages about digestion, hunger, and feeling full.",
+   "zh": "這個裝置會把輕微的電訊號傳到迷走神經。這條神經從大腦經過頸部，通往心臟、肺和胃等器官，負責傳遞與消化、飢餓和飽足感有關的訊息。"
+  },
+  {
+   "en": "In the study, participants ate snacks while they watched video clips. The device was placed on the side of the neck. Most people felt only a slight vibration or a gentle tingling.",
+   "zh": "研究中，參與者一邊看影片，一邊吃點心，裝置則放在脖子側邊。大多數人只感覺到輕微的震動或輕輕的刺麻感。"
+  },
+  {
+   "en": "With the signals, people ate 9.6 percent less food, and they ate 23.6 percent more slowly. Even so, they said that they felt full at the end. One result was not what the team had expected. Lead researcher Tan Cemitioglu said the team thought people would stop eating sooner. Instead, they kept eating, but at a slower speed.",
+   "zh": "在訊號的作用下，參與者的食量減少 9.6%，進食速度也慢了 23.6%。即使如此，他們表示最後仍有飽足感。有一項結果出乎團隊預料：研究主持人 Tan Cemitioglu 說，團隊原本以為人們會更早停止進食，結果他們繼續吃，只是速度變慢。"
+  },
+  {
+   "en": "The team is now developing a wearable device called AppetiteCheck, which sends signals during meals. The goal is to help people eat less without constant reminders or careful records of their food.",
+   "zh": "團隊目前正在開發名為 AppetiteCheck 的穿戴式裝置，會在用餐時送出訊號。目標是讓人們吃得更少，又不需要不斷提醒，也不必仔細記錄飲食。"
+  },
+  {
+   "en": "However, the researchers say that these are only early findings. The study was small, and it did not show that the device leads to weight loss. More studies are needed to find out whether the effect continues during everyday meals and whether regular use is safe and effective.",
+   "zh": "不過，研究人員表示，這些只是初步的發現。這項研究規模很小，也沒有證明裝置能讓人減重。還需要更多研究，才能知道這個效果在日常用餐時是否持續，以及經常使用是否安全有效。"
+  }
+ ],
+ "cloze": "Dear Ms. Chen,\nThank you for signing up for our health class. The first class will begin at 7 p.m. on Monday. Please arrive ten minutes (5) so that you can complete a short form. If you are unable (6), please call us before Friday.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "All patients must ____ this form before they see the doctor.",
+   "options": [
+    "completes",
+    "completed",
+    "complete",
+    "completing"
+   ],
+   "answer": 2,
+   "explain": "must 後面接原形動詞。",
+   "notes": [
+    "must 後面不接加 s 的動詞。",
+    "must 後面不接過去式。",
+    "must 後面接原形動詞，正確。",
+    "must 後面不接這個形式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The nurse spoke ____ so that everyone could understand.",
+   "options": [
+    "clearly",
+    "clear",
+    "clearness",
+    "clearest"
+   ],
+   "answer": 0,
+   "explain": "修飾動詞 spoke 要用副詞。",
+   "notes": [
+    "clearly 是副詞，修飾 spoke，正確。",
+    "clear 是形容詞，不適合在這裡修飾 spoke。",
+    "clearness 是名詞，不能修飾動詞。",
+    "clearest 是形容詞的最高級，不能這樣用。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The clinic will be closed ____ Monday to Wednesday.",
+   "options": [
+    "since",
+    "between",
+    "during",
+    "from"
+   ],
+   "answer": 3,
+   "explain": "from A to B 表示「從 A 到 B」。",
+   "notes": [
+    "since 不和 to 搭配。",
+    "between 要和 and 搭配。",
+    "during 不和 to 搭配。",
+    "from Monday to Wednesday 正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new medicine was ____ by a team in Denmark.",
+   "options": [
+    "develop",
+    "developed",
+    "development",
+    "develops"
+   ],
+   "answer": 1,
+   "explain": "was 加過去分詞表示被動。",
+   "notes": [
+    "was 後面不接原形動詞。",
+    "was developed 表示「被開發」，正確。",
+    "development 是名詞，和後面的 by 搭配不成句意。",
+    "was 後面不接現在式動詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "early",
+    "soon",
+    "quickly",
+    "fast"
+   ],
+   "answer": 0,
+   "explain": "「提早十分鐘到」是 arrive ten minutes early。",
+   "notes": [
+    "early 表示「提早」，正確。",
+    "soon 不能接在 ten minutes 後面表示提早。",
+    "quickly 表示動作快，不能這樣用。",
+    "fast 表示速度快，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "attend",
+    "attending",
+    "to attend",
+    "attended"
+   ],
+   "answer": 2,
+   "explain": "be unable to 加原形動詞。",
+   "notes": [
+    "unable 後面需要 to。",
+    "unable 後面不接這個形式。",
+    "unable to attend 表示無法參加，正確。",
+    "unable 後面不接過去式。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the device do?",
+   "options": [
+    "It counts how many steps people take.",
+    "It gives people medicine.",
+    "It takes pictures of meals.",
+    "It sends light electrical signals to a nerve."
+   ],
+   "answer": 3,
+   "explain": "第二段說它把輕微的電訊號傳到神經。",
+   "notes": [
+    "文章沒有提到步數。",
+    "文章說不靠藥物。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did participants do while they ate?",
+   "options": [
+    "They watched video clips.",
+    "They talked with a doctor.",
+    "They listened to music.",
+    "They walked around the room."
+   ],
+   "answer": 0,
+   "explain": "第三段說他們一邊看影片一邊吃點心。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有提到音樂。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What result did the team not expect?",
+   "options": [
+    "People felt very hungry at the end.",
+    "People kept eating but more slowly.",
+    "People ate more than usual.",
+    "People fell asleep."
+   ],
+   "answer": 1,
+   "explain": "第四段說他們以為人們會更早停止進食，結果只是變慢。",
+   "notes": [
+    "參與者表示有飽足感。",
+    "和第四段一致，正確。",
+    "食量其實減少了。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the study NOT show?",
+   "options": [
+    "That people ate less food",
+    "That the device leads to weight loss",
+    "That people ate more slowly",
+    "That people still felt full"
+   ],
+   "answer": 1,
+   "explain": "第六段說研究沒有證明能減重。",
+   "notes": [
+    "研究顯示食量減少 9.6%。",
+    "和第六段一致，正確。",
+    "研究顯示速度慢了 23.6%。",
+    "參與者表示有飽足感。"
+   ]
+  }
+ ],
+ "senses": {
+  "medicine": "藥物",
+  "light": "輕微的",
+  "full": "飽的",
+  "study": "研究",
+  "watch": "觀看",
+  "place": "放置",
+  "lead": "主持的；導致（lead to）",
+  "keep": "持續（kept eating 繼續吃）",
+  "call": "稱為"
+ }
+}

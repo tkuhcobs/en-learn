@@ -1,0 +1,224 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Families Meet Again at a London Airport",
+ "titleZh": "倫敦機場裡，家人再次團聚",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+  "date": "2026-12-27"
+ },
+ "paragraphs": [
+  {
+   "en": "At Christmas, many people fly home to see their families. This year, a news group took photos of people meeting at airports in the UK. Most of the photos were from Heathrow Airport in London.",
+   "zh": "聖誕節時，很多人會搭飛機回家看家人。今年，一家新聞機構在英國的機場拍下人們見面的照片，大部分是在倫敦的希斯洛機場拍的。"
+  },
+  {
+   "en": "James King flew from Miami to spend two weeks with his family. He said that he really missed them.",
+   "zh": "James King 從邁阿密飛回來，要和家人相處兩個星期。他說自己真的很想念他們。"
+  },
+  {
+   "en": "Mark, Michelle, and Nicki waited for their daughters. They held a balloon with the words \"Welcome Home\" on it.",
+   "zh": "Mark、Michelle 和 Nicki 在等他們的女兒。他們拿著一顆氣球，上面寫著「歡迎回家」。"
+  },
+  {
+   "en": "Shanna met her friend Aella, who came from Los Angeles. They had not seen each other for five months. It was Aella's first time in England.",
+   "zh": "Shanna 來接從洛杉磯飛來的朋友 Aella。她們已經五個月沒見面了，這也是 Aella 第一次到英國。"
+  },
+  {
+   "en": "Alex lives in London. He met his mother-in-law, Elizabeth, who flew from Moldova. He had not seen her for a year.",
+   "zh": "Alex 住在倫敦。他來接從摩爾多瓦飛來的岳母 Elizabeth，兩人已經一年沒見面了。"
+  },
+  {
+   "en": "Heathrow is also famous because of a movie. Love Actually, from 2003, begins and ends with scenes at this airport. Mark said that the movie was on TV the night before.",
+   "zh": "希斯洛機場也因為一部電影而出名。2003 年的《愛是您，愛是我》，開頭和結尾都是在這座機場的畫面。Mark 說，前一天晚上電視才剛播過這部電影。"
+  }
+ ],
+ "cloze": "Hi Grandma,\nMy plane arrives (5) 6 p.m. tomorrow. Dad will drive me to your house. I will bring you (6) small gift from Japan. See you soon!\nLily",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "We ____ each other since we were children.",
+   "options": [
+    "know",
+    "have known",
+    "are knowing",
+    "will know"
+   ],
+   "answer": 1,
+   "explain": "since 表示「從……到現在」，用 have known。",
+   "notes": [
+    "since 不配現在式。",
+    "have known 是現在完成式，正確。",
+    "know 表示認識時不用進行式。",
+    "未來式不能配 since。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This is my sister, and that is ____ new car.",
+   "options": [
+    "she",
+    "hers",
+    "herself",
+    "her"
+   ],
+   "answer": 3,
+   "explain": "「她的」車，用所有格 her。",
+   "notes": [
+    "she 是主格，不能修飾名詞。",
+    "hers 後面不接名詞。",
+    "herself 不能修飾名詞。",
+    "her new car 表示「她的新車」，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "He took many ____ of the old city.",
+   "options": [
+    "photos",
+    "photo",
+    "a photo",
+    "photographer"
+   ],
+   "answer": 0,
+   "explain": "many 後面接可數名詞的複數。",
+   "notes": [
+    "many 接複數名詞，正確。",
+    "many 後面不能接單數。",
+    "many 後面不能再加 a。",
+    "這是單數，指拍照的人，語意也不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The bus was late, so we ____ for twenty minutes.",
+   "options": [
+    "wait",
+    "waits",
+    "waited",
+    "waiting"
+   ],
+   "answer": 2,
+   "explain": "was 表示過去，後面也用過去式。",
+   "notes": [
+    "wait 是現在式，時間不一致。",
+    "waits 不能配主詞 we。",
+    "waited 是過去式，正確。",
+    "少了 be 動詞，不是完整的動詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "at",
+    "on",
+    "in",
+    "of"
+   ],
+   "answer": 0,
+   "explain": "幾點鐘前面用 at。",
+   "notes": [
+    "at 6 p.m. 是固定用法，正確。",
+    "on 用於星期幾或日期。",
+    "in 用於月份或年份。",
+    "of 不能這樣表示時間。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "an",
+    "a",
+    "many",
+    "two"
+   ],
+   "answer": 1,
+   "explain": "gift 是單數可數名詞，small 是子音開頭，用 a。",
+   "notes": [
+    "an 用在母音開頭的字前面。",
+    "a small gift 正確。",
+    "many 後面要接複數。",
+    "two 後面要接複數。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Where were most of the photos taken?",
+   "options": [
+    "In Miami",
+    "At a school",
+    "At an airport in London",
+    "In Los Angeles"
+   ],
+   "answer": 2,
+   "explain": "第一段說大部分在希斯洛機場。",
+   "notes": [
+    "James 從那裡飛來。",
+    "文章沒有提到學校。",
+    "和第一段一致，正確。",
+    "Aella 從那裡飛來。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was on the balloon?",
+   "options": [
+    "A picture of a plane",
+    "A movie name",
+    "A phone number",
+    "The words \"Welcome Home\""
+   ],
+   "answer": 3,
+   "explain": "第三段說氣球上寫著「歡迎回家」。",
+   "notes": [
+    "文章沒有這樣說。",
+    "電影名稱不在氣球上。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who came to England for the first time?",
+   "options": [
+    "Aella",
+    "James",
+    "Alex",
+    "Mark"
+   ],
+   "answer": 0,
+   "explain": "第四段說這是 Aella 第一次到英國。",
+   "notes": [
+    "和第四段一致，正確。",
+    "他是回來看家人。",
+    "他住在倫敦。",
+    "他在機場等女兒。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about Love Actually?",
+   "options": [
+    "It was made this year.",
+    "It has scenes at Heathrow.",
+    "It is about a storm.",
+    "It was made in Moldova."
+   ],
+   "answer": 1,
+   "explain": "第六段說開頭和結尾都是這座機場的畫面。",
+   "notes": [
+    "它是 2003 年的電影。",
+    "和第六段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "hold": "拿著",
+  "time": "次（first time 第一次）"
+ }
+}
