@@ -1,0 +1,227 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "Smoke in the Kitchen Can Hurt Your Lungs",
+ "titleZh": "廚房裡的煙，可能會傷害你的肺",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk",
+  "date": "2026-12-29"
+ },
+ "paragraphs": [
+  {
+   "en": "Smoke from cooking can be bad for your lungs. A new report says that it can lead to lung cancer, even in people who have never smoked.",
+   "zh": "煮飯時產生的煙可能對肺不好。一份新報告說，這種煙可能導致肺癌，就連從來不抽菸的人也不例外。"
+  },
+  {
+   "en": "The problem is worse when people burn wood or charcoal in a small kitchen with little fresh air. The smoke has very small pieces in it. They can go deep into the lungs and hurt the cells there.",
+   "zh": "如果在空氣不流通的小廚房裡燒木柴或木炭，問題會更嚴重。煙裡有非常小的微粒，可以深入肺部，傷害那裡的細胞。"
+  },
+  {
+   "en": "About 2.1 billion people still cook with open fires and old kinds of fuel, the World Health Organization says. Women often cook more, so they breathe in more smoke. Children are also at risk because their lungs are still growing.",
+   "zh": "世界衛生組織表示，全球約有 21 億人仍然用明火和傳統燃料煮飯。女性通常較常下廚，所以會吸入較多的煙。兒童的肺還在發育，因此也有風險。"
+  },
+  {
+   "en": "Cooking smoke is not the only danger at home. Cigarette smoke can also hurt people who do not smoke. Radon is a gas from the ground. You cannot see it or smell it, but it can cause lung cancer, too.",
+   "zh": "煮飯的煙並不是家裡唯一的危險。香菸的煙也會傷害不抽菸的人。氡氣是一種來自地下的氣體，看不見也聞不到，但同樣可能引起肺癌。"
+  },
+  {
+   "en": "What can families do? They can cook with cleaner energy, like electricity. They can let fresh air into the kitchen and keep children away from the smoke. And nobody should smoke inside the house.",
+   "zh": "家庭可以怎麼做呢？可以改用電力等較乾淨的能源煮飯，讓新鮮空氣進入廚房，並讓孩子遠離煙霧。此外，任何人都不應該在屋內抽菸。"
+  }
+ ],
+ "cloze": "Hi Amy,\nI am cooking dinner for Mom's birthday tonight. Can you buy (5) eggs on your way home? Please come home (6) six o'clock, because we will eat at six.\nTom",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "My mother is ____ dinner in the kitchen now.",
+   "options": [
+    "cook",
+    "cooks",
+    "cooking",
+    "cooked"
+   ],
+   "answer": 2,
+   "explain": "now 表示正在進行，用 is cooking。",
+   "notes": [
+    "is 後面不能直接接原形動詞。",
+    "is 後面不能接加 s 的動詞。",
+    "is cooking 表示正在煮，正確。",
+    "is cooked 表示「被煮」，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Please open the ____. It is very hot in here.",
+   "options": [
+    "window",
+    "floor",
+    "wall",
+    "table"
+   ],
+   "answer": 0,
+   "explain": "覺得很熱，所以請人打開窗戶。",
+   "notes": [
+    "window 是窗戶，可以打開通風，正確。",
+    "floor 是地板，不能這樣打開。",
+    "wall 是牆壁，不能打開。",
+    "table 是桌子，不能讓房間變涼。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This kitchen is ____ than my old one.",
+   "options": [
+    "big",
+    "biggest",
+    "very big",
+    "bigger"
+   ],
+   "answer": 3,
+   "explain": "有 than，用比較級 bigger。",
+   "notes": [
+    "big 是原級，不能配 than。",
+    "biggest 是最高級，不能配 than。",
+    "very big 不是比較級，不能配 than。",
+    "bigger 是比較級，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "There ____ two chairs in my room.",
+   "options": [
+    "is",
+    "are",
+    "has",
+    "have"
+   ],
+   "answer": 1,
+   "explain": "two chairs 是複數，用 There are。",
+   "notes": [
+    "is 要配單數名詞。",
+    "There are 加複數名詞，正確。",
+    "there 後面不用 has 表示「有」。",
+    "there 後面不用 have 表示「有」。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "much",
+    "a",
+    "every",
+    "some"
+   ],
+   "answer": 3,
+   "explain": "請人幫忙買「一些」蛋，用 some。",
+   "notes": [
+    "much 要接不可數名詞。",
+    "a 要接單數名詞。",
+    "every 要接單數名詞。",
+    "some eggs 表示一些蛋，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "after",
+    "before",
+    "for",
+    "since"
+   ],
+   "answer": 1,
+   "explain": "六點要吃飯，所以要在六點「之前」回家。",
+   "notes": [
+    "六點就要吃飯，之後回來就太晚了。",
+    "before 表示「在……之前」，正確。",
+    "for 後面接一段時間。",
+    "since 表示「自從」，語意不通。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the article about?",
+   "options": [
+    "How to cook rice",
+    "Why smoke at home is dangerous",
+    "How to build a kitchen",
+    "Where to buy wood"
+   ],
+   "answer": 1,
+   "explain": "整篇在說家裡的煙對肺有害。",
+   "notes": [
+    "文章沒有教人煮飯。",
+    "和全文主旨一致，正確。",
+    "文章沒有教人蓋廚房。",
+    "文章沒有談買木柴的地方。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why are children at risk?",
+   "options": [
+    "Their lungs are still growing.",
+    "They cook every day.",
+    "They eat too much.",
+    "They do not like fresh air."
+   ],
+   "answer": 0,
+   "explain": "第三段說兒童的肺還在發育。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about radon?",
+   "options": [
+    "It is yellow.",
+    "It smells bad.",
+    "It comes from cooking oil.",
+    "People cannot see it."
+   ],
+   "answer": 3,
+   "explain": "第四段說氡氣看不見也聞不到。",
+   "notes": [
+    "它看不見，沒有顏色。",
+    "文章說它聞不到。",
+    "文章說它來自地下。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the article tell families to do?",
+   "options": [
+    "Burn more charcoal",
+    "Close the kitchen door and stay inside",
+    "Let fresh air into the kitchen",
+    "Smoke only in the kitchen"
+   ],
+   "answer": 2,
+   "explain": "第五段說要讓新鮮空氣進入廚房。",
+   "notes": [
+    "燒木炭會讓問題更嚴重。",
+    "文章說要通風並遠離煙霧。",
+    "和第五段一致，正確。",
+    "文章說不應該在屋內抽菸。"
+   ]
+  }
+ ],
+ "senses": {
+  "smoke": "煙；抽菸",
+  "report": "報告",
+  "lead": "導致（lead to）",
+  "there": "那裡",
+  "cook": "煮、烹調",
+  "kind": "種類",
+  "ground": "地下、地面",
+  "too": "也",
+  "keep": "使……保持（keep away from 使遠離）"
+ }
+}

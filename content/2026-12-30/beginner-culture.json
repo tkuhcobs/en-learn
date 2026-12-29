@@ -1,0 +1,230 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Man Finishes College at the Age of 99",
+ "titleZh": "99 歲的他，終於大學畢業",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+  "date": "2026-12-28"
+ },
+ "paragraphs": [
+  {
+   "en": "Ed Cerni is 99 years old, and he has just finished college. He is now the oldest graduate in the history of the University of Central Florida in the US.",
+   "zh": "Ed Cerni 今年 99 歲，剛剛完成大學學業。他現在是美國中佛羅里達大學史上年紀最大的畢業生。"
+  },
+  {
+   "en": "Life was hard when Ed was young. His father died, and his family was hungry. Ed left school at 13 and took a job at a grocery store to help.",
+   "zh": "Ed 小時候日子過得很苦。他的父親過世，家人常常挨餓。Ed 在 13 歲時離開學校，到一家雜貨店工作來幫忙家計。"
+  },
+  {
+   "en": "He joined the US Navy in 1945. Later, he started his own business. In the 1970s, he went back to school and took many college classes, but he still needed more for a full degree.",
+   "zh": "他在 1945 年加入美國海軍，後來開創了自己的事業。1970 年代，他重返校園，修了很多大學課程，但還不夠拿到完整的學士學位。"
+  },
+  {
+   "en": "In 2024, Ed broke his hip. He felt sad while he was getting better. His granddaughter told him to finish his degree. He needed only two more classes. She printed his reading for him and helped him send in his work online.",
+   "zh": "2024 年，Ed 摔斷了髖部，養傷時心情低落。他的孫女鼓勵他完成學位，而他只差兩門課。孫女幫他把閱讀資料印出來，也協助他在網路上交作業。"
+  },
+  {
+   "en": "At the big event, she stood next to him as he crossed the stage. About 8,000 people were there, and they stood up for him. Ed says it is never too late to learn.",
+   "zh": "在畢業典禮上，他走過舞台時，孫女就站在他身旁。現場約有 8,000 人，大家都為他起立。Ed 說，學習永遠不嫌晚。"
+  }
+ ],
+ "cloze": "Hi Grandpa,\nMy school show is next Friday. I will sing two songs. Can you come and (5) me? The show starts at seven, but please come early (6) there are not many seats.\nLove, Mia",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "My grandfather ____ his first job when he was 15.",
+   "options": [
+    "get",
+    "gets",
+    "got",
+    "getting"
+   ],
+   "answer": 2,
+   "explain": "when he was 15 是過去，用過去式 got。",
+   "notes": [
+    "get 不能配單數主詞，時間也不對。",
+    "gets 是現在式，時間不一致。",
+    "got 是 get 的過去式，正確。",
+    "getting 前面少了 be 動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "She is the ____ student in our class. Everyone else is shorter.",
+   "options": [
+    "tallest",
+    "taller",
+    "tall",
+    "more tall"
+   ],
+   "answer": 0,
+   "explain": "其他人都比較矮，用最高級 the tallest。",
+   "notes": [
+    "the tallest 表示最高的，正確。",
+    "後面說的是全班，要用最高級。",
+    "tall 是原級，不能表示「最」。",
+    "tall 的比較級是 taller，沒有 more tall。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Can you help ____ with my homework?",
+   "options": [
+    "I",
+    "my",
+    "mine",
+    "me"
+   ],
+   "answer": 3,
+   "explain": "動詞 help 後面用受格 me。",
+   "notes": [
+    "I 是主格，不能放在動詞後面。",
+    "my 後面要接名詞。",
+    "mine 表示「我的東西」，語意不通。",
+    "me 是受格，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "He was tired, but he did not ____ working.",
+   "options": [
+    "stopped",
+    "stop",
+    "stops",
+    "to stop"
+   ],
+   "answer": 1,
+   "explain": "did not 後面接原形動詞。",
+   "notes": [
+    "did not 後面不接過去式。",
+    "did not 後面接原形動詞，正確。",
+    "did not 後面不接加 s 的動詞。",
+    "did not 後面不加 to。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "watch",
+    "watches",
+    "watching",
+    "watched"
+   ],
+   "answer": 0,
+   "explain": "Can you come and 後面接原形動詞。",
+   "notes": [
+    "和 come 一樣用原形動詞，正確。",
+    "can 後面的動詞不加 s。",
+    "can 後面不接這個形式。",
+    "can 後面不接過去式。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "so",
+    "because",
+    "but",
+    "or"
+   ],
+   "answer": 1,
+   "explain": "座位不多是要早到的原因，用 because。",
+   "notes": [
+    "so 後面接結果，這裡是原因。",
+    "because 後面接原因，正確。",
+    "but 表示相反，語意不通。",
+    "or 表示「或者」，語意不通。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did Ed leave school at 13?",
+   "options": [
+    "He did not like his teacher.",
+    "He was sick.",
+    "He wanted to help his family.",
+    "He moved to a new country."
+   ],
+   "answer": 2,
+   "explain": "第二段說他去工作幫助家裡。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did Ed do in 1945?",
+   "options": [
+    "He joined the Navy.",
+    "He finished college.",
+    "He broke his hip.",
+    "He opened a grocery store."
+   ],
+   "answer": 0,
+   "explain": "第三段說他在 1945 年加入海軍。",
+   "notes": [
+    "和第三段一致，正確。",
+    "他 99 歲時才完成大學學業。",
+    "那是 2024 年的事。",
+    "他曾在雜貨店工作，但沒有說是他開的。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who told Ed to finish his degree?",
+   "options": [
+    "His father",
+    "His teacher",
+    "His doctor",
+    "His granddaughter"
+   ],
+   "answer": 3,
+   "explain": "第四段說是他的孫女。",
+   "notes": [
+    "他的父親在他小時候就過世了。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does Ed think about learning?",
+   "options": [
+    "It is only for young people.",
+    "You can learn at any age.",
+    "It is too hard.",
+    "It costs too much."
+   ],
+   "answer": 1,
+   "explain": "第五段說學習永遠不嫌晚。",
+   "notes": [
+    "和他說的話相反。",
+    "和第五段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "age": "年齡",
+  "hard": "艱難的",
+  "store": "商店（grocery store 雜貨店）",
+  "full": "完整的",
+  "degree": "學位",
+  "break": "摔斷、弄斷",
+  "get": "變得（get better 康復）",
+  "work": "作業",
+  "event": "活動（這裡指畢業典禮）",
+  "stage": "舞台",
+  "there": "在那裡",
+  "too": "太"
+ }
+}

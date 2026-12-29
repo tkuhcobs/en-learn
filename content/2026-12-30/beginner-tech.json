@@ -1,0 +1,231 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "London Wants to Bring Back Its Hidden Rivers",
+ "titleZh": "倫敦想讓藏在地下的河流重見天日",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+  "date": "2026-12-28"
+ },
+ "paragraphs": [
+  {
+   "en": "Some of London's rivers are hard to see. They run under the streets and buildings. Now the city wants to bring some of them back into the light.",
+   "zh": "倫敦有些河流很難看見，因為它們在街道和建築物底下流動。現在，倫敦市想讓其中一些河流重見天日。"
+  },
+  {
+   "en": "London has about 21 lost rivers and streams. Many were covered in the 1800s because they were dirty. Some of them now run into the city's old sewers.",
+   "zh": "倫敦大約有 21 條消失的河流和小溪。其中很多在 19 世紀因為很髒而被蓋住，有些現在流進倫敦老舊的下水道。"
+  },
+  {
+   "en": "One small stream in north London is open again. The work ended in 2016. About 450 meters of the stream had been under the ground for many years. Birds soon came back. The area can also hold a lot of water when it rains hard, so it helps to keep homes safe.",
+   "zh": "倫敦北部有一條小溪已經重新露出地面，工程在 2016 年完成。這條小溪約有 450 公尺長的河段，曾經埋在地下很多年。重新開放後不久，鳥兒就回來了。下大雨時，這個地區還能容納大量的水，有助於保護住家安全。"
+  },
+  {
+   "en": "The city's new plan names 10 areas to study. But it has not picked a river to open yet. The work is not easy. Many rivers run under roads, buildings, and train lines, and the water may be dirty.",
+   "zh": "倫敦市的新計畫列出 10 個要研究的地區，但還沒有選定要打開哪一條河。這項工程並不容易，因為很多河流在道路、建築物和鐵路底下，而且河水可能很髒。"
+  },
+  {
+   "en": "In one London shopping center, you can see a small stream in the basement. Goldfish swim in it! Some people there think it is part of an old river, but nobody is sure.",
+   "zh": "在倫敦的一間商場裡，你可以在地下室看到一條小溪，裡面還有金魚在游！那裡有些人認為它是一條古老河流的一部分，但沒有人能確定。"
+  }
+ ],
+ "cloze": "Dear students,\nWe will clean the river near our school (5) Saturday morning. Please wear old shoes and bring your own water. We will give you gloves, so you (6) need to buy them.\nMr. Brown",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "There are many fish ____ in the river.",
+   "options": [
+    "swim",
+    "swimming",
+    "swam",
+    "swims"
+   ],
+   "answer": 1,
+   "explain": "There are 加名詞後，用 swimming 說明魚正在游。",
+   "notes": [
+    "句中已有動詞 are，不能再接 swim。",
+    "swimming 說明正在游的魚，正確。",
+    "句中已有動詞 are，不能再接 swam。",
+    "句中已有動詞 are，不能再接 swims。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The train runs ____ the ground, so you cannot see it from the street.",
+   "options": [
+    "on",
+    "above",
+    "under",
+    "over"
+   ],
+   "answer": 2,
+   "explain": "從街上看不到，所以在地面「下」。",
+   "notes": [
+    "在地面上就看得到。",
+    "在地面上方就看得到。",
+    "under the ground 表示在地下，正確。",
+    "在地面上方就看得到。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "It ____ a lot last night, so the streets were wet this morning.",
+   "options": [
+    "rained",
+    "rains",
+    "is raining",
+    "will rain"
+   ],
+   "answer": 0,
+   "explain": "last night 是過去時間，用過去式。",
+   "notes": [
+    "last night 要用過去式，正確。",
+    "rains 是現在式，時間不一致。",
+    "現在進行式不能配 last night。",
+    "未來式不能配 last night。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "How ____ is this river? It is 10 kilometers.",
+   "options": [
+    "old",
+    "many",
+    "often",
+    "long"
+   ],
+   "answer": 3,
+   "explain": "回答是 10 公里，問的是長度。",
+   "notes": [
+    "How old 問年紀。",
+    "How many 後面要接複數名詞。",
+    "How often 問頻率。",
+    "How long 問長度，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "of"
+   ],
+   "answer": 2,
+   "explain": "特定日子的早上，用 on。",
+   "notes": [
+    "in 用於 in the morning，但有星期時不用。",
+    "at 用於幾點鐘。",
+    "on Saturday morning 是正確用法，正確。",
+    "of 不能這樣表示時間。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "do not",
+    "does not",
+    "are not",
+    "did not"
+   ],
+   "answer": 0,
+   "explain": "主詞是 you，談的是接下來的事，用 do not need。",
+   "notes": [
+    "you do not need to 表示不需要，正確。",
+    "does not 要配第三人稱單數。",
+    "are not 後面不能接原形動詞 need。",
+    "did not 是過去式，活動還沒開始。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the city want to do?",
+   "options": [
+    "Build a new airport",
+    "Close all its parks",
+    "Open some hidden rivers",
+    "Sell goldfish"
+   ],
+   "answer": 2,
+   "explain": "第一段說倫敦想讓一些河流重見天日。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第一段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why were many rivers covered in the 1800s?",
+   "options": [
+    "They were very dirty.",
+    "They were too cold.",
+    "They had too many fish.",
+    "They were too small."
+   ],
+   "answer": 0,
+   "explain": "第二段說因為它們非常髒。",
+   "notes": [
+    "和第二段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happened after the stream in north London was opened?",
+   "options": [
+    "The water went away.",
+    "People built a school.",
+    "It rained every day.",
+    "Birds came back."
+   ],
+   "answer": 3,
+   "explain": "第三段說鳥兒很快就回來了。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the new plan?",
+   "options": [
+    "It will finish next week.",
+    "It has not picked a river yet.",
+    "It is very easy.",
+    "It has only one area."
+   ],
+   "answer": 1,
+   "explain": "第四段說還沒有選定要打開哪一條河。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第四段一致，正確。",
+    "文章說這項工程不容易。",
+    "計畫列出 10 個地區。"
+   ]
+  }
+ ],
+ "senses": {
+  "hard": "困難的；（雨）大地",
+  "light": "光、陽光",
+  "lost": "消失的、看不見的",
+  "cover": "覆蓋、蓋住",
+  "work": "工程",
+  "ground": "地面",
+  "hold": "容納",
+  "keep": "使……保持",
+  "study": "研究",
+  "train": "火車",
+  "line": "路線（train line 鐵路）",
+  "there": "那裡",
+  "part": "一部分"
+ }
+}

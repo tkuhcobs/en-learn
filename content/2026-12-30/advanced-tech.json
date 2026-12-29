@@ -1,0 +1,244 @@
+{
+ "level": "advanced",
+ "topic": "tech",
+ "title": "Rare Arm Bone Offers New Clues About the Mysterious Denisovans",
+ "titleZh": "罕見的手臂骨頭，為神祕的丹尼索瓦人帶來新線索",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+  "date": "2026-12-28"
+ },
+ "paragraphs": [
+  {
+   "en": "Scientists have identified five fossils of Denisovans, an extinct group of human relatives, from a cave in southwestern China. One of them is the first confirmed Denisovan radius, a bone of the forearm. The study, led by Qiaomei Fu of the Chinese Academy of Sciences, was published in the journal Nature.",
+   "zh": "科學家在中國西南部的一處洞穴裡，確認了五件丹尼索瓦人的化石。丹尼索瓦人是一群已經滅絕的人類近親。其中一件是第一根獲得確認的丹尼索瓦人橈骨，也就是前臂的骨頭。這項研究由中國科學院的付巧妹主持，發表在期刊 Nature 上。"
+  },
+  {
+   "en": "Denisovans once lived in Asia, and they were first recognized through genetic analysis. Their fossils are remarkably scarce, particularly bones from below the skull. As a result, there are large gaps in what researchers know about these people, including where they lived.",
+   "zh": "丹尼索瓦人曾經生活在亞洲，最早是透過基因分析才被辨識出來。他們的化石非常稀少，頭骨以下的骨頭更是少見。因此，研究人員對這群人的了解仍有很大的空白，包括他們住在哪些地方。"
+  },
+  {
+   "en": "The new fossils come from Bianfu Cave in Yunnan Province, and finding them was a huge task. The team first examined the physical features of more than 60,000 bone fragments and narrowed them down to only 22 that might belong to humans or their close relatives. Testing the proteins in every fragment would have been expensive and inefficient.",
+   "zh": "這些新化石來自雲南省的蝙蝠洞，尋找過程十分浩大。團隊先檢視六萬多塊骨頭碎片的外形特徵，把範圍縮小到只有 22 塊可能屬於人類或其近親。如果每塊碎片都要檢測蛋白質，成本會很高，也沒有效率。"
+  },
+  {
+   "en": "The researchers then used a method that identifies bones from the proteins preserved inside them. It confirmed that three of the 22 fragments belonged to the human family: two pieces of skull and the piece of forearm. Two teeth from the cave were studied as well. All five specimens carried a protein variant that is specific to Denisovans. The analysis also showed that both teeth had belonged to males.",
+   "zh": "接著，研究人員利用骨頭裡保存的蛋白質來鑑定骨頭的來源。結果確認，22 塊碎片中有三塊屬於人類家族：兩塊頭骨碎片和那塊前臂骨。團隊也研究了洞穴裡的兩顆牙齒。這五件標本全都帶有丹尼索瓦人特有的一種蛋白質變異。分析還顯示，兩顆牙齒都屬於男性。"
+  },
+  {
+   "en": "The two layers of the cave described in the study are between about 134,000 and 167,000 years old. The fossils date from a cold period when glaciers were widespread. The region's relatively warm climate and plentiful food may have helped Denisovans to survive there for a long time.",
+   "zh": "研究中描述的兩個洞穴地層，距今大約 13 萬 4,000 年到 16 萬 7,000 年。這些化石來自冰河廣布的寒冷時期。當地相對溫暖的氣候和充足的食物，可能幫助丹尼索瓦人在那裡長期生存。"
+  },
+  {
+   "en": "The forearm bone is especially interesting because it combines different features. Its upper end, including the area where the biceps muscle attaches, resembles that of Neanderthals. Its overall shape, however, is closer to that of modern humans. The researchers suggest that Denisovans may have faced different physical demands from both groups and adapted their behavior in their own way. With only one confirmed radius, though, such ideas remain tentative.",
+   "zh": "這塊前臂骨特別引人注意，因為它結合了不同的特徵。它的上端，包括二頭肌附著的部位，和尼安德塔人相似，但整體形狀卻更接近現代人。研究人員認為，丹尼索瓦人面對的身體負荷可能和這兩個群體都不同，並以自己的方式調整了行為。不過，目前只有一根獲得確認的橈骨，因此這類想法仍屬初步推測。"
+  },
+  {
+   "en": "Outside Denisova Cave itself, no known site has produced more Denisovan fossils than Bianfu Cave. The discovery fills an important gap on the map, and it shows how proteins can help scientists to recognize human remains among thousands of small fragments.",
+   "zh": "除了丹尼索瓦洞穴本身以外，目前已知沒有任何地點出土的丹尼索瓦人化石比蝙蝠洞更多。這項發現填補了地圖上的一塊重要空白，也顯示蛋白質能幫助科學家從成千上萬的小碎片中辨認出人類遺骸。"
+  }
+ ],
+ "cloze": "Dear Dr. Lee,\nThank you for agreeing to speak at our annual science conference. Your talk has been scheduled for 2 p.m. on April 16, and it should last (5) 45 minutes. Please send us your slides at least one week (6) advance.\nSincerely,\nDaniel Moore",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The museum's collection consists ____ more than 5,000 fossils.",
+   "options": [
+    "in",
+    "with",
+    "of",
+    "from"
+   ],
+   "answer": 2,
+   "explain": "consist of 表示「由……組成」。",
+   "notes": [
+    "consist in 表示「在於」，語意不通。",
+    "consist with 表示「相符」，語意不通。",
+    "consist of 是固定用法，正確。",
+    "consist 不搭配 from。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "If the team had tested every sample, the project ____ much more.",
+   "options": [
+    "would have cost",
+    "will cost",
+    "costs",
+    "has cost"
+   ],
+   "answer": 0,
+   "explain": "和過去事實相反的假設，主要子句用 would have 加過去分詞。",
+   "notes": [
+    "would have cost 配合 had tested，正確。",
+    "will cost 不能配 had tested。",
+    "costs 是現在式，不能這樣搭配。",
+    "has cost 不能用在這種假設句。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The results were so ____ that the scientists repeated the test.",
+   "options": [
+    "surprised",
+    "surprisingly",
+    "surprise",
+    "surprising"
+   ],
+   "answer": 3,
+   "explain": "形容結果令人驚訝，用 surprising。",
+   "notes": [
+    "surprised 形容人感到驚訝。",
+    "surprisingly 是副詞，不能說明 results。",
+    "surprise 是名詞或動詞，不能放在 so 後面。",
+    "surprising 形容事物令人驚訝，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Visitors are not permitted ____ the cave without a guide.",
+   "options": [
+    "entering",
+    "to enter",
+    "enter",
+    "entered"
+   ],
+   "answer": 1,
+   "explain": "be permitted 後面接 to 加原形動詞。",
+   "notes": [
+    "be permitted 後面不接動名詞。",
+    "be permitted to enter 正確。",
+    "少了 to。",
+    "be permitted 後面不接過去式。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "approximate",
+    "approximation",
+    "approximately",
+    "approximated"
+   ],
+   "answer": 2,
+   "explain": "修飾 45 minutes 這個數量，用副詞。",
+   "notes": [
+    "approximate 是形容詞或動詞，不能這樣修飾數量。",
+    "approximation 是名詞，不能這樣用。",
+    "approximately 表示「大約」，正確。",
+    "approximated 是動詞形式，不能這樣用。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "in",
+    "on",
+    "by",
+    "to"
+   ],
+   "answer": 0,
+   "explain": "in advance 表示「事先」。",
+   "notes": [
+    "one week in advance 表示提前一週，正確。",
+    "沒有 on advance 這種說法。",
+    "沒有 by advance 這種說法。",
+    "沒有 to advance 這種表示「事先」的說法。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did the team first look at the physical features of the fragments?",
+   "options": [
+    "The fragments contained no proteins.",
+    "The cave was about to close.",
+    "The teeth had been lost.",
+    "Testing the proteins of every fragment would have been inefficient."
+   ],
+   "answer": 3,
+   "explain": "第三段說逐一檢測成本高又沒有效率。",
+   "notes": [
+    "有些碎片保存了蛋白質。",
+    "文章沒有這樣說。",
+    "團隊也研究了兩顆牙齒。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did all five specimens have in common?",
+   "options": [
+    "They were teeth.",
+    "They carried a protein variant specific to Denisovans.",
+    "They came from the same person.",
+    "They were found in Europe."
+   ],
+   "answer": 1,
+   "explain": "第四段說五件標本都帶有丹尼索瓦人特有的蛋白質變異。",
+   "notes": [
+    "其中只有兩件是牙齒。",
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "它們來自中國雲南省。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How is the forearm bone described?",
+   "options": [
+    "It is exactly like that of modern humans.",
+    "It has no features of Neanderthals.",
+    "It combines features seen in different human groups.",
+    "It is the largest bone ever found."
+   ],
+   "answer": 2,
+   "explain": "第六段說它結合了不同的特徵。",
+   "notes": [
+    "它的上端和尼安德塔人相似。",
+    "它的上端就和尼安德塔人相似。",
+    "和第六段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why are the ideas about Denisovan behavior still tentative?",
+   "options": [
+    "Only one confirmed radius is available.",
+    "The cave has disappeared.",
+    "The study was never published.",
+    "The bone belonged to an animal."
+   ],
+   "answer": 0,
+   "explain": "第六段說目前只有一根獲得確認的橈骨。",
+   "notes": [
+    "和第六段一致，正確。",
+    "文章沒有這樣說。",
+    "研究已發表在期刊 Nature 上。",
+    "它已確認屬於丹尼索瓦人。"
+   ]
+  }
+ ],
+ "senses": {
+  "relative": "近親；相對",
+  "study": "研究",
+  "lead": "主持",
+  "nature": "大自然（這裡是期刊名稱 Nature）",
+  "recognize": "辨認出",
+  "there": "（there be）有；那裡",
+  "physical": "外形的；身體的",
+  "feature": "特徵",
+  "close": "接近的",
+  "then": "接著",
+  "date": "（date from）年代可追溯到",
+  "cold": "寒冷的",
+  "time": "時間",
+  "shape": "形狀",
+  "suggest": "認為、提出",
+  "face": "面對",
+  "demand": "要求、負荷",
+  "way": "方式"
+ }
+}

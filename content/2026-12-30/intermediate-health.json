@@ -1,0 +1,238 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "New CT Scanner Could Cut Radiation by Up to 90 Percent",
+ "titleZh": "新型電腦斷層掃描儀，輻射量最多可減少九成",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+  "date": "2026-12-28"
+ },
+ "paragraphs": [
+  {
+   "en": "Hospitals in China have started using a new kind of CT scanner. It may reduce the radiation that patients receive by up to 90 percent, Good News Network reports.",
+   "zh": "中國的醫院已經開始使用一種新型電腦斷層掃描儀。根據 Good News Network 報導，它最多可能讓病人接受的輻射量減少 90%。"
+  },
+  {
+   "en": "CT scanners use X-rays to make pictures of the inside of the body. In a common scanner, the energy from X-rays is first changed into light and then into electrical signals. This process creates electronic noise, and more radiation is needed to deal with it.",
+   "zh": "電腦斷層掃描儀利用 X 光拍攝身體內部的影像。在一般的掃描儀裡，X 光的能量會先轉換成光，再轉換成電子訊號。這個過程會產生電子雜訊，因此需要更多輻射來處理。"
+  },
+  {
+   "en": "The new machine works in a different way. It counts the tiny units of X-ray energy, called photons, one by one and measures the energy of each. This reduces the noise, so the pictures show finer details.",
+   "zh": "新機器的運作方式不同。它會逐一計算稱為「光子」的微小 X 光能量單位，並測量每一個光子的能量。這樣可以降低雜訊，影像也就能呈現更精細的細節。"
+  },
+  {
+   "en": "Lower radiation is especially useful for children and for patients who need several scans. The machine also takes less time, so hospitals may be able to scan more people each day.",
+   "zh": "降低輻射量對兒童和需要多次掃描的病人特別有幫助。這種機器所需的時間也比較短，因此醫院每天或許能為更多人做掃描。"
+  },
+  {
+   "en": "The Chinese company Neusoft Medical Systems spent about ten years developing the scanner. China is the third country to develop this technology on its own, according to Chinese media. In the US, the Mayo Clinic is one of the places that already offer this type of scan.",
+   "zh": "中國的東軟醫療公司花了大約十年研發這款掃描儀。根據中國媒體報導，中國是第三個自行開發出這項技術的國家。在美國，梅約診所等機構已經提供這類掃描。"
+  },
+  {
+   "en": "In one case, researchers used the machine to check a 51-year-old man nine months after an operation on a major artery. The pictures were very clear. However, that report was about only one patient, and 90 percent is the highest possible figure, not a promise for everyone.",
+   "zh": "在一個案例中，研究人員用這台機器為一名 51 歲男子做檢查，當時他接受主要動脈手術已經九個月。影像非常清楚。不過，那份報告只談到一名病人，而且 90% 是可能達到的最高數字，並不保證每個人都是如此。"
+  }
+ ],
+ "cloze": "Dear Ms. Chen,\nYour scan is planned for 9:30 a.m. on Monday, January 11. Please do not eat anything (5) four hours before the scan. If you need to change the time, please call us as soon as (6).\nCity Hospital",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The nurse asked me ____ I had eaten breakfast.",
+   "options": [
+    "that",
+    "what",
+    "if",
+    "which"
+   ],
+   "answer": 2,
+   "explain": "「問我是否吃了早餐」，用 if。",
+   "notes": [
+    "ask 後面不用 that 表示「是否」。",
+    "後面的句子已經有受詞 breakfast，不能用 what。",
+    "if 表示「是否」，正確。",
+    "which 表示「哪一個」，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The old machine will be ____ by a new one next month.",
+   "options": [
+    "replaced",
+    "replace",
+    "replacing",
+    "replaces"
+   ],
+   "answer": 0,
+   "explain": "機器「被」換掉，用 be 加過去分詞。",
+   "notes": [
+    "will be replaced 是被動，正確。",
+    "be 後面不接原形動詞。",
+    "主動進行式後面不接 by a new one。",
+    "be 後面不接加 s 的動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The doctor explained the results ____, so everyone understood.",
+   "options": [
+    "clear",
+    "clearly",
+    "clearer",
+    "clearness"
+   ],
+   "answer": 1,
+   "explain": "修飾動詞 explained 要用副詞。",
+   "notes": [
+    "clear 是形容詞，這裡要用副詞。",
+    "clearly 是副詞，正確。",
+    "clearer 是比較級，句中沒有比較。",
+    "clearness 是名詞，不能修飾動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This hospital has ____ patients than the one downtown.",
+   "options": [
+    "few",
+    "little",
+    "less",
+    "fewer"
+   ],
+   "answer": 3,
+   "explain": "patients 可數，又有 than，用 fewer。",
+   "notes": [
+    "few 是原級，不能配 than。",
+    "little 要接不可數名詞。",
+    "less 要接不可數名詞。",
+    "fewer 是 few 的比較級，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "while",
+    "for",
+    "since",
+    "by"
+   ],
+   "answer": 1,
+   "explain": "four hours 是一段時間，用 for。",
+   "notes": [
+    "while 後面要接句子或動名詞。",
+    "for 加一段時間，正確。",
+    "since 後面接過去的時間點。",
+    "by 後面接截止的時間點。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "possibly",
+    "possibility",
+    "impossible",
+    "possible"
+   ],
+   "answer": 3,
+   "explain": "as soon as possible 表示「儘快」。",
+   "notes": [
+    "固定用法是 as soon as possible。",
+    "possibility 是名詞，不能這樣用。",
+    "impossible 表示「不可能」，語意不通。",
+    "as soon as possible 是固定用法，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the main advantage of the new scanner?",
+   "options": [
+    "It may use much less radiation.",
+    "It is very small.",
+    "It does not need X-rays.",
+    "It is free for patients."
+   ],
+   "answer": 0,
+   "explain": "第一段說輻射量最多可能減少 90%。",
+   "notes": [
+    "和第一段一致，正確。",
+    "文章沒有這樣說。",
+    "它仍然計算 X 光的光子。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How is the new scanner different from a common one?",
+   "options": [
+    "It changes X-rays into sound.",
+    "It uses only light from the sun.",
+    "It counts photons one by one.",
+    "It takes pictures only of the skin."
+   ],
+   "answer": 2,
+   "explain": "第三段說它會逐一計算光子。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。",
+    "文章說它拍攝身體內部。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who may benefit most from lower radiation?",
+   "options": [
+    "Hospital managers",
+    "People who never see a doctor",
+    "Engineers in China",
+    "Children and patients who need several scans"
+   ],
+   "answer": 3,
+   "explain": "第四段提到兒童和需要多次掃描的病人。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the last paragraph warn readers about?",
+   "options": [
+    "The machine broke after one use.",
+    "The figure of 90 percent may not apply to everyone.",
+    "The patient became ill again.",
+    "The pictures were hard to read."
+   ],
+   "answer": 1,
+   "explain": "最後一段說 90% 是最高數字，不保證每個人都是如此。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和最後一段一致，正確。",
+    "文章沒有這樣說。",
+    "文章說影像非常清楚。"
+   ]
+  }
+ ],
+ "senses": {
+  "kind": "種類",
+  "patient": "病人",
+  "report": "報導；報告",
+  "body": "身體",
+  "light": "光",
+  "then": "然後",
+  "deal": "處理（deal with）",
+  "work": "運作",
+  "way": "方式",
+  "count": "計算、數",
+  "call": "稱為",
+  "measure": "測量",
+  "time": "時間",
+  "place": "地方、機構",
+  "operation": "手術",
+  "figure": "數字"
+ }
+}

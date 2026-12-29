@@ -5,17 +5,22 @@
 a | art. | 一個 | I have a book. | an
 a.m. | adv. | 上午 | The shop opens at 9 a.m. | | ˌe ˈɛm
 AAA | 專有名詞 | 美國汽車協會（發布旅遊與路況預測） | | | ˌtrɪpəl ˈe
+ability | n. | 能力 | She has the ability to learn quickly. |
 able | adj. | 能夠的 | She is able to swim. |
 aboard | prep./adv. | 在（船、飛機等）上 | All passengers are aboard the ship. |
 about | prep./adv. | 關於；大約 | This book is about food. |
 above | prep./adv. | 在……上方 | The clock is above the door. |
+abroad | adv. | 在國外 | He studied abroad for two years. |
 absent | adj. | 缺席的 | Two students were absent today. |
 absolute | adj. | 絕對的 | In absolute terms, the change is small. |
 absorb | v. | 吸收 | This towel absorbs water quickly. |
 abstract | adj. | 抽象的 | His ideas are too abstract for children. |
+academy | n. | 學院、研究院 | She teaches at a music academy. |
 accept | v. | 接受 | We accept credit cards. |
+acceptance | n. | 接受、接納 | The plan won wide acceptance. |
 access | n./v. | 取得的機會、使用權、進入 | Everyone needs access to clean water. |
 accident | n. | 意外、事故 | He was hurt in a car accident. |
+accidental | adj. | 意外的 | The damage was accidental. |
 accord | n./v. | 協議、一致 | The two sides reached an accord. |
 according | adv. | 根據（與 to 連用） | According to the news, it will rain. |
 account | n./v. | 帳戶；占（比例）、說明（與 for 連用） | Exports account for half of our sales. |
@@ -28,14 +33,17 @@ acidic | adj. | 酸性的 | Lemon juice is acidic. |
 acidity | n. | 酸性、酸度 | The test measures the acidity of the soil. |
 acknowledge | v. | 承認、肯定 | The manager acknowledged our hard work. |
 acre | n. | 英畝（約 0.4 公頃） | The park covers ten acres. |
+Acropolis | 專有名詞 | 雅典衛城（希臘） | |
 across | prep. | 橫越；遍及 | They walked across the street. |
 act | v./n. | 行動、起作用 | We must act quickly. |
 action | n. | 動作、行動 | We need quick action. |
 active | adj. | 活躍的、好動的 | My grandfather is still very active. |
 actively | adv. | 主動地、積極地 | She actively supports the plan. |
 activity | n. | 活動 | Swimming is a fun activity. |
+actor | n. | 演員 | The actor learned his lines. |
 actual | adj. | 實際的 | The actual cost was higher. |
 actually | adv. | 實際上 | It is actually very easy. |
+adapt | v. | 調整、適應 | Animals adapt to cold weather. |
 add | v. | 增加、添加 | Add some salt to the soup. |
 addition | n. | 增加、新增的事物 | The new chef is a great addition to the team. |
 address | n./v. | 地址 | Please write your address here. |
@@ -44,14 +52,17 @@ Adelaide | 專有名詞 | 名字：Adelaide（文中大象的名字） | |
 adjust | v. | 調整 | You can adjust the height of the chair. |
 admirable | adj. | 值得稱讚的 | Her courage is admirable. |
 admire | v. | 欣賞、欽佩 | I admire her courage. |
+admission | n. | 入場、入場費 | Admission is free for children. |
 adopt | v. | 採用、領養 | The company adopted a new policy. |
 adult | n. | 成人 | Tickets for adults cost ten dollars. |
 advance | n./v. | 前進、進展 | Please pay in advance. |
+advantage | n. | 優點、優勢 | Speed is the main advantage of this train. |
 advertise | v. | 為……做廣告 | They advertise on television. |
 advice | n. | 建議 | Thank you for your advice. |
 advise | v. | 建議 | The doctor advised him to rest. |
 adviser | n. | 顧問 | He is an adviser to the company. |
 Aegae | 專有名詞 | 艾加伊（古代馬其頓王國的都城） | | | ˈidʒi
+Aegean | 專有名詞 | 愛琴海地區（希臘與土耳其之間） | |
 Aella | 專有名詞 | 名字：Aella（文中旅客的名字） | | | eˈɛlə
 affect | v. | 影響 | The weather affects our plans. |
 afford | v. | 負擔得起 | We cannot afford a new car. |
@@ -64,6 +75,7 @@ afterward | adv. | 之後、後來 | We had dinner and took a walk afterward. |
 again | adv. | 再次 | Please say it again. |
 against | prep. | 反對；針對、對抗 | Many people voted against the plan. |
 age | n./v. | 年齡；變老 | She started work at the age of twenty. | aged,ageing
+agent | n. | 代理、代理人（AI agent 指能替人執行任務的程式） | The agent booked a hotel for us. |
 ago | adv. | 在……以前 | He left two days ago. |
 agree | v. | 同意 | I agree with you. |
 agreement | n. | 協議、約定 | Both sides signed the agreement. |
@@ -87,6 +99,7 @@ allow | v. | 允許 | Pets are not allowed here. |
 almost | adv. | 幾乎 | It is almost noon. |
 alone | adj./adv. | 獨自；單單、僅僅 | She lives alone. |
 along | prep./adv. | 沿著 | We walked along the river. |
+alongside | prep. | 在……旁邊、和……一起 | He worked alongside his sister. |
 Alphonse | 專有名詞 | 人名：Alphonse | |
 already | adv. | 已經 | I have already eaten. |
 also | adv. | 也 | He also speaks French. |
@@ -117,8 +130,10 @@ animal | n. | 動物 | Many animals live in this forest. |
 Anna | 專有名詞 | 人名：安娜 | |
 announce | v. | 宣布 | The company announced a new product. |
 announcement | n. | 宣布、公告 | Please listen to the announcement. |
+annual | adj. | 每年的、年度的 | The annual meeting is in May. |
 another | adj./pron. | 另一個、再一個 | Would you like another cup? |
 answer | v./n. | 回答、答案 | Please answer the phone. |
+Anthropic | 專有名詞 | 美國人工智慧公司 Anthropic | | | ænˈθrɑpɪk
 Antibes | 專有名詞 | 昂蒂布（法國南部城市） | |
 antiquity | n. | 古代文物、古代 | The museum protects antiquities. |
 any | adj./pron. | 任何的 | Do you have any questions? |
@@ -135,11 +150,12 @@ appointment | n. | 預約、約診 | I have an appointment with the dentist. |
 appreciate | v. | 感謝、重視 | We appreciate your help. |
 approach | n./v. | 方法；接近 | We need a new approach. |
 approval | n. | 認同、批准 | She wants her father's approval. |
-approximate | adj. | 大約的 | This is the approximate cost. |
+approximate | adj. | 大約的 | This is the approximate cost. | approximated
 approximately | adv. | 大約 | The trip takes approximately two hours. |
 approximation | n. | 概算、近似值 | This number is only an approximation. |
 April | n. | 四月 | The store opens in April. |
 archaeologist | n. | 考古學家 | The archaeologist found an old tomb. |
+architectural | adj. | 建築的 | The city has many architectural styles. |
 archive | n. | 檔案庫 | The photographs are kept in an archive. |
 Arctic | adj./n. | 北極的、北極地區 | Arctic winters are very cold. |
 area | n. | 區域、地區 | This is a quiet area. |
@@ -148,12 +164,16 @@ argue | v. | 主張、爭論 | He argued that the plan was too expensive. |
 argument | n. | 爭論、爭議 | They had an argument about money. |
 Aristotle | 專有名詞 | 亞里斯多德（古希臘哲學家） | |
 Arizona | 專有名詞 | 亞利桑那（美國西南部的州） | |
+arm | n. | 手臂 | He broke his arm. |
+Armenia | 專有名詞 | 亞美尼亞（西亞國家） | |
+Armenian | adj./n. | 亞美尼亞的、亞美尼亞人 | We tried Armenian food. |
 around | prep./adv. | 圍繞、在……四處 | They sat around the table. |
 arrange | v. | 安排；排列 | Can you arrange a meeting? |
 arrangement | n. | 安排 | We made arrangements for the trip. |
 arrive | v. | 抵達 | The train arrives at six. |
 art | n. | 藝術 | She studied art in college. |
 Artemis | 專有名詞 | 阿提米絲（NASA 的重返月球計畫） | | | ˈɑrtəmɪs
+artery | n. | 動脈 | An artery carries blood from the heart. |
 article | n. | 文章 | I read an article about sleep. |
 artificial | adj. | 人工的、人造的 | The flowers are artificial. |
 artist | n. | 藝術家 | The artist sells her work online. |
@@ -170,8 +190,10 @@ assistant | n. | 助理 | Her assistant answered the phone. |
 associate | v./n. | 把……聯想在一起；同事 | People associate summer with the beach. |
 associated | adj. | 有關聯的 | Smoking is associated with many diseases. |
 association | n. | 協會；關聯 | She joined a teachers' association. |
+Assyria | 專有名詞 | 亞述（古代西亞王國） | | | əˈsɪriə
 astronaut | n. | 太空人 | The astronauts returned safely. |
 at | prep. | 在（地點、時間） | Meet me at the station. |
+Athens | 專有名詞 | 雅典（希臘首都） | |
 atom | n. | 原子 | Water has three atoms. |
 atrial | adj. | 心房的 | The patient has an atrial problem. |
 attach | v. | 附上、連接 | Please attach your photo. |
@@ -181,6 +203,7 @@ attempt | v./n. | 嘗試 | He attempted to open the door. |
 attend | v. | 參加、出席 | Fifty people attended the meeting. |
 attention | n. | 注意、關注 | Please pay attention. |
 attentive | adj. | 細心的、專注的 | The staff are very attentive. |
+attic | n. | 閣樓 | We keep old books in the attic. |
 attract | v. | 吸引 | The show attracts many tourists. |
 attraction | n. | 吸引力、景點 | The tower is a popular attraction. |
 attractive | adj. | 有吸引力的 | The offer is very attractive. |
@@ -200,6 +223,7 @@ average | n./adj. | 平均、平均的 | The average age was 40. |
 avoid | v. | 避免、避開 | Try to avoid heavy traffic. |
 avoidable | adj. | 可避免的 | The mistake was avoidable. |
 award | n./v. | 獎項、授予 | She won an award for her work. |
+aware | adj. | 知道的、察覺到的 | Are you aware of the problem? |
 away | adv. | 離開、在遠處 | The station is two miles away. |
 Azerbaijan | 專有名詞 | 亞塞拜然（西亞國家） | | | ˌæzɚbaɪˈdʒɑn
 B | n. | 字母 B、編號 B | Turn to page B. |
@@ -207,7 +231,7 @@ baby | n. | 嬰兒、幼獸 | The baby is sleeping. |
 back | adv./n. | 回來、背面 | Please come back soon. |
 background | n. | 背景 | People of all backgrounds are welcome. |
 bacteria | n. | 細菌（複數） | Some bacteria are good for us. |
-bad | adj. | 壞的、不好的 | We had bad weather. |
+bad | adj. | 壞的、不好的 | We had bad weather. | worse
 badly | adv. | 嚴重地、差勁地 | The car was badly damaged. |
 bag | n. | 袋子、包包 | She put the book in her bag. |
 baklava | n. | 果仁蜜餅（中東甜點） | We shared a plate of baklava. | | ˈbɑkləˌvɑ
@@ -219,6 +243,7 @@ barrel | n. | 大桶 | The barrel is full of water. |
 barrier | n. | 屏障、障礙 | The wall is a barrier against the wind. |
 Barth | 專有名詞 | 姓氏：巴特 | |
 base | v./n. | 以……為基礎 | The film is based on a true story. |
+basement | n. | 地下室 | The basement is cool in summer. |
 basis | n. | 基礎、根據 | There is no basis for this claim. | bases
 bath | n. | 洗澡、沐浴 | The dog needs a bath. |
 battle | n. | 戰役、戰鬥 | Many soldiers died in the battle. |
@@ -226,6 +251,7 @@ BC | adv. | 西元前 | The city was built in 300 BC. | | ˌbi ˈsi
 be | v./aux. | 是、處於（狀態） | I want to be a teacher. | am,is,are,was,were,been,being
 beach | n. | 海灘 | The children played on the beach. |
 bean | n. | 豆子 | She cooked rice and beans. |
+bear | n. | 熊 | The bear is looking for food. |
 beat | v. | 跳動、打敗 | My heart is beating fast. | beat,beaten
 beautiful | adj. | 美麗的 | What a beautiful garden! |
 beautifully | adv. | 優美地 | She sings beautifully. |
@@ -241,6 +267,7 @@ before | prep./conj./adv. | 在……之前 | Wash your hands before dinner. |
 begin | v. | 開始 | The class begins at nine. | began,begun,beginning
 beginner | n. | 初學者 | This course is for beginners. |
 behalf | n. | 代表（on behalf of 代表……） | I am writing on behalf of my boss. |
+behavior | n. | 行為 | The teacher praised his good behavior. |
 behind | prep./adv. | 在……後面 | The car is behind the house. |
 beige | adj./n. | 米色的 | He wore a beige coat. |
 belief | n. | 信念、看法 | It is a common belief. |
@@ -261,6 +288,8 @@ beta | n. | 希臘字母 β | The star is called Beta. |
 better | adj./adv. | 更好的 | I feel better today. |
 between | prep. | 在……之間 | The bank is between two shops. |
 beyond | prep. | 超出、在……之外 | The village is beyond the hills. |
+Bianfu | 專有名詞 | 蝙蝠（Bianfu Cave 指雲南的蝙蝠洞） | | | ˌbjɛnˈfu
+biceps | n. | 二頭肌 | This exercise makes your biceps stronger. | biceps
 Biennale | 專有名詞 | 雙年展（Venice Biennale 威尼斯雙年展） | | | ˌbiɛˈnɑle
 big | adj. | 大的 | They live in a big house. |
 billion | num. | 十億 | The company is worth two billion dollars. |
@@ -268,6 +297,7 @@ binder | n. | 黏合劑 | Paint needs a binder to stay on the wall. |
 biological | adj. | 生物學的 | Sleep is a biological need. |
 bird | n. | 鳥 | A bird is singing in the tree. |
 birth | n. | 出生 | Please write your date of birth. |
+birthday | n. | 生日 | Today is my birthday. |
 black | adj./n. | 黑色的 | He is wearing black shoes. |
 blade | n. | 葉片；刀片 | The blades turn in the wind. |
 blank | n./adj. | 空格、空白的 | Fill in the blank. |
@@ -281,12 +311,16 @@ bond | n./v. | 連結；（化學）鍵結 | The brothers share a strong bond. |
 bone | n. | 骨頭 | Milk is good for your bones. |
 book | n./v. | 書；預訂 | I would like to book a table. |
 border | n. | 邊界、國界 | They crossed the border at noon. |
+bore | v. | 使人無聊 | His long stories bore me. |
+bored | adj. | 感到無聊的 | The children were bored at home. |
+boredom | n. | 無聊 | He started drawing out of boredom. |
 boring | adj. | 無聊的 | The movie was boring. |
 born | adj. | 出生的 | She was born in Taipei. |
 borrow | v. | 借入 | May I borrow your pen? |
 both | adj./pron. | 兩者都 | Both rooms are free. |
 Botticelli | 專有名詞 | 波提且利（義大利文藝復興畫家） | | | ˌbɑtɪˈtʃɛli
 bottle | n. | 瓶子 | I drink two bottles of water a day. |
+Bouchut | 專有名詞 | 姓氏：Bouchut（文中團隊成員的姓） | | | buˈʃy
 box | n. | 盒子、箱子 | Put the shoes in the box. |
 boy | n. | 男孩 | The boy is reading a book. |
 brain | n. | 大腦 | The brain needs sleep. |
@@ -294,6 +328,7 @@ Bramham | 專有名詞 | 姓氏：Bramham | |
 branch | n. | 分店、分公司；樹枝 | The bank has ten branches. |
 bread | n. | 麵包 | I eat bread for breakfast. |
 break | v./n. | 打破、破壞；休息 | Be careful not to break the glass. | broke,broken
+breakfast | n. | 早餐 | I had eggs for breakfast. |
 breathe | v. | 呼吸 | Breathe slowly and relax. |
 breathing | n. | 呼吸 | His breathing was slow. |
 bridge | n. | 橋 | We walked across the bridge. |
@@ -304,6 +339,7 @@ brightly | adv. | 明亮地 | The sun shone brightly. |
 brightness | n. | 亮度 | Change the brightness of the screen. |
 bring | v. | 帶來 | Please bring your ID card. | brought
 British | adj. | 英國的（the British 英國人） | She works for a British company. |
+bronze | n. | 青銅（Bronze Age 青銅器時代） | The statue is made of bronze. |
 Brooklyn | 專有名詞 | 布魯克林（紐約市的一區） | |
 brother | n. | 兄弟 | My brother is a student. |
 brown | adj./n. | 棕色的、也是姓氏布朗（Brown） | She has brown hair. |
@@ -324,6 +360,7 @@ busy | adj. | 忙碌的、繁忙的 | Friday is a busy day. |
 but | conj. | 但是 | He is old but strong. |
 buy | v. | 購買 | I want to buy a new phone. | bought
 by | prep. | 藉由；被；在……之前 | We went there by train. |
+Byzantine | adj. | 拜占庭的（東羅馬帝國的） | The church has Byzantine art. | | ˈbɪzənˌtin
 cafeteria | n. | 員工餐廳、自助餐廳 | We eat lunch in the cafeteria. |
 Cairo | 專有名詞 | 開羅（埃及首都） | |
 Caitlin | 專有名詞 | 人名：凱特琳 | |
@@ -371,6 +408,7 @@ cause | v./n. | 造成、原因 | Heavy rain caused the delay. |
 caution | v./n. | 提醒、告誡；謹慎 | Experts caution against quick decisions. |
 cautious | adj. | 謹慎的 | Be cautious when you drive at night. |
 cautiously | adv. | 謹慎地 | He drove cautiously in the snow. |
+cave | n. | 洞穴 | Bats live in the cave. |
 ceiling | n. | 天花板 | The ceiling is very high. |
 celebration | n. | 慶典、慶祝 | The celebration lasted all night. |
 cell | n. | 細胞 | The human body has many cells. |
@@ -382,8 +420,10 @@ centimeter | n. | 公分 | The line is ten centimeters long. |
 central | adj. | 中央的、中心的 | Our office is in central Taipei. |
 century | n. | 世紀、一百年 | The house was built a century ago. |
 ceremony | n. | 典禮、儀式 | The opening ceremony starts at ten. |
+Cerni | 專有名詞 | 姓氏：Cerni（文中 99 歲畢業生的姓） | | | ˈsɝni
 certain | adj. | 確定的 | I am not certain about the date. |
 certainly | adv. | 一定、當然 | It will certainly rain today. |
+Chabert | 專有名詞 | 姓氏：Chabert（文中影片主人的姓） | | | ʃɑˈbɛr
 chair | n. | 椅子 | Please sit on this chair. |
 challenge | n./v. | 挑戰 | The job is a real challenge. |
 chamber | n. | 房間、墓室 | The chamber was dark and cold. |
@@ -391,6 +431,7 @@ chance | n. | 機率；機會 | There is a good chance of rain. |
 change | v./n. | 改變、變動 | We need to change the date. |
 channel | n. | 通道、水道 | Water flows through the channel. |
 chapel | n. | 禮拜堂、小教堂 | They got married in a small chapel. |
+chapter | n. | 章、階段 | The first chapter is short. |
 character | n. | 角色；性格 | The main character is a young doctor. |
 charcoal | n. | 木炭 | We cook meat over charcoal. |
 charge | v./n. | 收費；電荷 | The hotel charges ten dollars for parking. |
@@ -420,10 +461,16 @@ chip | n. | 晶片 | This phone has a new chip. |
 choice | n. | 選擇 | You made a good choice. |
 cholesterol | n. | 膽固醇 | The doctor checked my cholesterol. |
 choose | v. | 選擇 | Choose the color you like. | chose,chosen
+Christian | adj./n. | 基督教的、基督徒 | It is an old Christian church. |
+Christianity | n. | 基督教 | Christianity has a long history. |
 Christmas | n. | 聖誕節 | We visit our family at Christmas. |
 chronic | adj. | 慢性的 | He has chronic back pain. |
+church | n. | 教堂 | The church is 300 years old. |
+cigarette | n. | 香菸 | He threw away his last cigarette. |
+cinema | n. | 電影院 | The cinema shows old films. |
 circle | n./v. | 圓圈、圈起 | The children sat in a circle. |
 city | n. | 城市 | Taipei is a big city. |
+civilization | n. | 文明 | We studied an ancient civilization. |
 claim | v./n. | 宣稱、主張 | The company claims that its product is safe. |
 clarity | n. | 清楚、清晰 | She writes with clarity. |
 class | n. | 課程、班級 | The class starts at ten. |
@@ -432,6 +479,7 @@ clean | adj./v. | 乾淨的、清潔 | The kitchen is very clean. |
 clear | adj./v. | 清楚的 | The directions are clear. |
 clearly | adv. | 清楚地 | Please speak clearly. |
 clearness | n. | 清晰 | I like the clearness of the water. |
+climate | n. | 氣候 | The climate here is warm. |
 clinic | n. | 診所 | The clinic opens at nine. |
 clinical | adj. | 臨床的 | The drug is in clinical tests. |
 clip | n./v. | （影片）片段、夾子 | We watched a short video clip. | clipped,clipping
@@ -451,6 +499,7 @@ coauthor | n. | 共同作者 | He is a coauthor of the report. | | koˈɔθɚ
 coffee | n. | 咖啡 | I drink coffee every morning. |
 coffin | n. | 棺材 | The coffin was made of stone. |
 cognitive | adj. | 認知的 | Reading improves cognitive skills. |
+coin | n. | 硬幣、錢幣 | I found a coin on the street. |
 cola | n. | 可樂 | I would like a cola, please. |
 cold | adj./n. | 寒冷的；感冒 | The water is cold. |
 collar | n. | 項圈、衣領 | The dog wears a red collar. |
@@ -499,10 +548,12 @@ conclusively | adv. | 確定地、決定性地 | The test conclusively proved th
 condition | n. | 狀況；疾病 | The car is in good condition. |
 conditioner | n. | 調節裝置（air conditioner 冷氣機） | The air conditioner is broken. |
 conduct | v. | 進行、執行 | They conducted a survey. |
+conference | n. | 會議 | She spoke at a science conference. |
 confident | adj. | 有自信的 | She feels confident about the test. |
 confirm | v. | 證實、確認 | Please confirm your order. |
 confuse | v. | 混淆、使困惑 | People often confuse the two words. |
 connect | v. | 連接 | The bridge connects the two towns. |
+consciously | adv. | 有意識地 | He consciously slowed his breathing. |
 consider | v. | 考慮、認為 | We will consider your idea. |
 considerable | adj. | 相當大的 | It took a considerable amount of time. |
 considerably | adv. | 相當、大幅地 | Prices are considerably higher now. |
@@ -567,12 +618,14 @@ cover | v. | 覆蓋；涵蓋 | Snow covered the ground. |
 COVID | n. | 新冠肺炎（COVID-19） | He had COVID last winter. |
 crack | n./v. | 裂縫；使裂開 | There is a crack in the wall. |
 craft | n. | 手工藝 | The shop sells local crafts. |
+craftspeople | n. | 工匠 | Local craftspeople made these bowls. | craftspeople | ˈkræftsˌpipəl
 crater | n. | 坑洞、隕石坑 | The moon has many craters. |
 create | v. | 創造、製作 | She created a new design. |
 creative | adj. | 有創意的 | We need creative ideas. |
 creature | n. | 生物、動物 | Many sea creatures live here. |
 credible | adj. | 可信的 | She is a credible witness. |
 credit | n. | 功勞；信用 | He took credit for my work. |
+Crete | 專有名詞 | 克里特島（希臘） | |
 criticism | n. | 批評 | The plan received some criticism. |
 criticize | v. | 批評 | He criticized the new rule. |
 cross | v./n. | 跨越 | Look both ways before you cross the road. |
@@ -581,10 +634,12 @@ crowded | adj. | 擁擠的 | The bus was crowded. |
 crucial | adj. | 關鍵的 | Timing is crucial. |
 crust | n. | 地殼；硬外皮 | The crust of the Earth moves slowly. |
 crustacean | n. | 甲殼類動物 | Crabs are crustaceans. |
+CT | n. | 電腦斷層掃描（CT scan） | The doctor ordered a CT scan. | | ˌsiˈti
 cuisine | n. | 料理、菜系 | I love Italian cuisine. |
 cultural | adj. | 文化的 | The city hosts many cultural events. |
 culture | n. | 文化 | I enjoy learning about other cultures. |
 cup | n. | 杯子 | Would you like a cup of tea? |
+cupboard | n. | 櫃子、櫥櫃 | The cups are in the cupboard. |
 curator | n. | 策展人、館藏管理員 | The curator planned the exhibition. |
 currency | n. | 貨幣 | The yen is the currency of Japan. |
 current | adj./n. | 目前的；水流、電流 | What is your current address? |
@@ -594,6 +649,7 @@ custom | n. | 習俗 | It is a local custom. |
 customer | n. | 顧客 | The customer asked for a refund. |
 cut | v./n. | 切、砍 | Cut the paper in half. |
 cycle | n. | 循環、週期 | The seasons follow a cycle. |
+Cyprus | 專有名詞 | 賽普勒斯（地中海島國） | |
 Czech | adj./n. | 捷克的；捷克人 | She collects Czech glass. |
 Czechia | 專有名詞 | 捷克 | |
 Czechoslovakia | 專有名詞 | 捷克斯洛伐克（1993 年分為捷克與斯洛伐克） | |
@@ -609,11 +665,13 @@ dancer | n. | 舞者 | The dancer moved across the stage. |
 danger | n. | 危險 | The sign warns of danger. |
 dangerous | adj. | 危險的 | It is dangerous to swim here. |
 dangerously | adv. | 危險地 | He was driving dangerously. |
+Daniel | 專有名詞 | 名字：Daniel | |
 dark | adj. | 黑暗的、深色的 | It gets dark at six. |
 darkness | n. | 黑暗 | We could not see in the darkness. |
 data | n. | 資料、數據 | The data are stored online. |
 date | n./v. | 日期；始於（某時期） | What is the date today? |
 daughter | n. | 女兒 | Their daughter is ten years old. |
+Davit | 專有名詞 | 名字：Davit（文中館長的名字） | | | dɑˈvit
 dawn | n. | 黎明 | Birds start to sing at dawn. |
 day | n. | 一天、白天 | It was a sunny day. |
 dead | adj. | 死去的 | The plant is dead. |
@@ -634,7 +692,9 @@ deep | adj./adv. | 深的、深深地 | The lake is very deep. |
 deer | n. | 鹿（單複數同形） | We saw a deer in the forest. |
 defend | v. | 辯護、保衛 | He defended his idea at the meeting. |
 degree | n. | 度（溫度、角度）；學位 | It is 30 degrees today. |
+deity | n. | 神、神祇 | The statue shows an ancient deity. |
 delay | v./n. | 延後、延誤 | The flight was delayed. |
+delete | v. | 刪除 | Please delete the old files. |
 Delhi | 專有名詞 | 德里（New Delhi 新德里，印度首都） | |
 deliberately | adv. | 故意地、刻意地 | He deliberately left the door open. |
 delicate | adj. | 脆弱的、精細的 | Be careful with the delicate glass. |
@@ -644,6 +704,8 @@ dementia | n. | 失智症 | Her grandmother has dementia. |
 Demetria | 專有名詞 | 人名：德米特里亞（文中作證的女子） | | | dəˈmitriə
 demonstrate | v. | 證明；示範 | He demonstrated how to use the tool. |
 demonstration | n. | 示範、展示 | The chef gave a demonstration. |
+Denisova | 專有名詞 | 丹尼索瓦（Denisova Cave，俄羅斯的洞穴） | | | dəˈnisəvə
+Denisovan | n./adj. | 丹尼索瓦人、丹尼索瓦人的 | This tooth belonged to a Denisovan. | | dəˈnisəvən
 Denmark | 專有名詞 | 丹麥（北歐國家） | |
 dense | adj. | 密度高的、濃密的 | This wood is hard and dense. | denser
 density | n. | 密度 | Oil has a lower density than water. |
@@ -708,6 +770,7 @@ dispute | n./v. | 爭議、糾紛 | The dispute lasted for years. |
 dissolve | v. | 溶解 | Sugar dissolves in water. |
 distance | n. | 距離 | The distance is about two miles. |
 distant | adj. | 遙遠的 | We saw a distant light. |
+distraction | n. | 使人分心的事物、分心 | Phones are a common distraction. |
 distress | n./v. | 痛苦、苦惱 | The bad news caused him great distress. |
 distribute | v. | 分布、分發 | The seeds are evenly distributed. |
 disturb | v. | 打擾、擾動 | Please do not disturb the guests. |
@@ -729,6 +792,7 @@ door | n. | 門 | Please close the door. |
 Dordevic | 專有名詞 | 姓氏：多德維奇 | | | ˈdɔrdəvɪtʃ
 double | v./adj. | 加倍、兩倍的 | The price has doubled. |
 down | adv./prep. | 向下 | Please sit down. |
+downtown | adv./adj. | 在市中心、市中心的 | She works downtown. |
 dozen | n. | 一打、十二個 | She bought a dozen eggs. |
 Dr | n. | 醫師、博士（稱謂） | Dr. Chen will see you now. | | ˈdɑktɚ
 draft | n. | 草稿 | This is only the first draft. |
@@ -742,6 +806,7 @@ drink | v./n. | 喝；飲料 | Drink more water. | drank,drunk
 drive | v./n. | 開車；驅動、促成 | He drives to work. | drove,driven
 driver | n. | 駕駛人 | The bus driver was kind. |
 drone | n. | 無人機 | The drone took pictures from the air. |
+drop | v. | 掉落、使掉落 | Be careful not to drop the cup. |
 drug | n. | 藥物 | The drug has few side effects. |
 dry | adj./v. | 乾燥的、弄乾 | Keep the box in a dry place. |
 Dublin | 專有名詞 | 都柏林（愛爾蘭首都） | |
@@ -758,20 +823,25 @@ earthquake | n. | 地震 | The earthquake lasted a few seconds. |
 ease | n./v. | 容易；減輕 | She passed the test with ease. |
 easily | adv. | 容易地 | You can easily find the shop. |
 east | n./adj. | 東方、東邊的 | The sun rises in the east. |
+eastern | adj. | 東部的 | It often rains in eastern Taiwan. |
 easy | adj. | 容易的 | The test was easy. |
 eat | v. | 吃 | We eat lunch at noon. | ate,eaten
 ecosystem | n. | 生態系 | The forest is a complex ecosystem. |
+Ed | 專有名詞 | 名字：Ed | |
 education | n. | 教育 | Education is important for everyone. |
 effect | n. | 效果、影響 | The medicine had no effect. |
 effective | adj. | 有效的 | This is an effective method. |
 effectively | adv. | 有效地 | The team works effectively. |
+effectiveness | n. | 效果、有效性 | We tested the effectiveness of the drug. |
 effort | n. | 努力 | Thank you for your effort. |
+egg | n. | 蛋 | I eat an egg every morning. |
 Egypt | 專有名詞 | 埃及 | |
 Egyptian | adj./n. | 埃及的、埃及人 | We visited an Egyptian museum. |
 Egyptologist | n. | 埃及學家 | The Egyptologist studied the tomb. | | ˌidʒɪpˈtɑlədʒɪst
 eight | num. | 八 | The shop opens at eight. |
 eighteen | num. | 十八 | He is eighteen years old. |
 Eindhoven | 專有名詞 | 恩荷芬（荷蘭城市） | |
+either | adv./conj. | 兩者之一、也（不） | You can have either tea or coffee. |
 el | 專有名詞 | 姓氏的一部分（阿拉伯文姓名常見的 el-） | | | ɛl
 elder | n./adj. | 長輩 | We should respect our elders. |
 election | n. | 選舉 | The election is next month. |
@@ -789,6 +859,7 @@ email | n./v. | 電子郵件 | I sent you an email. |
 emergency | n. | 緊急情況 | Call this number in an emergency. |
 Emily | 專有名詞 | 人名：Emily | |
 emission | n. | 排放、排放物 | The city wants to cut emissions. |
+emotion | n. | 情緒 | Music can bring out strong emotions. |
 emotional | adj. | 情緒的、感情的 | The movie was very emotional. |
 employee | n. | 員工 | The company has fifty employees. |
 empty | adj. | 空的 | The box is empty. |
@@ -813,6 +884,7 @@ epic | n./adj. | 史詩；壯闊的 | The poem is a famous epic. |
 Epocrates | 專有名詞 | 美國醫療資訊網站 Epocrates | |
 equally | adv. | 同樣地、平均地 | Both answers are equally good. |
 equipment | n. | 設備 | The gym has new equipment. |
+error | n. | 錯誤 | I found an error in the report. |
 escape | v. | 逃脫；漏出 | The bird escaped from the cage. |
 especially | adv. | 特別、尤其 | I like fruit, especially apples. |
 establish | v. | 確立、建立 | The study established a clear link. |
@@ -870,6 +942,7 @@ explosion | n. | 爆炸 | We heard a loud explosion. |
 express | v./adj. | 表達、快速的 | She expressed her thanks. |
 expression | n. | 表達、表情 | Art is a form of expression. |
 extend | v. | 擴展、延長 | They extended the road to the sea. |
+extinct | adj. | 滅絕的 | These animals are now extinct. |
 extra | adj./adv. | 額外的 | We need an extra chair. |
 extraordinarily | adv. | 極其、異常地 | She is extraordinarily talented. |
 extreme | adj./n. | 極端的、極端 | The desert has extreme heat. |
@@ -894,6 +967,7 @@ fan | n. | 扇子、風扇；粉絲 | She cooled herself with a paper fan. |
 far | adj./adv. | 遠的；（修飾比較級）……得多 | The station is not far. | farther,further
 farm | n./v. | 農場、（遊戲中）重複動作以累積資源 | My uncle works on a farm. |
 farmer | n. | 農民 | The farmer grows rice. |
+fascinating | adj. | 迷人的、非常有趣的 | It was a fascinating story. |
 fashion | n. | 時尚、時裝 | She works in fashion. |
 fast | adj./adv. | 快的、快速地 | This train is very fast. |
 fat | n./adj. | 脂肪；胖的 | This food is low in fat. |
@@ -908,6 +982,7 @@ fee | n. | 費用 | There is a small fee for parking. |
 feed | v. | 餵食、進食 | Please feed the cat. | fed
 feel | v. | 感覺 | I feel tired. | felt
 feeling | n. | 感覺 | It was a strange feeling. |
+female | adj./n. | 女性的、女性 | The team has five female members. |
 ferment | v. | 發酵 | The dough needs time to ferment. |
 fermented | adj. | 發酵的 | Yogurt is a fermented food. | | fɚˈmɛntəd
 festival | n. | 節慶、藝術節 | The music festival lasts three days. |
@@ -951,6 +1026,7 @@ food | n. | 食物 | The food smells good. |
 foot | n. | 腳；英尺（約 30 公分） | My left foot hurts. | feet
 for | prep. | 為了；給；持續（一段時間） | This gift is for you. |
 force | n./v. | 力量；強迫 | The force of the wind broke the window. |
+forearm | n. | 前臂 | She hurt her forearm playing tennis. |
 forest | n. | 森林 | Many animals live in the forest. |
 forever | adv. | 永遠 | Nothing lasts forever. |
 forget | v. | 忘記 | Don't forget your key. | forgot,forgotten
@@ -966,6 +1042,7 @@ four | num. | 四 | The table has four legs. |
 fourth | num. | 第四的 | April is the fourth month. |
 fraction | n. | 一小部分 | Only a fraction of the seats were sold. |
 fragile | adj. | 脆弱的、易碎的 | The box contains fragile items. |
+fragment | n. | 碎片 | They found a fragment of an old cup. |
 frame | n./v. | 框架、骨架 | The frame is made of wood. |
 France | 專有名詞 | 法國 | |
 Francine | 專有名詞 | 人名：Francine | |
@@ -982,6 +1059,7 @@ from | prep. | 從、來自 | She is from Canada. |
 front | n./adj. | 前面、正面 | Wait for me in front of the shop. |
 frontotemporal | adj. | 額顳葉的（frontotemporal dementia 指額顳葉失智症） | The patient has frontotemporal dementia. | | ˌfrʌntoˈtɛmpərəl
 fruit | n. | 水果 | Eat more fresh fruit. |
+Fu | 專有名詞 | 姓氏：付（文中研究主持人的姓） | |
 fuel | n. | 燃料 | The truck ran out of fuel. |
 fulfill | v. | 實現、履行 | She fulfilled her dream. |
 full | adj. | 滿的；完整的、全部的 | The glass is full. |
@@ -989,6 +1067,7 @@ fully | adv. | 完全地 | The hotel is fully booked. |
 fun | n./adj. | 樂趣（make fun of 指取笑） | We had fun at the beach. |
 function | n./v. | 功能、運作 | This button has two functions. |
 funeral | n. | 葬禮 | Many friends came to the funeral. |
+funny | adj. | 好笑的 | He told us a funny story. |
 fur | n. | 毛皮、軟毛 | The rabbit has soft fur. |
 further | adj./adv. | 進一步的 | Call us for further information. |
 future | n./adj. | 未來、未來的 | Nobody knows the future. |
@@ -997,6 +1076,7 @@ gallery | n. | 展覽室、畫廊 | The gallery is on the second floor. |
 gallon | n. | 加侖（約 3.8 公升） | The car needs ten gallons of gas. |
 game | n. | 遊戲、比賽 | The children are playing a game. |
 gap | n. | 差距、缺口 | The gap between the two teams is small. |
+garage | n. | 車庫 | The car is in the garage. |
 garden | n. | 花園 | There are roses in the garden. |
 gardening | n. | 園藝 | Gardening is my mother's hobby. |
 gas | n. | 氣體 | Oxygen is a gas. | gases
@@ -1020,9 +1100,11 @@ Giovanni | 專有名詞 | Don Giovanni《唐．喬凡尼》，莫札特歌劇 | 
 girl | n. | 女孩 | The girl is reading a book. |
 give | v. | 給予 | Give me your hand. | gave,given
 Giza | 專有名詞 | 吉薩（埃及城市，金字塔所在地） | |
+glacier | n. | 冰河 | The glacier is melting. |
 glare | n. | 刺眼的強光 | The glare of the sun hurt my eyes. |
 glass | n. | 玻璃、玻璃杯 | The window is made of glass. |
 global | adj. | 全球的 | It is a global problem. |
+glove | n. | 手套 | Wear gloves when it is cold. |
 glow | v./n. | 發光、微光 | The lamp glows in the dark. |
 GLP | n. | 升糖素樣肽（GLP-1，與血糖和食慾有關的荷爾蒙） | GLP-1 drugs can lower blood sugar. | | ˌdʒi ɛl ˈpi
 glue | n. | 膠水 | Stick the pieces together with glue. |
@@ -1032,17 +1114,21 @@ goal | n. | 目標 | My goal is to run ten miles. |
 god | n. | 神 | The temple honors a local god. |
 gold | n./adj. | 金、黃金 | The ring is made of gold. |
 golden | adj. | 金色的 | She has golden hair. |
+goldfish | n. | 金魚 | My goldfish is orange. | goldfish
 good | adj. | 好的 | This is a good idea. |
+Google | 專有名詞 | 美國科技公司 Google | | | ˈɡuɡəl
 government | n. | 政府 | The government built new roads. |
 GPR | n. | GPR（G 蛋白偶聯受體的名稱代號，如 GPR65） | The team studied a sensor called GPR65. | | ˌdʒiˌpiˈɑr
 GPS | n. | 全球定位系統 | The driver used GPS to find the house. |
 GPT | n. | 生成式語言模型的名稱（如 GPT-4o） | GPT is a type of AI model. | | ˌdʒi pi ˈti
 Grace | 專有名詞 | 人名：葛莉絲 | |
+graduate | n./v. | 畢業生、畢業 | She is a graduate of this school. |
 grand | adj. | 宏偉的、盛大的 | They held a grand opening. |
 grandchild | n. | 孫子女 | She has five grandchildren. | grandchildren
 granddaughter | n. | 孫女 | My granddaughter lives in Tokyo. |
 grandfather | n. | 祖父、外公 | My grandfather is 80 years old. |
 grandma | n. | 奶奶、外婆 | Grandma makes great soup. |
+grandpa | n. | 爺爺、外公 | Grandpa tells good stories. |
 grandson | n. | 孫子 | His grandson is a doctor. |
 granite | n. | 花崗岩 | The floor is made of granite. |
 gray | adj./n. | 灰色的 | The sky is gray today. |
@@ -1052,6 +1138,7 @@ Greek | adj./n. | 希臘的、希臘文 | This is a Greek dish. |
 green | adj./n. | 綠色的；環保的 | We want a greener city. |
 greenhouse | n. | 溫室（greenhouse gas 溫室氣體） | She grows tomatoes in a greenhouse. |
 Greenland | 專有名詞 | 格陵蘭 | |
+grocery | n. | 食品雜貨 | We went to the grocery store. |
 ground | n. | 地面；場地、院區 | The ground is wet. |
 group | n. | 團體、群體 | A group of students visited us. |
 grow | v. | 生長、成長 | Rice grows well here. | grew,grown
@@ -1102,6 +1189,8 @@ heat | n./v. | 熱、加熱 | Heat the soup for five minutes. |
 Heathrow | 專有名詞 | 希斯洛（倫敦的機場） | | | ˈhiθro
 heavy | adj. | 重的 | This bag is heavy. |
 height | n. | 高度 | What is the height of the wall? |
+hello | n. | 哈囉、你好 | She said hello to me. |
+helmet | n. | 頭盔、安全帽 | Wear a helmet when you ride. |
 help | v./n. | 幫助 | Can you help me? |
 hemicellulose | n. | 半纖維素 | Wood contains hemicellulose. | | ˌhɛmiˈsɛljəˌlos
 Henriques | 專有名詞 | 姓氏：João Henriques，物理學家 | |
@@ -1113,7 +1202,10 @@ herself | pron. | 她自己 | She made the cake herself. |
 hi | interj. | 嗨（打招呼） | Hi, how are you? | | haɪ
 hide | v. | 隱藏、躲藏 | The cat is hiding under the bed. | hid,hidden
 high | adj. | 高的 | The price is too high. |
+highland | n. | 高地 | Sheep live in the highlands. |
+highly | adv. | 非常、高度地 | She is a highly skilled doctor. |
 himself | pron. | 他自己 | He made the cake himself. |
+hip | n. | 髖部、臀部 | He hurt his hip when he fell. |
 hire | v. | 雇用 | They hired a new cook. |
 his | pron. | 他的 | His car is red. |
 historic | adj. | 具歷史意義的 | We walked around the historic center. |
@@ -1124,6 +1216,7 @@ hold | v. | 握住；舉行 | They will hold a meeting. | held
 hole | n. | 洞 | There is a hole in my sock. |
 holiday | n. | 假期、節日 | We went to Spain on holiday. |
 home | n./adv. | 家 | I stayed at home. |
+homework | n. | 作業 | I finished my homework. |
 Hong | 專有名詞 | 香港（Hong Kong）、也是人名用字 | |
 honor | v./n. | 表揚、榮譽 | The city honored the firefighters. |
 hope | v./n. | 希望 | I hope you feel better. |
@@ -1178,6 +1271,7 @@ important | adj. | 重要的 | Sleep is important. |
 impossible | adj. | 不可能的 | It is impossible to finish today. |
 impressive | adj. | 令人印象深刻的 | The view is impressive. |
 improve | v. | 改善 | We want to improve our service. |
+improvement | n. | 改善、進步 | We saw a big improvement in sales. |
 in | prep./adv. | 在……裡面；在（時間）內 | The keys are in my bag. |
 incapable | adj. | 無法……的（與 of 連用） | He is incapable of telling a lie. |
 include | v. | 包括 | The price includes breakfast. |
@@ -1195,6 +1289,7 @@ indicate | v. | 指出、表明 | The sign indicates the exit. |
 indirectly | adv. | 間接地 | I heard about it indirectly. |
 Indonesian | adj./n. | 印尼的、印尼人 | She cooked an Indonesian meal. |
 industry | n. | 產業 | The film industry is growing. |
+inefficient | adj. | 沒有效率的 | The old machine is inefficient. |
 infer | v. | 推論 | What can you infer from the text? | inferred,inferring
 inflammation | n. | 發炎 | The medicine reduces inflammation. |
 influence | v./n. | 影響 | Weather influences our mood. |
@@ -1262,6 +1357,7 @@ jaw | n. | 下顎 | He hurt his jaw. |
 JCI | 專有名詞 | 臨床研究期刊（JCI Insight 為其相關期刊） | | | ˌdʒe si ˈaɪ
 jellyfish | n. | 水母 | We saw a jellyfish in the sea. |
 jewel | n. | 珠寶、寶石 | The jewels are in a glass case. |
+jewelry | n. | 首飾、珠寶 | She wears gold jewelry. |
 Jia | 專有名詞 | 人名：Jia Li，嶺南大學學者 | |
 job | n. | 工作 | He found a new job. |
 John | 專有名詞 | 人名：John | |
@@ -1272,6 +1368,7 @@ Joshua | 專有名詞 | 名字：Joshua（文中太空人的名字） | |
 journal | n. | 期刊、日誌 | The study appeared in a medical journal. |
 journey | n. | 旅程 | The journey took six hours. |
 João | 專有名詞 | 人名：João Henriques，葡萄牙物理學家 | |
+judge | v./n. | 評斷、法官 | Do not judge a book by its cover. |
 judgment | n. | 判斷 | I trust your judgment. |
 jug | n. | 壺、大罐子 | There is a jug of milk on the table. |
 juice | n. | 果汁、汁 | I drink orange juice every morning. |
@@ -1289,10 +1386,13 @@ kill | v. | 殺害 | The disease killed many trees. |
 killer | n. | 殺手（killer T cell 殺手 T 細胞） | Heart disease is a major killer. |
 killing | n. | 殺害、殺人事件 | The police are looking into the killing. |
 kilogram | n. | 公斤 | The bag weighs two kilograms. |
+kilometer | n. | 公里 | The park is one kilometer away. |
 kind | n./adj. | 種類；親切的 | What kind of music do you like? |
 kindly | adv. | 親切地 | She smiled kindly. |
 kindness | n. | 善意、親切 | Thank you for your kindness. |
 king | n. | 國王 | The king lived in this palace. |
+kingdom | n. | 王國 | The king ruled a small kingdom. |
+kitchen | n. | 廚房 | Dad is in the kitchen. |
 kiwi | n. | 奇異果 | I eat a kiwi every morning. |
 know | v. | 知道、認識 | I know the answer. | knew,known
 knowledge | n. | 知識 | He has a good knowledge of art. |
@@ -1374,6 +1474,7 @@ line | n./v. | 系列、線；排隊 | The store has a new line of shoes. |
 Lingnan | 專有名詞 | 嶺南大學（香港的大學） | |
 link | v./n. | 連結、關聯 | The bridge links the two towns. |
 Linköping | 專有名詞 | 林雪平（瑞典城市） | |
+lion | n. | 獅子 | The lion is sleeping. |
 Lisa | 專有名詞 | 名字：Lisa | |
 list | n./v. | 清單、列出 | Make a shopping list. |
 listen | v. | 聽 | Listen to the music. |
@@ -1436,14 +1537,17 @@ marina | n. | 遊艇碼頭 | Many boats stay in the marina. |
 mark | v./n. | 標記 | Mark the correct answer. |
 market | n. | 市場、市集 | We buy fish at the market. |
 Marques | 專有名詞 | 姓氏：Marques | |
+Mary | 專有名詞 | 瑪利亞（Virgin Mary 聖母瑪利亞） | |
 mask | n. | 遮罩、面具、口罩 | Please wear a mask. |
 mass | n. | 質量、組織量 | Exercise can increase muscle mass. |
+mat | n. | 墊子 | Put the mat on the floor. |
 match | v./n. | 符合、相配；比賽 | The shoes match the dress. |
 mate | n./v. | 伴侶、交配 | The bird sings to find a mate. |
 material | n. | 材料、資料 | What material is this bag made of? |
 math | n. | 數學 | Math is my favorite subject. |
 matter | v./n. | 重要；事情 | Your health matters. |
 may | aux. | 可能、可以 | It may rain tomorrow. |
+Mayo | 專有名詞 | （Mayo Clinic）美國梅約診所 | |
 mayor | n. | 市長 | The mayor opened the new park. |
 McCartney | 專有名詞 | 姓氏：麥卡尼 | |
 McGill | 專有名詞 | 麥基爾大學（加拿大） | | | məˈɡɪl
@@ -1453,17 +1557,25 @@ mean | v. | 意味著、意思是 | What does this word mean? | meant
 meaning | n. | 意思 | The word has two meanings. |
 meantime | n. | 其間（in the meantime 在此期間） | In the meantime, please wait here. |
 meanwhile | adv. | 同時 | Meanwhile, the others waited outside. |
+measurable | adj. | 可測量的 | The change was small but measurable. |
 measurably | adv. | 可測量地、明顯地 | The air is measurably cleaner now. |
 measure | v./n. | 測量；有……（長、寬、高） | Please measure the table. |
 measurement | n. | 測量、測量數值 | Take the measurements of the room. |
 mechanical | adj. | 機械的、力學的 | The train had a mechanical problem. |
+media | n. | 媒體 | The story was in the media. | media
 medical | adj. | 醫療的 | She needs medical care. |
 medication | n. | 藥物 | Are you taking any medication? |
 medicine | n. | 醫學；藥 | He studied medicine. |
+medieval | adj. | 中世紀的 | We visited a medieval town. |
+meditate | v. | 冥想 | I meditate for ten minutes a day. |
+meditation | n. | 冥想 | Meditation helps me relax. |
+meditator | n. | 冥想的人 | She is an experienced meditator. | | ˈmɛdəˌtetɚ
 Mediterranean | adj./n. | 地中海的、地中海 | They sailed across the Mediterranean. |
+medium | adj./n. | 中等的、媒介 | I would like a medium coffee. |
 Medtronic | 專有名詞 | 美敦力（醫療器材公司） | |
 meet | v. | 見面、開會 | Let's meet at five. | met
 Meijer | 專有名詞 | 姓氏：Bert Meijer，荷蘭化學家 | |
+meltdown | n. | 失控、崩潰 | The system had a meltdown last night. |
 member | n. | 成員、會員 | He is a member of the team. |
 membership | n. | 會員資格 | My membership ends in May. |
 memory | n. | 記憶體、記憶 | This computer needs more memory. |
@@ -1471,6 +1583,7 @@ Memphis | 專有名詞 | 孟菲斯（古埃及首都） | |
 Mendoni | 專有名詞 | 姓氏：門多尼 | | | mɛnˈdoni
 Menekrates | 專有名詞 | 人名：梅內克拉特斯 | | | məˈnɛkrətiz
 Menon | 專有名詞 | 姓氏：Menon（文中美國太空人的姓） | |
+mental | adj. | 心智的、心理的 | Reading is good mental exercise. |
 mention | v./n. | 提到 | He mentioned your name. |
 menu | n. | 菜單 | May I see the menu? |
 merely | adv. | 僅僅、只是 | It was merely a mistake. |
@@ -1478,13 +1591,16 @@ Merike | 專有名詞 | 名字：Merike（文中藝術家的名字） | |
 Merneptah | 專有名詞 | 麥倫普塔（古埃及法老） | | | mɚˈnɛptɑ
 message | n. | 訊息 | I sent her a message. |
 metal | n. | 金屬 | The door is made of metal. |
+metalwork | n. | 金屬工藝 | The museum shows old metalwork. |
 meter | n. | 公尺 | The pool is two meters deep. |
 method | n. | 方法 | This method saves time. |
 Mexican | adj./n. | 墨西哥的、墨西哥人 | I love Mexican food. |
 Mexico | 專有名詞 | 墨西哥 | |
+Mia | 專有名詞 | 名字：Mia | |
 Miami | 專有名詞 | 邁阿密（美國佛州城市） | |
 Michelangelo | 專有名詞 | 米開朗基羅（義大利文藝復興藝術家） | |
 Michelle | 專有名詞 | 人名：Michelle | |
+Michigan | 專有名詞 | 密西根州（美國） | |
 microscope | n. | 顯微鏡 | She looked at the cell under a microscope. |
 microwave | n. | 微波爐 | Heat the rice in the microwave. |
 middle | n./adj. | 中間的（middle-aged 中年的） | She sat in the middle. |
@@ -1494,10 +1610,14 @@ might | aux. | 可能 | It might rain tonight. |
 mild | adj. | 輕微的、溫和的 | She has a mild fever. |
 mile | n. | 英里（約 1.6 公里） | The beach is two miles away. |
 milk | n. | 牛奶、奶 | The baby drank some milk. |
+millennium | n. | 一千年 | A millennium is a thousand years. |
 millimeter | n. | 公釐、毫米 | The gap is only one millimeter wide. |
 million | num. | 百萬 | The city has two million people. | millions
 Mills | 專有名詞 | 姓氏：Mills（文中志工的姓） | |
 mind | n./v. | 想法、心智 | I changed my mind. |
+mindful | adj. | 正念的、留心的 | Take a mindful breath. |
+mindfulness | n. | 正念 | Mindfulness means noticing the present. | | ˈmaɪndfəlnəs
+mine | pron. | 我的（東西） | This bag is mine. |
 minister | n. | 部長 | The minister visited our school. |
 ministry | n. | （政府的）部、部會 | He works at the Ministry of Health. |
 minute | n. | 分鐘 | Wait a minute. | | ˈmɪnət
@@ -1525,9 +1645,11 @@ Monde | 專有名詞 | Le Monde《世界報》（法國報紙） | |
 money | n. | 錢 | He saved enough money for a bike. |
 Monica | 專有名詞 | 人名：Monica | |
 monitor | v./n. | 監測；螢幕 | Nurses monitor the patient. |
+Monopoly | 專有名詞 | 桌遊「大富翁」 | |
 month | n. | 月 | I visit them every month. |
 monument | n. | 紀念建築、古蹟 | This monument is very old. |
 moon | n. | 月亮、月球 | The moon is bright tonight. |
+Moore | 專有名詞 | 姓氏：Moore | |
 Moravský | 專有名詞 | 地名：Moravský（Moravský Krumlov 為捷克城鎮） | |
 more | adj./adv. | 更多的、更 | I need more time. |
 moreover | adv. | 此外、而且 | It is cheap; moreover, it works well. |
@@ -1557,6 +1679,7 @@ music | n. | 音樂 | I listen to music at night. |
 musician | n. | 音樂家 | The musician played the piano. |
 must | aux. | 必須 | You must wear a helmet. |
 my | pron. | 我的 | This is my bag. |
+mysterious | adj. | 神祕的 | We heard a mysterious sound. |
 myth | n. | 神話 | The story is an old myth. |
 name | n./v. | 名字、命名 | What is your name? |
 Nancy | 專有名詞 | 人名：南希 | |
@@ -1564,6 +1687,7 @@ Nano | 專有名詞 | 期刊名稱（Nano Research）的一部分 | | | ˈnæno
 nanometer | n. | 奈米（十億分之一公尺） | The layer is ten nanometers thick. |
 Naousa | 專有名詞 | 納烏薩（希臘北部城市） | | | ˈnaʊsə
 nap | n./v. | 小睡、午睡 | I took a short nap. | napped,napping
+narrow | v./adj. | 縮小（範圍）、狹窄的 | We narrowed the list to three names. |
 narrowly | adv. | 勉強地、險些 | He narrowly missed the train. |
 narwhal | n. | 一角鯨 | A narwhal has one long tooth. | | ˈnɑrwəl
 NASA | 專有名詞 | 美國國家航空暨太空總署 | | | ˈnæsə
@@ -1571,6 +1695,8 @@ nation | n. | 國家 | The whole nation watched the game. |
 national | adj. | 全國的、國家的 | It is a national holiday. |
 natural | adj. | 自然的 | The colors look natural. |
 nature | n. | 大自然；性質 | We walked and enjoyed nature. |
+navy | n. | 海軍 | My uncle was in the navy. |
+Neanderthal | n. | 尼安德塔人 | Neanderthals lived in Europe and Asia. |
 near | prep./adj. | 靠近 | My house is near the park. |
 nearby | adj./adv. | 附近的 | We ate at a nearby cafe. |
 nearly | adv. | 將近、幾乎 | It is nearly midnight. |
@@ -1583,6 +1709,7 @@ Nelson | 專有名詞 | 姓氏：Rob Nelson，Rockstar 開發主管 | |
 nerve | n. | 神經 | This nerve carries signals to the brain. |
 net | n. | 網子 | He caught the fish in a net. |
 network | n. | 網路、網絡 | The office network is slow today. |
+Neusoft | 專有名詞 | 中國東軟公司（Neusoft Medical Systems 東軟醫療） | | | ˈnuˌsɔft
 never | adv. | 從不 | I never drink coffee. |
 nevertheless | adv. | 然而、儘管如此 | It was raining; nevertheless, they went out. |
 new | adj. | 新的 | I bought a new phone. |
@@ -1596,12 +1723,14 @@ Nicholas | 專有名詞 | 人名：尼可拉斯 | |
 Nicki | 專有名詞 | 人名：Nicki | | | ˈnɪki
 Nicolau | 專有名詞 | 姓氏：尼科勞 | | | ˈnɪkəlaʊ
 night | n. | 夜晚 | I work at night. |
+Nikolaos | 專有名詞 | 名字：Nikolaos（文中館長的名字） | | | nɪˈkoˌlaʊs
 nine | num. | 九 | The shop opens at nine. |
 nitrate | n. | 硝酸鹽 | Some vegetables contain nitrate. |
 nitric | adj. | 氮的（nitric oxide 一氧化氮） | The body makes nitric oxide. |
 nitrogen | n. | 氮 | Air is mostly nitrogen. |
 no | adj./int. | 沒有、不 | I have no money. |
 nobody | pron. | 沒有人 | Nobody was at home. |
+noise | n. | 雜訊、噪音 | There is too much noise outside. |
 non | prefix | 非、不（接在其他字前面） | This is a non-smoking room. | | nɑn
 none | pron. | 沒有一個 | None of the shops are open. |
 nonuser | n. | 未使用者 | The study compared users and nonusers. | | ˌnɑnˈjuzɚ
@@ -1636,6 +1765,7 @@ nutrient | n. | 營養素 | Vegetables are full of nutrients. |
 nutrition | n. | 營養、營養學 | Good nutrition is important for children. |
 nutritional | adj. | 營養的 | Check the nutritional information. |
 nylon | n. | 尼龍 | The bag is made of nylon. |
+o'clock | adv. | ……點鐘 | It is three o'clock. |
 Oaxaca | 專有名詞 | 瓦哈卡（墨西哥南部城市） |  | | wəˈhɑkə
 object | n. | 物體 | What is that round object? |
 observation | n. | 觀測、觀察 | The doctor made an observation. |
@@ -1653,7 +1783,9 @@ off | adv./prep. | 離開、關掉 | Turn off the lights, please. |
 offer | v./n. | 提供 | The hotel offers free breakfast. |
 office | n. | 辦公室 | She is in the office. |
 official | n./adj. | 官員；官方的 | Officials visited the school. |
+Ofnibus | 專有名詞 | 法國的家庭影片保存團隊 | | | ˈɔfniˌbys
 often | adv. | 經常 | I often cook at home. |
+oil | n. | 油 | Put some oil in the pan. |
 old | adj. | 老的、舊的 | This is an old house. |
 Olsén | 專有名詞 | 姓氏：Olsén | |
 Olympic | adj. | 奧運的 | He won an Olympic medal. |
@@ -1664,6 +1796,7 @@ online | adj./adv. | 線上的 | I bought it online. |
 only | adv./adj. | 只、僅僅 | I only have five dollars. |
 onto | prep. | 到……上面 | The cat jumped onto the bed. |
 open | v./adj. | 打開、開放 | Open the window, please. |
+OpenAI | 專有名詞 | 美國人工智慧公司 OpenAI | | | ˌopənˌeˈaɪ
 opening | n. | 開口、孔洞、開幕、開放 | There is a small opening in the wall. |
 openly | adv. | 公開地、坦率地 | They spoke openly about the problem. |
 openness | n. | 開放、坦率 | We value openness at work. |
@@ -1707,6 +1840,7 @@ p.m. | adv. | 下午 | The meeting is at 3 p.m. | | ˌpi ˈɛm
 pacemaker | n. | 心律調節器 | The doctor checked his pacemaker. |
 Pacific | 專有名詞 | 太平洋 | |
 packaging | n. | 包裝 | The packaging can be recycled. |
+page | n. | 頁、網頁 | Open your book to page ten. |
 paint | v./n. | 油漆、繪畫 | We painted the wall blue. |
 painter | n. | 畫家 | The painter lived in Paris. |
 painting | n. | 畫作 | The painting is worth a lot of money. |
@@ -1732,12 +1866,15 @@ party | n. | 派對 | We had a party on Friday. |
 pass | v. | 通過；傳遞 | She passed the exam. |
 passage | n. | （文章的）段落 | Read the passage and answer the questions. |
 passenger | n. | 乘客 | The passenger showed her ticket. |
+passport | n. | 護照 | Please show me your passport. |
+password | n. | 密碼 | Do not tell anyone your password. |
 past | n./adj. | 過去、過去的 | We can learn from the past. |
 pastry | n. | 酥皮點心 | I had a pastry for breakfast. |
 patch | n. | 斑塊、小片區域 | There is a wet patch on the wall. |
 path | n. | 小路、路徑 | This path goes to the lake. |
 patience | n. | 耐心 | Teaching children takes patience. |
 patient | n./adj. | 病人；有耐心的 | The patient is getting better. |
+patiently | adv. | 有耐心地 | She waited patiently. |
 pattern | n. | 圖案、模式 | The shirt has a simple pattern. |
 pause | n./v. | 停頓、暫停 | There was a short pause. |
 pavilion | n. | 展館 | Each country has its own pavilion. |
@@ -1772,13 +1909,16 @@ phone | n./v. | 電話、手機 | My phone is new. |
 photo | n. | 照片 | I took a photo of the lake. |
 photograph | n./v. | 照片、拍攝 | He took a photograph of the bridge. |
 photographer | n. | 攝影師 | The photographer took our picture. |
+photon | n. | 光子（光的能量單位） | A photon is a tiny unit of light. |
 phrase | n. | 片語 | Learn this useful phrase. |
 physical | adj. | 身體的；物理的 | Physical exercise is important. |
 physicist | n. | 物理學家 | The physicist won an award. |
 physics | n. | 物理學 | He studies physics at university. |
 piano | n. | 鋼琴 | She plays the piano well. |
+pick | v. | 挑選 | Pick a color you like. |
 picture | n. | 圖片、照片 | She drew a picture. |
 piece | n. | 一片、一塊 | I ate a piece of cake. |
+Pierre | 專有名詞 | 名字：Pierre | |
 pink | adj./n. | 粉紅色的 | She has a pink bag. |
 pioneer | n./v. | 先驅、開創 | She was a pioneer in medicine. |
 pitch | n. | 音高 | His voice has a high pitch. |
@@ -1794,10 +1934,12 @@ playable | adj. | 可以玩的、可操作的 | The old game is still playable. 
 player | n. | 玩家、球員 | The game has millions of players. |
 please | adv./v. | 請 | Please sit down. |
 pleased | adj. | 高興的 | I am pleased to meet you. |
+plentiful | adj. | 充足的、豐富的 | Fish are plentiful in this river. |
 plenty | pron. | 大量、充足（與 of 連用） | We have plenty of time. |
 Plocková | 專有名詞 | 姓氏：Plocková | |
 plutonium | n. | 鈽（一種放射性元素） | Plutonium is a dangerous metal. |
 PNAS | 專有名詞 | 美國國家科學院院刊（文中指同系列期刊 PNAS Nexus） | | | ˌpi ɛn e ˈɛs
+Poghosyan | 專有名詞 | 姓氏：Poghosyan（文中館長的姓） | | | poɡoˈsjɑn
 point | n./v. | 點、指向（point out 指出） | This is the highest point of the road. |
 poison | n./v. | 毒物、毒藥 | Keep poison away from children. |
 Poland | 專有名詞 | 波蘭（中歐國家） | |
@@ -1818,12 +1960,14 @@ portrait | n. | 肖像畫（self-portrait 自畫像） | She painted a portrait 
 Portugal | 專有名詞 | 葡萄牙 | |
 position | n. | 立場、位置 | He explained his position on the issue. |
 positive | adj. | 陽性的；正面的 | His test was positive. |
+possibility | n. | 可能性 | There is a possibility of rain. |
 possible | adj. | 可能的 | Is it possible to change the date? |
 possibly | adv. | 可能 | It is possibly the oldest tree here. |
 post | v./n. | 發布、貼文 | She posted a photo online. |
 postage | n. | 郵資（postage stamp 郵票） | How much is the postage? |
 postcard | n. | 明信片 | I sent her a postcard from Paris. |
 potassium | n. | 鉀 | Bananas contain potassium. |
+potential | adj./n. | 潛在的、潛力 | We met a potential buyer. |
 potentially | adv. | 可能地 | This is a potentially dangerous plan. |
 pound | n. | 磅（約 0.45 公斤） | The box weighs ten pounds. |
 power | n. | 電力、力量 | The storm cut the power. |
@@ -1838,6 +1982,7 @@ prediction | n. | 預測 | His prediction was correct. |
 prefer | v. | 較喜歡 | I prefer tea to coffee. | preferred,preferring
 pregnancy | n. | 懷孕 | She stayed healthy during her pregnancy. |
 pregnant | adj. | 懷孕的 | The pregnant woman sat down. |
+prehistoric | adj. | 史前的 | They found prehistoric tools. |
 preparation | n. | 準備 | Good preparation is important. |
 prepare | v. | 準備 | She is preparing dinner. |
 prescription | n. | 處方 | You need a prescription for this drug. |
@@ -1893,6 +2038,7 @@ protein | n. | 蛋白質 | Eggs are rich in protein. |
 prototype | n. | 原型機 | The engineers built a prototype. |
 prove | v. | 證明 | Can you prove it? | proven
 provide | v. | 提供 | The hotel provides free breakfast. |
+province | n. | 省 | The province has many mountains. |
 Provost | 專有名詞 | 姓氏：Provost（文中發起傳統的人的姓） | |
 psychological | adj. | 心理的 | Stress can cause psychological problems. |
 Ptah | 專有名詞 | 普塔（古埃及的神） | | | pəˈtɑ
@@ -1907,6 +2053,7 @@ purpose | n. | 目的 | What is the purpose of your visit? |
 push | v. | 推 | Push the door to open it. |
 put | v. | 放 | Put the box on the table. | put,putting
 pyramid | n. | 金字塔 | We visited a pyramid in Egypt. |
+Qiaomei | 專有名詞 | 名字：巧妹（文中研究主持人付巧妹） | | | ˌtʃjaʊˈme
 qualify | v. | 符合資格 | Do you qualify for the discount? |
 quality | n. | 品質 | The quality is excellent. |
 quantum | n./adj. | 量子、量子的 | Quantum physics is hard to understand. |
@@ -1917,13 +2064,18 @@ quickly | adv. | 快速地 | He ate quickly. |
 quiet | adj. | 安靜的、車少的 | The street is quiet at night. |
 quietly | adv. | 安靜地 | She closed the door quietly. |
 quietness | n. | 安靜 | I like the quietness of the library. |
+radiation | n. | 輻射 | The machine uses a little radiation. |
 radioactive | adj. | 放射性的 | Radioactive waste is dangerous. |
 radish | n. | 櫻桃蘿蔔、小蘿蔔 | She cut a radish for the salad. |
+radius | n. | 橈骨（前臂的骨頭） | The radius is a bone in the forearm. |
+radon | n. | 氡氣 | Radon can collect inside houses. |
 rain | n./v. | 雨、下雨 | The rain stopped. |
 raise | v. | 引發、提出；舉起 | This raises a question. |
 Ramieri | 專有名詞 | 姓氏：Ramieri（文中外科醫師的姓） | |
 Ramses | 專有名詞 | 拉美西斯（Ramses II 指古埃及法老拉美西斯二世） | | | ˈræmsiz
 random | adj. | 隨機的 | We chose ten names at random. |
+randomize | v. | 隨機分配 | The computer will randomize the order. |
+randomly | adv. | 隨機地 | The names were randomly chosen. |
 range | v./n. | 範圍（從……到……） | Prices range from ten to fifty dollars. |
 rap | n./v. | 饒舌音樂 | He likes rap music. | rapped,rapping
 rapid | adj. | 迅速的 | The city saw rapid growth. |
@@ -1937,6 +2089,7 @@ ray | n. | 射線、光線 | A ray of light came through the window. |
 reach | v. | 到達 | We reached the top at noon. |
 react | v. | 反應 | How did he react to the news? |
 read | v. | 閱讀 | I read before bed. |
+reader | n. | 讀者 | The book has many readers. |
 reading | n. | 閱讀、解讀、讀數 | Reading helps you learn new words. |
 ready | adj. | 準備好的 | Dinner is ready. |
 real | adj. | 真實的 | Is this a real flower? |
@@ -1968,6 +2121,7 @@ reef | n. | 礁 | Many fish live on the reef. |
 refer | v. | 指的是（與 to 連用） | The number refers to the page. | referred,referring
 reflect | v. | 反映、反射 | The film reflects modern life. |
 refuse | v. | 拒絕 | He refused to answer. |
+regard | v. | 認為、看待 | I regard her as a friend. |
 regardless | adv. | 不管怎樣、（與 of 連用）不論 | Anyone can join, regardless of age. |
 region | n. | 地區 | This region is famous for tea. |
 register | v./n. | 登記、報名 | You must register online. |
@@ -1981,6 +2135,7 @@ reindeer | n. | 馴鹿（單複數同形） | Reindeer live in cold places. |
 reject | v. | 拒絕 | They rejected my idea. |
 related | adj. | 有關的 | The two problems are related. |
 relative | adj./n. | 相對的；親戚 | It is a period of relative peace. |
+relatively | adv. | 相對地 | The test was relatively easy. |
 relax | v. | 放鬆 | Take a deep breath and relax. |
 release | v./n. | 釋放；推出、發行 | The band released a new song. |
 relevant | adj. | 相關的 | Please bring all relevant papers. |
@@ -1992,6 +2147,7 @@ reluctant | adj. | 不情願的 | He was reluctant to leave. |
 rely | v. | 依賴 | You can rely on me. |
 remain | v. | 仍然是、留下 | The shop remains open. |
 remarkable | adj. | 非凡的、值得注意的 | It was a remarkable success. |
+remarkably | adv. | 非常、出奇地 | He is remarkably strong. |
 remember | v. | 記得 | Do you remember her name? |
 reminder | n. | 提醒、提醒通知 | This is a reminder about your meeting. |
 remove | v. | 去除、移開 | Please remove your shoes. |
@@ -2034,7 +2190,9 @@ review | n./v. | 評論、檢視 | The film got good reviews. |
 reviewer | n. | 評鑑人員、評論者 | The reviewer liked the book. |
 reward | n./v. | 獎勵 | The dog got a reward. |
 rewrite | v. | 改寫、重寫 | Please rewrite this sentence. | rewrote,rewritten
+Rhodes | 專有名詞 | 羅德島（希臘） | |
 rhythm | n. | 節奏 | I love the rhythm of this song. |
+rice | n. | 米飯、米 | We eat rice every day. |
 right | adj./adv. | 正確的、對的；右邊的 | You are right. |
 RIKEN | 專有名詞 | 理化學研究所（日本研究機構） | |
 rise | v./n. | 上升 | The sun rises in the east. | rose,risen
@@ -2066,10 +2224,12 @@ rumor | n. | 傳聞、謠言 | I heard a rumor about the school. |
 run | v./n. | 跑、（水）流動、經營、延伸 | She runs every morning. | ran,run,running
 rupee | n. | 盧比（印度貨幣） | The tea costs twenty rupees. | | ruˈpi
 rupture | n./v. | 破裂 | The rupture in the pipe caused a leak. |
+rush | v. | 匆忙 | Don't rush your work. |
 Russia | 專有名詞 | 俄國、俄羅斯 | |
 Rügen | 專有名詞 | 呂根島（德國島嶼） | |
 s | n. | 字母 s | Add an s to the word. |
 sacred | adj. | 神聖的 | This is a sacred place. |
+sad | adj. | 難過的 | The movie made me sad. |
 sadly | adv. | 令人難過地、悲傷地 | Sadly, the shop closed last year. |
 safe | adj. | 安全的 | The water is safe to drink. |
 safely | adv. | 安全地 | They arrived home safely. |
@@ -2078,6 +2238,7 @@ salad | n. | 沙拉 | I had a salad for lunch. |
 sale | n. | 銷售、販售 | Sales went up last month. |
 salt | n. | 鹽 | Add a little salt. |
 same | adj. | 相同的 | We have the same bag. |
+Samos | 專有名詞 | 薩摩斯島（希臘） | | | ˈsemɑs
 sample | n. | 樣本 | The lab tested the samples. |
 sanctuary | n. | 庇護所、保護區 | The sanctuary cares for old horses. |
 sand | n. | 沙子 | The sand is hot. |
@@ -2090,7 +2251,9 @@ save | v. | 拯救；節省；儲存 | The doctor saved his life. |
 say | v. | 說 | What did you say? | said
 scale | n. | 規模（large-scale 指大規模的） | They grow rice on a large scale. |
 scan | v./n. | 掃描 | Please scan the document. | scanned,scanning
+scanner | n. | 掃描儀 | The scanner made a clear picture. |
 scar | n./v. | 疤痕、留下疤痕 | He has a scar on his arm. | scarred,scarring
+scarce | adj. | 稀少的 | Water is scarce in the desert. |
 scare | v./n. | 使害怕、嚇 | Loud sounds scare the cat. |
 scene | n. | 場景 | The painting shows a winter scene. |
 schedule | v./n. | 排定時間、行程表 | The meeting is scheduled for Monday. |
@@ -2126,6 +2289,7 @@ sell | v. | 賣 | They sell fresh fruit. | sold
 semaglutide | n. | 司美格魯肽（藥物成分） | Semaglutide is given once a week. | | ˌsɛməˈɡlutaɪd
 send | v. | 傳送、寄 | Send me a message. | sent
 senior | adj./n. | 資深的 | He is a senior engineer. |
+sensation | n. | 感覺 | I had a strange sensation in my hand. |
 sense | v./n. | 感覺到；感覺 | I sensed that something was wrong. |
 sensible | adj. | 明智的 | That is a sensible plan. |
 sensitive | adj. | 靈敏的、敏感的 | The camera is sensitive to light. |
@@ -2148,6 +2312,7 @@ settlement | n. | 和解；聚落 | They reached a settlement. |
 seven | num. | 七 | There are seven days in a week. |
 several | adj./pron. | 幾個、數個 | I have several questions. |
 severe | adj. | 嚴重的 | The storm caused severe damage. |
+sewer | n. | 下水道 | Dirty water runs into the sewer. |
 sexual | adj. | 性的 | The law protects people from sexual violence. |
 shaft | n. | 豎井 | The shaft is ten meters deep. |
 shake | v./n. | 搖晃 | The ground began to shake. | shook,shaken
@@ -2157,13 +2322,17 @@ share | v./n. | 分享、共享 | We shared a pizza. |
 sharp | adj./adv. | 尖銳的；急轉的 | Be careful, the knife is sharp. |
 she | pron. | 她 | She is a nurse. |
 shelter | v./n. | 庇護、遮蔽處 | The trees shelter the house from the wind. |
+shield | n. | 盾牌 | The soldier carried a shield. |
 ship | n. | 船 | The ship left the port. |
 shirt | n. | 襯衫 | He is wearing a white shirt. |
 shock | n./v. | 震動、衝擊 | The boots absorb shocks. |
 shoe | n. | 鞋子 | These shoes are too small. |
+shopping | n. | 購物 | We went shopping on Sunday. |
 short | adj. | 短的 | He has short hair. |
+shortcut | n. | 捷徑 | This path is a shortcut to school. |
 should | aux. | 應該 | You should rest. |
 show | v./n. | 顯示、展示 | Show me your ticket. | shown
+sick | adj. | 生病的 | She was sick yesterday. |
 side | n. | 面向、側邊、（side effect）副作用 | Every story has two sides. |
 sign | v./n. | 簽名（sign up 報名）；標誌 | Please sign up today. |
 signal | n. | 訊號 | The phone signal is weak. |
@@ -2172,11 +2341,14 @@ significant | adj. | 顯著的、重大的 | There was a significant change. |
 significantly | adv. | 顯著地 | Prices rose significantly. |
 signify | v. | 表示、意味 | A red light signifies danger. |
 silk | n. | 絲綢 | The dress is made of silk. |
+silver | n. | 銀 | The spoon is made of silver. |
 similar | adj. | 相似的 | Our bags are similar. |
 similarly | adv. | 同樣地 | The two rooms are similarly priced. |
 simple | adj. | 簡單的 | It is a simple question. |
 simply | adv. | 簡直、只是 | I simply forgot. |
 since | prep./conj./adv. | 自從；之後 | I have lived here since May. |
+sincerely | adv. | 真誠地（信末用語，敬上） | I sincerely thank you. |
+sing | v. | 唱歌 | They sing in the car. | sang,sung
 single | adj. | 單一的 | There was not a single seat left. |
 siren | n. | 警報器 | We heard a siren in the street. |
 sister | n. | 姊妹 | My sister is a nurse. |
@@ -2185,10 +2357,12 @@ sit | v. | 坐、位於 | Please sit here. | sat,sitting
 site | n. | 地點、場址 | The site is near the river. |
 situation | n. | 情況 | The situation is getting better. |
 six | num. | 六 | The store has six workers. |
+sixth | num. | 第六的 | He is in the sixth grade. |
 Sixtus | 專有名詞 | 思道（Sixtus IV 教宗思道四世） | | | ˈsɪkstəs
 size | n. | 大小、尺寸 | What size do you wear? |
 sketch | n./v. | 素描、草圖 | He drew a quick sketch. |
 skill | n. | 技能 | Cooking is a useful skill. |
+skilled | adj. | 技術熟練的 | We need skilled workers. |
 skin | n. | 皮膚 | Her skin is dry. |
 skull | n. | 頭骨 | The skull protects the brain. |
 Slabihoudek | 專有名詞 | 姓氏：Slabihoudek | |
@@ -2196,8 +2370,10 @@ slang | n. | 流行語、俚語 | Teenagers use a lot of slang. |
 Slav | n./adj. | 斯拉夫人、斯拉夫的 | The book is about the early Slavs. |
 Slavic | adj. | 斯拉夫的 | Czech is a Slavic language. |
 sleep | v./n. | 睡覺、睡眠 | I sleep eight hours a night. | slept
+slide | n. | 投影片 | The next slide shows the results. |
 slight | adj. | 輕微的 | I have a slight cold. |
 slightly | adv. | 稍微 | The price is slightly higher. |
+slip | v. | 滑、溜 | He slipped on the ice. | slipped,slipping
 slope | n./v. | 斜坡、坡度 | The slope is covered with snow. |
 slow | adj./v. | 慢的 | The train is slow today. |
 slowly | adv. | 慢慢地 | Please speak slowly. |
@@ -2205,6 +2381,7 @@ small | adj. | 小的 | The room is small. |
 smell | n./v. | 氣味、聞 | I love the smell of coffee. |
 Smith | 專有名詞 | 姓氏：Smith | |
 Smithsonian | 專有名詞 | 史密森尼（美國博物館與研究機構） | |
+smoke | n./v. | 煙；抽菸 | Smoke came from the kitchen. |
 snack | n. | 點心 | I had a snack at three. |
 snow | n./v. | 雪、下雪 | It snowed last night. |
 snowy | adj. | 下雪的 | It was a snowy day. |
@@ -2233,6 +2410,7 @@ source | n. | 來源 | The river is a source of water. |
 south | n./adj. | 南方、南邊的 | Birds fly south in winter. |
 southeastern | adj. | 東南部的 | The town is in southeastern France. |
 southern | adj. | 南部的 | It is warm in southern Taiwan. |
+southwestern | adj. | 西南部的 | They live in southwestern France. |
 soybean | n. | 黃豆 | Tofu is made from soybeans. |
 space | n. | 空間；太空 | There is no space for the desk. |
 Spaceflight | 專有名詞 | 太空飛行（Spaceflight Now 太空新聞網站） | | | ˈspesˌflaɪt
@@ -2244,6 +2422,8 @@ special | adj. | 特別的 | Today is a special day. |
 specialist | n. | 專家、專科醫師 | You should see a heart specialist. |
 specially | adv. | 特別地、專門地 | The cake was specially made for her. |
 species | n. | 物種 | Many species live in the reef. | species
+specific | adj. | 特定的、特有的 | Do you have a specific plan? |
+specimen | n. | 標本 | The museum has a rare specimen. |
 speech | n. | 說話、語音、演講 | His speech was clear. |
 speed | n./v. | 速度 | The train moves at high speed. |
 spell | v./n. | 拼寫、咒語 | How do you spell your name? |
@@ -2266,6 +2446,7 @@ stair | n. | 樓梯 | He ran up the stairs. |
 stake | n. | 利害關係（at stake 處於關鍵、瀕臨危險） | Many jobs are at stake. |
 stall | n. | 攤位 | He bought fruit from a market stall. |
 stamp | n./v. | 郵票；蓋章 | Put a stamp on the letter. |
+Stampolidis | 專有名詞 | 姓氏：Stampolidis（文中館長的姓） | | | ˌstɑmpoˈliðis
 Stan | 專有名詞 | 名字：Stan（文中狗的名字） | |
 stand | v./n. | 站立 | Please stand behind the line. | stood
 standard | adj./n. | 標準的、標準 | This is the standard size. |
@@ -2278,6 +2459,7 @@ statin | n. | 他汀類藥物（降膽固醇藥） | The doctor recommended a st
 station | n. | 站（space station 太空站） | I will meet you at the station. |
 statistically | adv. | 統計上 | The result was statistically significant. |
 stay | v. | 停留、保持 | Stay calm. |
+steadily | adv. | 穩定地 | Prices rose steadily. |
 steal | v. | 偷竊 | Someone stole my bike. | stole,stolen
 stem | n./v. | 莖 | The flower has a long stem. |
 step | n./v. | 步驟 | The first step is to call us. |
@@ -2295,7 +2477,9 @@ story | n. | 故事 | He told us a story. |
 strange | adj. | 奇怪的 | I heard a strange sound. |
 stranger | n. | 陌生人、（no stranger to）對……不陌生 | A stranger asked me for help. |
 straw | n. | 吸管；稻草 | She drank the juice through a straw. |
+stream | n. | 小溪 | We sat beside the stream. |
 street | n. | 街道 | The street is busy. |
+strengthen | v. | 加強 | Exercise strengthens the heart. |
 stress | v./n. | 強調；壓力 | The teacher stressed this point. |
 strict | adj. | 嚴格的 | The school has strict rules. |
 strictly | adv. | 嚴格地 | Smoking is strictly forbidden. |
@@ -2330,6 +2514,7 @@ sun | n. | 太陽 | The sun is hot. |
 Sunday | n. | 星期日 | We rest on Sunday. |
 sunlight | n. | 陽光 | Plants need sunlight. |
 superior | adj. | 較優越的 | This model is superior to the old one. |
+supermarket | n. | 超市 | The supermarket is near my home. |
 supernova | n. | 超新星（恆星爆炸） | The supernova was very bright. | | ˌsupɚˈnovə
 supervise | v. | 監督、指導 | She supervises ten workers. |
 supervision | n. | 監督 | Children can swim here under supervision. |
@@ -2349,6 +2534,7 @@ surprising | adj. | 令人驚訝的 | The result was surprising. |
 surprisingly | adv. | 令人驚訝地 | The test was surprisingly easy. |
 survey | n./v. | 問卷調查 | The survey has ten questions. |
 survive | v. | 存活、延續下去 | The plant survived the winter. |
+sustain | v. | 維持、持續 | It is hard to sustain this speed. |
 sustainable | adj. | 永續的 | We need sustainable energy. |
 sweat | n./v. | 汗水、流汗 | Sweat ran down his face. |
 Sweden | 專有名詞 | 瑞典 | |
@@ -2370,6 +2556,7 @@ talk | n./v. | 演講、談話 | She gave a talk on health. |
 tall | adj. | 高的 | The building is very tall. |
 Tallinn | 專有名詞 | 塔林（愛沙尼亞首都） | | | ˈtɑlɪn
 Tan | 專有名詞 | 名字：Tan（文中研究人員的名字） | |
+tape | n. | 錄影帶、膠帶 | We watched an old tape. |
 target | n. | 目標 | The target is easy to see. |
 Tarlie | 專有名詞 | 名字：Tarlie（文中狗的名字） | |
 task | n. | 任務、工作 | This task takes an hour. |
@@ -2379,6 +2566,7 @@ teach | v. | 教導 | He teaches math. | taught
 teacher | n. | 老師 | Our teacher is very kind. |
 team | n. | 團隊 | Our team won. |
 Techlicious | 專有名詞 | 美國科技新聞網站 | | | tɛkˈlɪʃəs
+technical | adj. | 技術的 | We had a technical problem. |
 technician | n. | 技術人員 | The technician fixed the computer. |
 technique | n. | 技巧、技法 | She learned a new painting technique. |
 technology | n. | 科技、技術 | Technology changes quickly. |
@@ -2394,6 +2582,7 @@ ten | num. | 十 | I have ten fingers. |
 tend | v. | 往往、傾向（與 to 連用） | Prices tend to rise in summer. |
 tennis | n. | 網球 | She plays tennis well. |
 tens | n. | 數十（tens of millions 指數千萬） | Tens of people waited outside. |
+tentative | adj. | 初步的、未確定的 | We have a tentative plan. |
 term | n. | 用語；學期 | This is a medical term. |
 test | n./v. | 測試、測驗 | They tested the new car. |
 testing | n. | 測試 | The product needs more testing. |
@@ -2434,6 +2623,8 @@ throughout | prep./adv. | 遍及、從頭到尾 | It rained throughout the day. 
 throw | v. | 丟、扔（throw away 丟掉） | Do not throw trash here. | threw,thrown
 Thursday | n. | 星期四 | The shop is closed on Thursday. |
 ticket | n. | 票 | I bought two tickets. |
+tie | n./v. | 關係、連結、綁 | The two cities have close ties. |
+Tigranes | 專有名詞 | 提格蘭（Tigranes the Great 指古代亞美尼亞國王提格蘭大帝） | | | tɪˈɡrenɪz
 TikTok | 專有名詞 | 短影音平臺 TikTok | | | ˈtɪkˌtɑk
 time | n. | 時間；倍、次 | What time is it? |
 tingle | v. | 感到刺麻 | My fingers tingle in the cold. |
@@ -2530,6 +2721,7 @@ unexpected | adj. | 意外的 | We had an unexpected guest. |
 unfinished | adj. | 未完成的 | He left the work unfinished. |
 unfortunately | adv. | 不幸地、可惜 | Unfortunately, the shop is closed. |
 uniform | n. | 制服 | Nurses wear a uniform. |
+unit | n. | 單位 | A meter is a unit of length. |
 united | adj. | 聯合的、團結的（the United States 美國） | We are united on this issue. |
 university | n. | 大學 | She studies at a university. |
 unknown | adj. | 未知的 | The cause is unknown. |
@@ -2545,6 +2737,8 @@ unusually | adv. | 異常地、不尋常地 | It is unusually hot today. |
 unwanted | adj. | 不想要的 | Delete unwanted files. |
 up | adv./prep. | 向上 | Look up at the sky. |
 update | n./v. | 更新 | Is there any update? |
+upper | adj. | 上面的、上部的 | The upper floor is quiet. |
+Urartu | 專有名詞 | 烏拉爾圖（古代王國，位於今亞美尼亞一帶） | | | uˈrɑrtu
 urine | n. | 尿液 | The doctor tested his urine. |
 US | 專有名詞 | 美國 | | | ˌjuˈɛs
 us | pron. | 我們（受格） | Come with us. |
@@ -2558,6 +2752,7 @@ vacuum | n. | 真空 | Sound cannot travel in a vacuum. |
 vagus | adj. | 迷走神經的（vagus nerve） | The vagus nerve is very long. | | ˈveɡəs
 valuable | adj. | 有價值的、珍貴的 | This ring is valuable. |
 value | v./n. | 重視；價值 | I value your advice. |
+variant | n. | 變異、變體 | Doctors found a new variant. |
 various | adj. | 各種的 | We sell various kinds of tea. |
 vary | v. | 不同、變化 | Prices vary from shop to shop. |
 Vatican | 專有名詞 | 梵蒂岡 | |
@@ -2575,6 +2770,7 @@ view | n./v. | 景色、看法、觀看 | The view is beautiful. |
 viewing | n. | 觀賞、參觀 | The house is open for viewing. |
 violence | n. | 暴力 | We must stop the violence. |
 Violini | 專有名詞 | 姓氏：Violini（文中修復師的姓） | |
+virgin | n. | 處女（the Virgin Mary 聖母瑪利亞） | The painting shows the Virgin Mary. |
 Virginia | 專有名詞 | 維吉尼亞州（美國） | |
 virus | n. | 病毒 | The virus spreads quickly. |
 visible | adj. | 看得見的 | The moon is visible tonight. |
@@ -2609,6 +2805,7 @@ weapon | n. | 武器 | No weapons are allowed in the building. |
 wear | v. | 穿、戴 | She is wearing a blue coat. | wore,worn
 wearable | adj./n. | 可穿戴的 | He bought a wearable device. |
 weather | n. | 天氣 | The weather is nice. |
+web | n. | 網路、網 | I found the answer on the web. |
 website | n. | 網站 | Visit our website. |
 Wednesday | n. | 星期三 | The class is on Wednesday. |
 week | n. | 週、星期 | I exercise twice a week. |
@@ -2641,6 +2838,7 @@ whose | pron. | 誰的；（關係代名詞）其 | Whose bag is this? |
 why | adv. | 為什麼 | Why are you late? |
 wide | adj. | 寬的、廣泛的 | The river is wide. |
 widely | adv. | 廣泛地 | English is widely spoken. |
+widespread | adj. | 普遍的、廣布的 | The disease was widespread. |
 width | n. | 寬度 | Measure the width of the door. |
 wife | n. | 妻子 | His wife is a doctor. | wives
 wild | adj./n. | 野生的、野外 | We saw wild birds. |
@@ -2683,19 +2881,23 @@ writer | n. | 作家 | She is a famous writer. |
 wrong | adj. | 錯誤的（go wrong 出問題） | You have the wrong number. |
 Wu | 專有名詞 | 姓氏：吳 | |
 X | n. | 字母 X（X-ray 指 X 光） | The doctor looked at the X-ray. | | ɛks
+xAI | 專有名詞 | 美國人工智慧公司 xAI | | | ˌɛksˌeˈaɪ
 Xiamen | 專有名詞 | 廈門（中國福建的城市） | | | ʃjɑˈmʌn
 XIV | num. | 十四（羅馬數字，稱號中讀作 the fourteenth） | Louis XIV was a king of France. | | ðə ˌfɔrˈtinθ
 Yang | 專有名詞 | 人名：Yang Hong，化學學者 | |
 Yantrasast | 專有名詞 | 姓氏：Yantrasast | |
 year | n. | 年 | I am thirty years old. |
 yellow | adj./n. | 黃色的 | She has a yellow bag. |
+Yerevan | 專有名詞 | 葉里溫（亞美尼亞首都） | | | ˌjɛrəˈvɑn
 yes | adv. | 是、對 | Yes, I can help you. |
 yesterday | adv./n. | 昨天 | I met him yesterday. |
 yet | adv./conj. | 還（沒）；然而 | He has not arrived yet. |
 yogurt | n. | 優格 | I eat yogurt for breakfast. |
+Yohan | 專有名詞 | 名字：Yohan | | | jɔˈɑn
 you | pron. | 你、你們 | You are kind. |
 young | adj. | 年輕的 | The young man helped me. |
 your | pron. | 你的 | Is this your bag? | yours
+Yunnan | 專有名詞 | 雲南（中國的省） | | | ˌjuˈnɑn
 Zenon | 專有名詞 | 人名：芝諾（古埃及的莊園管理人） | | | ˈzinɑn
 zone | n. | 區域 | This is a school zone. |
 zoo | n. | 動物園 | We went to the zoo. |
