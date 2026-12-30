@@ -1,0 +1,226 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "The Pope Has a New Puppy Named Max",
+ "titleZh": "教宗有了一隻新的小狗，名叫 Max",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/29/pawntiff-maximus-pope-leo-xiv-welcomes-a-chow-chow-dog-into-the-vatican",
+  "date": "2026-12-29"
+ },
+ "paragraphs": [
+  {
+   "en": "There is a new face at the Vatican. His name is Max, and he is a six-month-old dog. Someone gave Max to Pope Leo as a gift, but we do not know who.",
+   "zh": "梵蒂岡來了一位新成員。他叫 Max，是一隻六個月大的狗。有人把 Max 當成禮物送給教宗良，但我們不知道是誰送的。"
+  },
+  {
+   "en": "Max is a Chow Chow. These dogs have thick hair around their heads, so they look a little like lions. They come from northern China. Long ago, they worked as guard dogs. They also hunted and pulled sleds.",
+   "zh": "Max 是一隻鬆獅犬。這種狗的頭部周圍有厚厚的毛，看起來有點像獅子。牠們來自中國北方，很久以前擔任看門狗，也會打獵和拉雪橇。"
+  },
+  {
+   "en": "Now the Vatican has shared photos of the puppy. One is from Christmas Day. Another shows him on a walk outside. Reports say that the pope called Max a special little friend.",
+   "zh": "現在，梵蒂岡公開了這隻小狗的照片。其中一張是在聖誕節當天拍的，另一張是牠在戶外散步的樣子。報導說，教宗稱 Max 是「特別的小朋友」。"
+  },
+  {
+   "en": "Max will live in the pope's palace, and nuns will help to take care of him. He will also go with the pope on weekly trips to his summer house, Italian reports say.",
+   "zh": "Max 會住在教宗的宮殿裡，修女會幫忙照顧牠。義大利媒體報導，牠也會跟著教宗每週前往夏季別墅。"
+  },
+  {
+   "en": "It is not common for a pope to have a pet. One pope, who died in 1958, is said to have kept small birds. Another, who died in 1978, did not allow pets in the palace at all.",
+   "zh": "教宗養寵物並不常見。據說有一位在 1958 年過世的教宗養過小鳥。另一位在 1978 年過世的教宗，則完全不准宮殿裡有寵物。"
+  }
+ ],
+ "cloze": "Hi Sam,\nI am going to visit my aunt this weekend. Can you take care (5) my dog? He eats two times a day, and he likes to go (6) a walk every evening.\nThanks,\nLucy",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "My dog is hungry. Can you ____ him some food?",
+   "options": [
+    "gives",
+    "give",
+    "gave",
+    "giving"
+   ],
+   "answer": 1,
+   "explain": "Can you 後面接原形動詞。",
+   "notes": [
+    "can 後面不能接加 s 的動詞。",
+    "can 加原形動詞，正確。",
+    "can 後面不能接過去式。",
+    "can 後面不能接動名詞形式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This is ____ dog. Its name is Lucky.",
+   "options": [
+    "we",
+    "us",
+    "our",
+    "ours"
+   ],
+   "answer": 2,
+   "explain": "名詞 dog 前面用所有格 our。",
+   "notes": [
+    "we 是主詞，不能放在名詞前。",
+    "us 是受詞，不能放在名詞前。",
+    "our 表示「我們的」，正確。",
+    "ours 後面不能再接名詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "I took many ____ with my new phone.",
+   "options": [
+    "photos",
+    "photo",
+    "a photo",
+    "the photo"
+   ],
+   "answer": 0,
+   "explain": "many 後面接複數名詞。",
+   "notes": [
+    "many photos 是複數，正確。",
+    "many 後面不能接單數。",
+    "many 後面不能再加 a。",
+    "many 後面不能再加 the 和單數名詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "We ____ to the zoo last Sunday.",
+   "options": [
+    "go",
+    "goes",
+    "going",
+    "went"
+   ],
+   "answer": 3,
+   "explain": "last Sunday 是過去時間，用過去式 went。",
+   "notes": [
+    "go 是現在式。",
+    "goes 是現在式，也不能配 we。",
+    "少了 be 動詞，時間也不對。",
+    "went 是過去式，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "at",
+    "of",
+    "on",
+    "to"
+   ],
+   "answer": 1,
+   "explain": "take care of 表示「照顧」。",
+   "notes": [
+    "take care 後面不用 at。",
+    "take care of 是固定用法，正確。",
+    "take care 後面不用 on。",
+    "take care 後面不用 to 接照顧的對象。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "for",
+    "by",
+    "from",
+    "of"
+   ],
+   "answer": 0,
+   "explain": "go for a walk 表示「去散步」。",
+   "notes": [
+    "go for a walk 是固定用法，正確。",
+    "沒有 go by a walk 這種說法。",
+    "沒有 go from a walk 這種說法。",
+    "沒有 go of a walk 這種說法。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who gave Max to the pope?",
+   "options": [
+    "A nun",
+    "A lion keeper",
+    "The article does not say",
+    "A man from China"
+   ],
+   "answer": 2,
+   "explain": "第一段說不知道是誰送的。",
+   "notes": [
+    "修女是幫忙照顧牠的人。",
+    "文章沒有這樣說。",
+    "和第一段一致，正確。",
+    "中國北方是這種狗的原產地。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why does Max look a little like a lion?",
+   "options": [
+    "He is very big.",
+    "He is yellow.",
+    "He makes loud noises.",
+    "He has thick hair around his head."
+   ],
+   "answer": 3,
+   "explain": "第二段說這種狗頭部周圍有厚厚的毛。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有提到顏色。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Where will Max live?",
+   "options": [
+    "In a zoo",
+    "In the pope's palace",
+    "On a farm",
+    "At a school in Italy"
+   ],
+   "answer": 1,
+   "explain": "第四段說牠會住在教宗的宮殿裡。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the pope who died in 1978?",
+   "options": [
+    "He did not allow pets in the palace.",
+    "He had ten dogs.",
+    "He was from China.",
+    "He kept small birds."
+   ],
+   "answer": 0,
+   "explain": "最後一段說他不准宮殿裡有寵物。",
+   "notes": [
+    "和最後一段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "養小鳥的是 1958 年過世的教宗。"
+   ]
+  }
+ ],
+ "senses": {
+  "there": "（there be）有",
+  "face": "面孔（a new face 新成員）",
+  "look": "看起來",
+  "work": "擔任、工作",
+  "report": "報導",
+  "call": "稱呼",
+  "care": "照顧（take care of）",
+  "keep": "飼養"
+ }
+}

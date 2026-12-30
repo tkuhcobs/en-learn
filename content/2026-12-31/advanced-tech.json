@@ -1,0 +1,240 @@
+{
+ "level": "advanced",
+ "topic": "tech",
+ "title": "Famous Velociraptor Fossils May Belong to Four Different Species",
+ "titleZh": "著名的迅猛龍化石，可能分屬四個不同物種",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+  "date": "2026-12-29"
+ },
+ "paragraphs": [
+  {
+   "en": "Few dinosaurs are as famous as Velociraptor, yet scientists may have misunderstood its fossils for decades. A study published in December in the Proceedings of the National Academy of Sciences concludes that fossils once assigned to a single species, Velociraptor mongoliensis, actually represent four. Three of them are new to science.",
+   "zh": "很少有恐龍像迅猛龍那麼有名，但科學家可能誤解了牠的化石數十年。一項十二月發表在《美國國家科學院院刊》的研究認為，過去歸為單一物種「蒙古迅猛龍」的化石，其實代表四個物種，其中三個是科學上的新物種。"
+  },
+  {
+   "en": "Deciding where one extinct species ends and another begins is surprisingly difficult. Skeletons change considerably during growth, so a young dinosaur may look very different from an adult of the same species. Differences can also reflect sex or individual variation. Before the early 1900s, researchers often named new species on the basis of little evidence. Later, standards became stricter, and differences between skeletons were more often explained as growth or variation.",
+   "zh": "要判斷一個已滅絕物種和另一個物種的界線，其實出乎意料地困難。骨骼在成長過程中會大幅改變，因此年幼的恐龍看起來可能和同種的成年恐龍很不一樣。差異也可能來自性別或個體變異。二十世紀初以前，研究人員常憑很少的證據就命名新物種。後來標準變得更嚴格，骨骼之間的差異則更常被解釋為成長或變異。"
+  },
+  {
+   "en": "Lead author James Napoli of Stony Brook University believes that the field has gone too far in that direction. He suggests that the resulting errors could be as serious as treating lions, tigers and leopards as one species of big cat.",
+   "zh": "第一作者、石溪大學的 James Napoli 認為，這個領域在這個方向上走得太遠了。他指出，由此產生的錯誤，可能就像把獅子、老虎和豹當成同一種大型貓科動物那樣嚴重。"
+  },
+  {
+   "en": "The new work builds on Napoli's earlier research into features that form before birth, such as the positions of nerves and blood vessels in the skull. These features remain stable as an animal grows and vary little within a species. The team also built a statistical algorithm that searches for boundaries between species, using patterns of variation observed in living animals.",
+   "zh": "這項新研究以 Napoli 先前的研究為基礎，著眼於出生前就形成的特徵，例如頭骨中神經和血管的位置。這些特徵在動物成長過程中保持穩定，在同一物種內的差異也很小。團隊還建立了一套統計演算法，利用在現存動物身上觀察到的變異模式，尋找物種之間的界線。"
+  },
+  {
+   "en": "Most of the fossils came from the Gobi Desert in Mongolia, where American and Mongolian scientists carried out joint expeditions in the 1990s. Two of the new species remain in the genus Velociraptor. The third, Pterolestes fenex, has been placed in a genus of its own. Its first name comes from ancient Greek and means \"feather thief\" or \"wing thief.\"",
+   "zh": "大部分的化石來自蒙古的戈壁沙漠，美國和蒙古的科學家曾於 1990 年代在當地聯合考察。其中兩個新物種仍歸在迅猛龍屬，第三個 Pterolestes fenex 則獨立成為一個新的屬。牠的屬名來自古希臘文，意思是「羽毛小偷」或「翅膀小偷」。"
+  },
+  {
+   "en": "Not every fossil has received a new label. A celebrated specimen that preserves a Velociraptor in combat with another dinosaur keeps its original name.",
+   "zh": "並不是每件化石都換了新名字。有一件著名的標本，保存了一隻迅猛龍和另一隻恐龍搏鬥的模樣，仍然沿用原來的名稱。"
+  },
+  {
+   "en": "The results suggest that dinosaur diversity may have been underestimated and that other species could be hiding in plain sight. Even so, the method depends on what is known about modern animals. Co-author Mark Powers expects it to improve as more data are added, and the team plans to apply it to other dinosaurs.",
+   "zh": "研究結果顯示，恐龍的多樣性可能被低估了，或許還有其他物種就藏在我們眼前。儘管如此，這個方法仍取決於我們對現代動物的了解。共同作者 Mark Powers 預期，隨著資料增加，這個方法會更加完善，團隊也計畫把它應用在其他恐龍上。"
+  }
+ ],
+ "cloze": "Dear Professor Grant,\nWe are pleased to inform you that your article has been accepted for publication. Before it is printed, please review the attached file (5) and mark any errors. We would appreciate (6) your corrections no later than January 25.\nSincerely,\nThe Editors",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Not until the 1990s ____ the fossils discovered.",
+   "options": [
+    "were",
+    "did",
+    "have",
+    "had"
+   ],
+   "answer": 0,
+   "explain": "Not until 放在句首，主要子句要倒裝；化石是被發現，用 were。",
+   "notes": [
+    "were the fossils discovered 是倒裝的被動句，正確。",
+    "did 後面要用原形動詞，不能配 discovered。",
+    "have 不能配過去的時間，也少了 been。",
+    "had 後面少了 been，不能表示被動。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The two species are so similar that it is hard to tell them ____.",
+   "options": [
+    "aside",
+    "away",
+    "apart",
+    "across"
+   ],
+   "answer": 2,
+   "explain": "tell apart 表示「分辨、區別」。",
+   "notes": [
+    "沒有 tell aside 表示分辨的用法。",
+    "沒有 tell away 表示分辨的用法。",
+    "tell them apart 表示「分辨兩者」，正確。",
+    "沒有 tell across 表示分辨的用法。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The museum is considering ____ a new hall for its dinosaur collection.",
+   "options": [
+    "to build",
+    "building",
+    "build",
+    "built"
+   ],
+   "answer": 1,
+   "explain": "consider 後面接動名詞。",
+   "notes": [
+    "consider 後面不接 to 加原形動詞。",
+    "considering building 正確。",
+    "consider 後面不接原形動詞。",
+    "consider 後面不接過去式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The discovery had a major ____ on the way scientists classify animals.",
+   "options": [
+    "effective",
+    "effect",
+    "affect",
+    "effectively"
+   ],
+   "answer": 1,
+   "explain": "have an effect on 表示「對……有影響」，需要名詞。",
+   "notes": [
+    "effective 是形容詞。",
+    "effect 是名詞，正確。",
+    "affect 是動詞「影響」。",
+    "effectively 是副詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "careful",
+    "care",
+    "carefulness",
+    "carefully"
+   ],
+   "answer": 3,
+   "explain": "修飾動詞 review，用副詞。",
+   "notes": [
+    "careful 是形容詞，不能修飾 review。",
+    "care 在這裡不能修飾 review。",
+    "carefulness 是名詞。",
+    "carefully 表示「仔細地」，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "to receive",
+    "received",
+    "receiving",
+    "receive"
+   ],
+   "answer": 2,
+   "explain": "appreciate 後面接動名詞。",
+   "notes": [
+    "appreciate 後面不接 to 加原形動詞。",
+    "appreciate 後面不接過去式。",
+    "appreciate receiving 正確。",
+    "appreciate 後面不接原形動詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the study conclude?",
+   "options": [
+    "Velociraptor never existed.",
+    "The fossils are all fake.",
+    "Dinosaurs were closely related to lions.",
+    "Fossils placed in one species belong to four."
+   ],
+   "answer": 3,
+   "explain": "第一段說原本歸為一個物種的化石其實代表四個物種。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "獅子只是用來比喻分類錯誤。",
+    "和第一段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why does Napoli mention lions, tigers and leopards?",
+   "options": [
+    "To show how serious classification errors could be",
+    "To describe animals of the Gobi Desert",
+    "To explain how dinosaurs hunted",
+    "To name three new species"
+   ],
+   "answer": 0,
+   "explain": "第三段用牠們比喻分類錯誤可能有多嚴重。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有談狩獵方式。",
+    "新物種都是恐龍。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why are the positions of nerves and blood vessels useful?",
+   "options": [
+    "They change every year.",
+    "They can be seen only in adults.",
+    "They remain stable as an animal grows.",
+    "They show what an animal ate."
+   ],
+   "answer": 2,
+   "explain": "第四段說這些特徵在成長過程中保持穩定。",
+   "notes": [
+    "第四段說它們保持穩定。",
+    "這些特徵在出生前就形成。",
+    "和第四段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is indicated about the method?",
+   "options": [
+    "It has been used on every known dinosaur.",
+    "It may improve as more data become available.",
+    "It was invented in ancient Greece.",
+    "It works only on complete skeletons."
+   ],
+   "answer": 1,
+   "explain": "最後一段說隨著資料增加，方法會更完善。",
+   "notes": [
+    "團隊才計畫應用到其他恐龍。",
+    "和最後一段一致，正確。",
+    "古希臘文只和名字有關。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "study": "研究",
+  "look": "看起來",
+  "lead": "主要的（lead author 第一作者）",
+  "too": "太、過於",
+  "far": "遠（go too far 走過頭）",
+  "suggest": "指出；顯示",
+  "treat": "視為",
+  "work": "研究",
+  "feature": "特徵",
+  "form": "形成",
+  "vessel": "血管（blood vessel）",
+  "place": "歸入",
+  "keep": "保留",
+  "apply": "應用（apply to）"
+ }
+}

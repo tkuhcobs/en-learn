@@ -1,0 +1,236 @@
+{
+ "level": "intermediate",
+ "topic": "culture",
+ "title": "Volunteering in America Reaches a Record High",
+ "titleZh": "美國志工人數創下新高",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+  "date": "2026-12-28"
+ },
+ "paragraphs": [
+  {
+   "en": "More Americans are giving their time to help others. According to a new report, 83.8 million people in the US volunteered through an organization in 2025. That is nearly one in three Americans, and it was the strongest year on record for this kind of volunteering.",
+   "zh": "越來越多美國人付出時間幫助他人。根據一份新報告，2025 年美國有 8,380 萬人透過組織擔任志工，將近每三個美國人就有一人。就這類志工服務來說，這是有紀錄以來成績最好的一年。"
+  },
+  {
+   "en": "The volunteers worked in many kinds of places, including food banks, schools, hospitals and shelters. Together, they gave 5.5 billion hours of service. The value of that work was estimated at about 198 billion dollars.",
+   "zh": "志工服務的地方很多，包括食物銀行、學校、醫院和收容所。他們總共付出了 55 億小時，這些工作的價值估計約為 1,980 億美元。"
+  },
+  {
+   "en": "Not all help goes through an organization, however. The study also looked at informal help, such as running errands for neighbors, looking after their children or lending a hand with everyday tasks. About 143.7 million people helped their neighbors in this way.",
+   "zh": "不過，並不是所有的幫助都透過組織進行。這項研究也調查了非正式的協助，例如替鄰居跑腿、幫忙照顧他們的孩子，或在日常事務上出一份力。大約有 1 億 4,370 萬人以這種方式幫助鄰居。"
+  },
+  {
+   "en": "The results were not the same in every part of the country. Rhode Island, a state in the northeast, led the way. Its rate of formal volunteering rose by 13.8 percentage points between 2023 and 2025. Delaware, South Dakota and Maryland also saw large increases. Kentucky, on the other hand, came first for informal help.",
+   "zh": "全國各地的結果並不相同。位於東北部的羅德島州表現最突出，正式志工服務的比率在 2023 年到 2025 年間上升了 13.8 個百分點。德拉瓦州、南達科他州和馬里蘭州也大幅成長。另一方面，肯塔基州則在非正式協助方面排名第一。"
+  },
+  {
+   "en": "Among large cities and the areas around them, Washington, Philadelphia and Dallas had the highest rates of both kinds of help.",
+   "zh": "在大城市及其周邊地區當中，華盛頓、費城和達拉斯在這兩種協助上的比率都最高。"
+  },
+  {
+   "en": "The study is carried out every two years by the US Census Bureau and AmeriCorps, a government agency that supports volunteering. Mary Hyde of AmeriCorps said that the research tells a powerful story about the nation. The article does not explain why the numbers rose, but it shows that helping others is still a big part of American life.",
+   "zh": "這項研究每兩年進行一次，由美國人口普查局和支持志工服務的政府機構 AmeriCorps 共同執行。AmeriCorps 的 Mary Hyde 表示，這項研究說出了一個關於這個國家的有力故事。報導沒有說明數字為什麼上升，但它顯示，幫助他人仍然是美國生活中很重要的一部分。"
+  }
+ ],
+ "cloze": "Dear volunteers,\nThank you for helping at the food bank last month. Because of your hard work, we were able to serve (5) 300 families. We will hold a thank-you lunch on January 23. Please let us know (6) you can come.\nCity Food Bank",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Anna spends two hours a week ____ at the library.",
+   "options": [
+    "to volunteer",
+    "volunteer",
+    "volunteered",
+    "volunteering"
+   ],
+   "answer": 3,
+   "explain": "spend 加時間，後面接動名詞。",
+   "notes": [
+    "spend 時間後面不接 to 加原形動詞。",
+    "spend 時間後面不接原形動詞。",
+    "spend 時間後面不接過去式。",
+    "spend two hours volunteering 正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The number of volunteers ____ every year.",
+   "options": [
+    "are growing",
+    "grow",
+    "is growing",
+    "have grown"
+   ],
+   "answer": 2,
+   "explain": "The number of 當主詞，動詞用單數。",
+   "notes": [
+    "主詞是 The number，不能用 are。",
+    "主詞是單數，動詞要加 s。",
+    "is growing 配單數主詞，正確。",
+    "主詞是單數，不能用 have。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "We need someone ____ can speak Spanish.",
+   "options": [
+    "who",
+    "whose",
+    "which",
+    "whom"
+   ],
+   "answer": 0,
+   "explain": "先行詞是人，在子句中當主詞，用 who。",
+   "notes": [
+    "who 代替 someone 當主詞，正確。",
+    "whose 後面要接名詞。",
+    "which 用於事物。",
+    "whom 是受詞，不能當 can speak 的主詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The shelter was full, ____ the staff found room for one more family.",
+   "options": [
+    "or",
+    "yet",
+    "unless",
+    "because of"
+   ],
+   "answer": 1,
+   "explain": "已經客滿卻還找到位子，前後相反，用 yet。",
+   "notes": [
+    "or 表示「或者」，語意不通。",
+    "yet 表示「然而」，正確。",
+    "unless 表示「除非」，語意不通。",
+    "because of 後面不能接完整句子。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "as",
+    "more",
+    "than",
+    "over"
+   ],
+   "answer": 3,
+   "explain": "over 300 表示「超過 300」。",
+   "notes": [
+    "as 單獨放在數字前，語意不通。",
+    "more 後面少了 than。",
+    "than 前面少了 more。",
+    "over 300 families 表示超過 300 個家庭，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "what",
+    "unless",
+    "if",
+    "about"
+   ],
+   "answer": 2,
+   "explain": "「是否能來」用 if。",
+   "notes": [
+    "what 後面的句子不能是完整的。",
+    "unless 表示「除非」，語意不通。",
+    "if 表示「是否」，正確。",
+    "about 後面不能這樣接句子。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the article mainly about?",
+   "options": [
+    "How to find a job in a hospital",
+    "A record year for volunteering in the US",
+    "A new food bank in Dallas",
+    "Why people move to Rhode Island"
+   ],
+   "answer": 1,
+   "explain": "整篇在說 2025 年美國志工服務創下紀錄。",
+   "notes": [
+    "文章沒有談找工作。",
+    "和全文主旨一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有談搬家。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Which is an example of informal help?",
+   "options": [
+    "Looking after a neighbor's children",
+    "Paying taxes",
+    "Working at a food bank through an organization",
+    "Writing a government report"
+   ],
+   "answer": 0,
+   "explain": "第三段舉的例子包括幫鄰居照顧孩子。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有提到繳稅。",
+    "透過組織服務屬於正式志工。",
+    "文章沒有把它列為協助。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Which state came first for informal help?",
+   "options": [
+    "Delaware",
+    "Maryland",
+    "Rhode Island",
+    "Kentucky"
+   ],
+   "answer": 3,
+   "explain": "第四段說肯塔基州在非正式協助方面排名第一。",
+   "notes": [
+    "德拉瓦州是正式志工比率大幅成長的州。",
+    "馬里蘭州是正式志工比率大幅成長的州。",
+    "羅德島州是在正式志工方面領先。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How often is the study done?",
+   "options": [
+    "Every month",
+    "Every year",
+    "Every two years",
+    "Every ten years"
+   ],
+   "answer": 2,
+   "explain": "最後一段說研究每兩年進行一次。",
+   "notes": [
+    "和文章不符。",
+    "和文章不符。",
+    "和最後一段一致，正確。",
+    "和文章不符。"
+   ]
+  }
+ ],
+ "senses": {
+  "time": "時間",
+  "report": "報告",
+  "kind": "種類",
+  "work": "工作；服務",
+  "place": "地方",
+  "value": "價值",
+  "study": "研究",
+  "look": "調查、檢視（look at）；照顧（look after）",
+  "way": "方式；（lead the way 領先）",
+  "part": "地區；部分",
+  "state": "州",
+  "lead": "領先（lead the way）",
+  "rate": "比率",
+  "support": "支持"
+ }
+}

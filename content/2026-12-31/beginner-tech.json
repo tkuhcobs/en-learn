@@ -1,0 +1,229 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "Dead Ants Stay on Plants for Months",
+ "titleZh": "死掉的螞蟻，在植物上停留好幾個月",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+  "date": "2026-12-29"
+ },
+ "paragraphs": [
+  {
+   "en": "In the forests of Borneo, a strange fungus kills ants. A fungus is a living thing, like a mushroom. This kind even gave ideas to the makers of The Last of Us, a TV show about zombies.",
+   "zh": "在婆羅洲的森林裡，有一種奇怪的真菌會殺死螞蟻。真菌是一種生物，例如蘑菇。這種真菌甚至啟發了殭屍影集《最後生還者》的創作者。"
+  },
+  {
+   "en": "The fungus gets inside an ant and changes how it acts. The ant climbs a plant, holds on to it, and dies. Later, a thin stalk grows out of its head. Tiny spores come out and can make other ants sick.",
+   "zh": "這種真菌會進入螞蟻體內，改變牠的行為。螞蟻會爬上植物、緊緊抓住，然後死去。之後，牠的頭上會長出一根細細的柄，並釋放出微小的孢子，讓其他螞蟻也生病。"
+  },
+  {
+   "en": "How long do the dead ants stay there? To find out, scientists went to three small parts of the forest. They checked the plants seven times in ten months.",
+   "zh": "死掉的螞蟻會在那裡停留多久？為了找出答案，科學家前往森林裡的三小塊區域，在十個月內檢查了植物七次。"
+  },
+  {
+   "en": "The answer surprised them. Dead animals usually break down fast in a hot, wet forest. But some ants were still there after at least ten months. They stayed longer than other small animals with this kind of sickness.",
+   "zh": "答案讓他們很驚訝。在又熱又溼的森林裡，動物死後通常很快就會分解。但有些螞蟻過了至少十個月還在原處，比其他得了這類疾病的小動物停留得更久。"
+  },
+  {
+   "en": "So one visit to a forest may give the wrong idea. If scientists count old dead ants, the problem may look bigger than it really is.",
+   "zh": "所以，只去森林一次，可能會得到錯誤的印象。如果科學家把很久以前死掉的螞蟻也算進去，問題看起來可能會比實際上更嚴重。"
+  }
+ ],
+ "cloze": "Hi Ben,\nOur class is going to the forest park (5) Friday. Please wear long pants, because there are many insects. Also, please remember (6) some water.\nMs. Hall",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Look! The ant is ____ up the tree.",
+   "options": [
+    "climb",
+    "climbs",
+    "climbed",
+    "climbing"
+   ],
+   "answer": 3,
+   "explain": "Look! 表示正在發生，用 is climbing。",
+   "notes": [
+    "is 後面不能接原形動詞。",
+    "is 後面不能接加 s 的動詞。",
+    "is climbed 表示「被爬」，語意不通。",
+    "is climbing 表示正在爬，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "An elephant is ____ than a dog.",
+   "options": [
+    "bigger",
+    "big",
+    "biggest",
+    "the big"
+   ],
+   "answer": 0,
+   "explain": "有 than，用比較級 bigger。",
+   "notes": [
+    "bigger 是比較級，正確。",
+    "big 是原級，不能配 than。",
+    "biggest 是最高級，不能配 than。",
+    "the big 不是比較級，不能配 than。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "There are five ____ on the leaf.",
+   "options": [
+    "ant",
+    "ants",
+    "an ant",
+    "the ant"
+   ],
+   "answer": 1,
+   "explain": "five 後面接複數名詞。",
+   "notes": [
+    "five 後面要用複數。",
+    "five ants 是複數，正確。",
+    "five 後面不能再加 an。",
+    "five 後面不能再加 the。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "She was sick, ____ she did not go to school.",
+   "options": [
+    "but",
+    "or",
+    "so",
+    "because"
+   ],
+   "answer": 2,
+   "explain": "生病是原因，沒上學是結果，用 so。",
+   "notes": [
+    "but 表示相反，語意不通。",
+    "or 表示「或者」，語意不通。",
+    "so 表示「所以」，正確。",
+    "because 後面接原因，這裡是結果。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "at",
+    "on",
+    "in",
+    "from"
+   ],
+   "answer": 1,
+   "explain": "星期幾前面用 on。",
+   "notes": [
+    "at 用在時刻前面。",
+    "on 用在星期前面，正確。",
+    "in 用在月份或年份前面。",
+    "from 表示「從……開始」，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "to bring",
+    "bring",
+    "brought",
+    "brings"
+   ],
+   "answer": 0,
+   "explain": "提醒別人記得去做某事，用 remember to 加原形動詞。",
+   "notes": [
+    "remember to bring 表示記得要帶，正確。",
+    "少了 to。",
+    "remember 後面不接過去式。",
+    "remember 後面不接加 s 的動詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the sick ant do before it dies?",
+   "options": [
+    "It goes into the water.",
+    "It builds a new home.",
+    "It eats a mushroom.",
+    "It climbs a plant and holds on to it."
+   ],
+   "answer": 3,
+   "explain": "第二段說螞蟻會爬上植物並緊緊抓住。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How many times did the scientists check the plants?",
+   "options": [
+    "Three",
+    "Six",
+    "Seven",
+    "Ten"
+   ],
+   "answer": 2,
+   "explain": "第三段說十個月內檢查了七次。",
+   "notes": [
+    "三是區域的數量。",
+    "文章沒有這個數字。",
+    "和第三段一致，正確。",
+    "十是月數。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What surprised the scientists?",
+   "options": [
+    "The ants were very big.",
+    "Some dead ants stayed for a long time.",
+    "The forest was cold.",
+    "There were no plants."
+   ],
+   "answer": 1,
+   "explain": "第四段說有些死掉的螞蟻過了至少十個月還在。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第四段一致，正確。",
+    "第四段說森林又熱又溼。",
+    "科學家檢查的就是植物。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why may one visit give the wrong idea?",
+   "options": [
+    "Some of the ants may have died long ago.",
+    "The ants run too fast.",
+    "It always rains there.",
+    "The plants are too tall."
+   ],
+   "answer": 0,
+   "explain": "第五段說把很久以前死掉的螞蟻算進去，問題會看起來更大。",
+   "notes": [
+    "和第五段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "plant": "植物",
+  "kind": "種類",
+  "last": "最後的（The Last of Us 影集《最後生還者》）",
+  "get": "進入（get inside）",
+  "hold": "抓住（hold on to）",
+  "there": "那裡",
+  "part": "部分、區塊",
+  "time": "次（seven times 七次）",
+  "break": "分解（break down）",
+  "count": "計算、算進去",
+  "look": "看起來"
+ }
+}

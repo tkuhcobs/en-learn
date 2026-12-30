@@ -1,0 +1,227 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "Low-Cost Incubators Help Thousands of Tiny Babies",
+ "titleZh": "低成本保溫箱，幫助數千名早產寶寶",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+  "date": "2026-12-29"
+ },
+ "paragraphs": [
+  {
+   "en": "Some babies are born too early. They may need a special warm bed called an incubator. But these machines can cost too much for hospitals in poorer countries.",
+   "zh": "有些寶寶太早出生，可能需要一種特別的保溫床，叫做保溫箱。但對較貧窮國家的醫院來說，這種機器可能太貴。"
+  },
+  {
+   "en": "A group called Medical Open World has made a cheaper one. Its name is the IncuNest. The parts cost only about 350 euros. That is much less than other machines of this kind.",
+   "zh": "一個名為 Medical Open World 的組織做出了比較便宜的保溫箱，叫做 IncuNest。它的材料費只要大約 350 歐元，比其他同類機器便宜很多。"
+  },
+  {
+   "en": "The machine does not need much power. It can even run on a car battery. The team used common electronic parts and 3D printing. This also made the machine lighter.",
+   "zh": "這台機器不需要很多電，甚至可以用汽車電瓶來運轉。團隊使用常見的電子零件和 3D 列印，這也讓機器變得更輕。"
+  },
+  {
+   "en": "Today, 305 of these machines have gone to 37 countries, such as Peru, Senegal and India. They have helped more than 5,000 babies. Before this, some babies might have had only a paper box and a thin blanket.",
+   "zh": "到目前為止，已有 305 台送到秘魯、塞內加爾和印度等 37 個國家，幫助了超過 5,000 名寶寶。在這之前，有些寶寶可能只有一個紙箱和一條薄毯。"
+  },
+  {
+   "en": "Pablo Sánchez Bergasa leads the team. He joined the project in 2017. In 2025, he won a prize for this work, and the king of Spain gave it to him. He tells young people to dream big.",
+   "zh": "帶領團隊的是 Pablo Sánchez Bergasa，他在 2017 年加入這項計畫。2025 年，他因為這項工作得獎，由西班牙國王頒獎給他。他鼓勵年輕人勇敢作大夢。"
+  }
+ ],
+ "cloze": "Dear Ms. Lin,\nThank you (5) your help last week. My baby is healthy now, and we are home. We want to visit you and (6) you some photos of her.\nBest wishes,\nJane",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The baby is sleeping. Please be ____.",
+   "options": [
+    "quiet",
+    "quietly",
+    "quieter than",
+    "quietest"
+   ],
+   "answer": 0,
+   "explain": "be 後面接形容詞 quiet，表示「安靜」。",
+   "notes": [
+    "quiet 是形容詞，正確。",
+    "quietly 是副詞，不能這樣接在 be 後面。",
+    "than 後面少了比較的對象。",
+    "最高級前面要有 the，語意也不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "My sister was born ____ 2015.",
+   "options": [
+    "at",
+    "on",
+    "in",
+    "to"
+   ],
+   "answer": 2,
+   "explain": "年份前面用 in。",
+   "notes": [
+    "at 用在時刻前面。",
+    "on 用在日期或星期前面。",
+    "in 用在年份前面，正確。",
+    "to 表示方向，不能這樣用。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This bag is too heavy. I cannot ____ it.",
+   "options": [
+    "carries",
+    "carry",
+    "carried",
+    "carrying"
+   ],
+   "answer": 1,
+   "explain": "cannot 後面接原形動詞。",
+   "notes": [
+    "cannot 後面不能接加 s 的動詞。",
+    "cannot 加原形動詞，正確。",
+    "cannot 後面不能接過去式。",
+    "cannot 後面不能接動名詞形式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ is the blanket? It is on the bed.",
+   "options": [
+    "Who",
+    "When",
+    "Why",
+    "Where"
+   ],
+   "answer": 3,
+   "explain": "回答 on the bed 是地點，所以用 Where 問。",
+   "notes": [
+    "Who 問人。",
+    "When 問時間。",
+    "Why 問原因。",
+    "Where 問地點，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "at",
+    "for",
+    "with",
+    "of"
+   ],
+   "answer": 1,
+   "explain": "感謝某件事用 thank you for。",
+   "notes": [
+    "thank you 後面不用 at 說明原因。",
+    "thank you for 表示「謝謝你的……」，正確。",
+    "thank you 後面不用 with 說明原因。",
+    "thank you 後面不用 of 說明原因。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "shows",
+    "showed",
+    "show",
+    "showing"
+   ],
+   "answer": 2,
+   "explain": "want to visit and show，兩個動詞都用原形。",
+   "notes": [
+    "to 後面要用原形動詞。",
+    "to 後面不能用過去式。",
+    "show 和 visit 都是原形，正確。",
+    "to 後面不能用 showing。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is an incubator?",
+   "options": [
+    "A warm bed for babies",
+    "A kind of car",
+    "A toy for children",
+    "A hospital in Peru"
+   ],
+   "answer": 0,
+   "explain": "第一段說保溫箱是給寶寶的特別保溫床。",
+   "notes": [
+    "和第一段一致，正確。",
+    "文章只說它可以用汽車電瓶。",
+    "文章沒有這樣說。",
+    "秘魯是收到機器的國家之一。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is good about the IncuNest?",
+   "options": [
+    "It is made of gold.",
+    "It teaches babies to walk.",
+    "It needs a lot of power.",
+    "It costs less than other machines."
+   ],
+   "answer": 3,
+   "explain": "第二段說它比其他同類機器便宜很多。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "第三段說它不需要很多電。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How many countries have the machines gone to?",
+   "options": [
+    "5",
+    "37",
+    "305",
+    "350"
+   ],
+   "answer": 1,
+   "explain": "第四段說送到 37 個國家。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第四段一致，正確。",
+    "305 是機器的數量。",
+    "350 是材料費（歐元）。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who gave Pablo his prize?",
+   "options": [
+    "A baby's mother",
+    "A doctor from India",
+    "The king of Spain",
+    "His teacher"
+   ],
+   "answer": 2,
+   "explain": "第五段說西班牙國王頒獎給他。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第五段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "too": "太（too early 太早）",
+  "call": "稱為",
+  "much": "許多；（比較級前）……得多",
+  "poor": "貧窮的",
+  "part": "零件",
+  "kind": "種類",
+  "light": "輕的",
+  "lead": "帶領",
+  "work": "工作、成果"
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "New Year's Resolutions May Last Longer Than You Think",
+ "titleZh": "新年新希望，可能比你想的更持久",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+  "date": "2026-12-30"
+ },
+ "paragraphs": [
+  {
+   "en": "Many people start January with a promise to change their lives, and it is common to hear that such promises soon fail. However, a new study from Sweden suggests that New Year's resolutions do not deserve their bad reputation.",
+   "zh": "許多人在一月立下改變生活的承諾，而我們也常聽說這些承諾很快就會失敗。不過，瑞典的一項新研究顯示，新年新希望的名聲其實沒有那麼糟。"
+  },
+  {
+   "en": "A team including Per Carlbring asked people about their resolutions every month for a year. Each time, they gave a number from 0 to 100 percent to show how closely they had followed their plan over the last 30 days. Of the 554 people who answered the first questions, 453 completed the final survey.",
+   "zh": "包括 Per Carlbring 在內的研究團隊，連續一年每個月詢問民眾的新年新希望。受訪者每次都用 0 到 100% 的數字，表示過去 30 天自己有多確實地執行計畫。最初回答問題的 554 人當中，有 453 人完成了最後一次調查。"
+  },
+  {
+   "en": "By the end of January, 81 percent said that they were fully or partly keeping their resolution. The figure fell to 67 percent by April and about 59 percent by December. The most popular goals were getting more exercise, losing weight and eating healthier food. Men and women did about equally well.",
+   "zh": "到一月底，81% 的人表示自己完全或部分做到了。這個數字在四月降到 67%，十二月約為 59%。最熱門的目標是多運動、減重和吃得更健康。男性和女性的表現差不多。"
+  },
+  {
+   "en": "One result surprised the researchers. Some people were given common advice, such as asking a friend for support or setting smaller goals along the way. Overall, they did no better than those who received no advice.",
+   "zh": "有一項結果讓研究人員感到意外。有些人得到了常見的建議，例如請朋友支持，或在過程中設定較小的目標。整體而言，他們的表現並沒有比沒得到建議的人更好。"
+  },
+  {
+   "en": "The researchers say that a short break does not mean failure. Carlbring compares a goal to a lighthouse. A sailor may turn from side to side, or even go the wrong way for a while, but the long-term direction is what counts.",
+   "zh": "研究人員表示，短暫中斷並不代表失敗。Carlbring 把目標比喻成燈塔：水手可能會左右轉向，甚至暫時走錯方向，但長期的方向才是最重要的。"
+  },
+  {
+   "en": "The results should be read with care, because people judged their own success and about 100 of them did not finish the study. The team now plans a new study in 2027, in which an AI coach will help people to set goals and check on them regularly.",
+   "zh": "解讀這些結果時應該謹慎，因為成功與否是由受訪者自己評估，而且約有 100 人沒有完成研究。團隊計畫在 2027 年進行新的研究，由 AI 教練協助民眾設定目標，並定期關心進度。"
+  }
+ ],
+ "cloze": "Dear members,\nHappy New Year! Our gym will offer free classes during the first week of January. Classes are (5) to all members, but each room holds only 20 people. If you would like to join, please sign up (6) the front desk.\nCity Gym",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "She has decided ____ more water every day.",
+   "options": [
+    "drink",
+    "drinking",
+    "to drink",
+    "drank"
+   ],
+   "answer": 2,
+   "explain": "decide 後面接 to 加原形動詞。",
+   "notes": [
+    "少了 to。",
+    "decide 後面不接動名詞。",
+    "decide to drink 正確。",
+    "has decided 後面不能直接接過去式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "He has ____ ten kilograms since last summer.",
+   "options": [
+    "lost",
+    "lose",
+    "losing",
+    "loses"
+   ],
+   "answer": 0,
+   "explain": "has 後面接過去分詞，lose 的過去分詞是 lost。",
+   "notes": [
+    "has lost 是現在完成式，正確。",
+    "has 後面不能接原形動詞。",
+    "has 後面不能直接接動名詞形式。",
+    "has 後面不能接加 s 的動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "If it ____ tomorrow, we will exercise at home.",
+   "options": [
+    "will rain",
+    "rained",
+    "raining",
+    "rains"
+   ],
+   "answer": 3,
+   "explain": "if 子句談未來的事，用現在式。",
+   "notes": [
+    "這種 if 子句不用 will。",
+    "rained 是過去式，不能配後面的 will exercise。",
+    "少了 be 動詞，不是完整的動詞。",
+    "if 加現在式，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The coach gave us some useful ____.",
+   "options": [
+    "advise",
+    "advice",
+    "advices",
+    "advisor"
+   ],
+   "answer": 1,
+   "explain": "some useful 後面接不可數名詞 advice（建議）。",
+   "notes": [
+    "advise 是動詞。",
+    "advice 是名詞，正確。",
+    "advice 不可數，不能加 s。",
+    "advisor 是「顧問」，單數不能這樣配 some。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "open",
+    "opens",
+    "opening",
+    "openly"
+   ],
+   "answer": 0,
+   "explain": "be open to 表示「對……開放」，用形容詞 open。",
+   "notes": [
+    "be open to 是固定用法，正確。",
+    "are 後面不能接 opens。",
+    "are opening to 表示「正在打開」，語意不通。",
+    "openly 是副詞，不能放在這裡。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "into",
+    "between",
+    "during",
+    "at"
+   ],
+   "answer": 3,
+   "explain": "「在服務台」用 at the front desk。",
+   "notes": [
+    "into 表示「進入」，語意不通。",
+    "between 要有兩個對象。",
+    "during 後面接一段時間。",
+    "at the front desk 表示在服務台，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the main idea of the article?",
+   "options": [
+    "People should not make resolutions.",
+    "Resolutions often last longer than people expect.",
+    "Only men can keep their promises.",
+    "Losing weight is the easiest goal."
+   ],
+   "answer": 1,
+   "explain": "文章說約 59% 的人一年後仍在執行，結果比一般印象好。",
+   "notes": [
+    "文章沒有這樣建議。",
+    "和全文主旨一致，正確。",
+    "第三段說男女表現差不多。",
+    "文章沒有比較哪個目標最容易。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How did common advice affect people's success overall?",
+   "options": [
+    "It made no clear difference.",
+    "It helped only women.",
+    "It doubled their success.",
+    "It made everyone stop."
+   ],
+   "answer": 0,
+   "explain": "第四段說得到建議的人整體上並沒有表現更好。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why does Carlbring talk about a lighthouse?",
+   "options": [
+    "To describe his holiday",
+    "To explain how to become a sailor",
+    "To show that the long-term direction matters most",
+    "To suggest a new kind of exercise"
+   ],
+   "answer": 2,
+   "explain": "第五段用燈塔說明長期方向最重要。",
+   "notes": [
+    "文章沒有談他的假期。",
+    "水手只是比喻。",
+    "和第五段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is one reason to be careful about the results?",
+   "options": [
+    "The study lasted only a week.",
+    "No one answered the final survey.",
+    "The people were all doctors.",
+    "People judged their own success."
+   ],
+   "answer": 3,
+   "explain": "第六段說成功與否由受訪者自己評估。",
+   "notes": [
+    "研究持續了一年。",
+    "有 453 人完成最後一次調查。",
+    "文章沒有這樣說。",
+    "和第六段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "last": "持續；過去的（the last 30 days）",
+  "fail": "失敗",
+  "study": "研究",
+  "suggest": "顯示、指出",
+  "time": "次（each time 每次）",
+  "complete": "完成",
+  "keep": "遵守、做到",
+  "figure": "數字",
+  "fall": "下降",
+  "get": "得到、做到（get exercise 運動）",
+  "exercise": "運動",
+  "lose": "減少（lose weight 減重）",
+  "support": "支持",
+  "way": "路途、過程（along the way 沿途）；方向",
+  "term": "期間（long-term 長期的）",
+  "count": "重要、算數",
+  "care": "謹慎（with care）",
+  "set": "設定",
+  "break": "中斷、休息"
+ }
+}

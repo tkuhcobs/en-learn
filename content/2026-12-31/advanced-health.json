@@ -1,0 +1,246 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "Few Americans Use a Simple Tool Against High Blood Pressure",
+ "titleZh": "對抗高血壓的簡單工具，很少美國人使用",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+  "date": "2026-12-27"
+ },
+ "paragraphs": [
+  {
+   "en": "An inexpensive product that may help people to manage their blood pressure is rarely used in American homes. According to preliminary research, fewer than 6 percent of adults in the US use salt substitutes, and the figure has been falling. The findings, first presented at an American Heart Association meeting in 2025, were highlighted by ScienceDaily in late December.",
+   "zh": "有一種平價產品或許能幫助民眾控制血壓，美國家庭卻很少使用。根據一項初步研究，美國使用代鹽的成年人不到 6%，而且比率持續下降。這項結果最早在 2025 年美國心臟協會的會議上發表，十二月下旬由 ScienceDaily 重點介紹。"
+  },
+  {
+   "en": "Many salt substitutes replace some or all of the sodium in ordinary salt with potassium. Both minerals are linked to blood pressure. The products taste similar to regular salt, although they can turn bitter when heated. The need is considerable: between 2017 and 2020, 46.7 percent of American adults had high blood pressure, and it contributed to more than 130,000 deaths.",
+   "zh": "許多代鹽以鉀取代一般食鹽中部分或全部的鈉，而這兩種礦物質都和血壓有關。這類產品的味道和一般食鹽相近，不過加熱後可能會變苦。需求其實相當大：2017 年到 2020 年間，46.7% 的美國成年人有高血壓，而高血壓也是超過 13 萬人死亡的因素之一。"
+  },
+  {
+   "en": "Researchers led by Yinying Wei of UT Southwestern Medical Center in Dallas analyzed national survey data from more than 37,000 adults, collected between 2003 and 2020. The use of salt substitutes peaked at 5.4 percent in 2013 and 2014. By the final period, which ended in March 2020, it had dropped to 2.5 percent.",
+   "zh": "達拉斯 UT 西南醫學中心的 Yinying Wei 帶領研究人員，分析了 2003 年到 2020 年間收集的全國調查資料，涵蓋超過 3 萬 7,000 名成年人。代鹽的使用率在 2013 年到 2014 年達到最高點 5.4%；到了 2020 年 3 月結束的最後一個調查期間，已降到 2.5%。"
+  },
+  {
+   "en": "Use was low even among people with high blood pressure. Among those whose condition was controlled with medication, the rate ranged from 3.6 to 10.5 percent. Among those whose blood pressure stayed high despite treatment, it never exceeded 7.4 percent. People who often ate at restaurants initially seemed less likely to use substitutes, but the difference disappeared once factors such as age and education were taken into account.",
+   "zh": "即使在高血壓患者當中，使用率也很低。以藥物控制住病情的人，使用率介於 3.6% 到 10.5%；接受治療但血壓仍偏高的人，使用率從未超過 7.4%。經常外食的人起初看起來比較少用代鹽，但把年齡和教育程度等因素納入考量後，差異就消失了。"
+  },
+  {
+   "en": "Salt substitutes are not suitable for everyone. People with kidney disease may struggle to remove extra potassium from the body, and certain medicines can raise potassium levels as well. If the level becomes too high, it can disturb the rhythm of the heart. Patients with high blood pressure should therefore consult a health professional before switching.",
+   "zh": "代鹽並不適合所有人。腎臟病患者可能難以排出體內多餘的鉀，某些藥物也會使血鉀上升。如果血鉀過高，可能會擾亂心律。因此，高血壓患者在改用代鹽之前，應該先諮詢醫療專業人員。"
+  },
+  {
+   "en": "The study has important limitations. Participants reported their own salt use, so some answers may be inaccurate. The survey also grouped all substitutes together and did not record how much people consumed. Above all, it examined patterns of use, not whether switching actually lowered anyone's blood pressure.",
+   "zh": "這項研究有一些重要的限制。受試者是自行回報用鹽情形，因此部分答案可能不準確。調查也把所有代鹽歸為同一類，沒有記錄食用量。最重要的是，研究檢視的是使用情形，而不是改用代鹽後血壓是否真的下降。"
+  },
+  {
+   "en": "Substitutes cannot solve the whole problem either, since most dietary sodium comes from packaged food and restaurant meals. Wei recommends further research into the barriers that keep people from using them, such as taste, cost and awareness.",
+   "zh": "代鹽也無法解決所有問題，因為飲食中的鈉大多來自包裝食品和餐廳餐點。Wei 建議進一步研究民眾不使用代鹽的障礙，例如味道、價格和認知程度。"
+  }
+ ],
+ "cloze": "To all nursing staff,\nThe hospital will hold a workshop on heart health on January 20. Participants will learn how to explain diet changes to patients (5) clearly and simply. Those who are unable to attend may (6) the recorded version on our website the following week.\nTraining Department",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Patients should avoid ____ this medicine with alcohol.",
+   "options": [
+    "to take",
+    "taking",
+    "take",
+    "taken"
+   ],
+   "answer": 1,
+   "explain": "avoid 後面接動名詞。",
+   "notes": [
+    "avoid 後面不接 to 加原形動詞。",
+    "avoid taking 正確。",
+    "avoid 後面不接原形動詞。",
+    "avoid 後面不接過去分詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the price of the product is low, few people have heard of it.",
+   "options": [
+    "Despite",
+    "Because of",
+    "However",
+    "Although"
+   ],
+   "answer": 3,
+   "explain": "後面是完整子句，語意又相反，用連接詞 Although。",
+   "notes": [
+    "Despite 是介系詞，後面不能接完整子句。",
+    "Because of 後面不能接完整子句，語意也不對。",
+    "However 是副詞，不能這樣連接兩個子句。",
+    "Although 表示「雖然」，後面接子句，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The nurse recommended that he ____ his blood pressure every morning.",
+   "options": [
+    "check",
+    "checks",
+    "checking",
+    "to check"
+   ],
+   "answer": 0,
+   "explain": "recommend that 後面的動詞用原形。",
+   "notes": [
+    "recommend that 他 check，用原形，正確。",
+    "recommend that 後面在這種用法中不加 s。",
+    "that 子句需要動詞，不能只用動名詞形式。",
+    "that 子句需要動詞，不能用 to check。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Sales of the product have dropped ____ since 2014.",
+   "options": [
+    "sharp",
+    "sharpen",
+    "sharply",
+    "sharpness"
+   ],
+   "answer": 2,
+   "explain": "修飾動詞 dropped，用副詞。",
+   "notes": [
+    "sharp 是形容詞，表示「急遽」時不這樣修飾動詞。",
+    "sharpen 是動詞「磨利」。",
+    "sharply 表示「急遽地」，正確。",
+    "sharpness 是名詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "both",
+    "either",
+    "neither",
+    "not only"
+   ],
+   "answer": 0,
+   "explain": "both A and B 表示「既……又……」。",
+   "notes": [
+    "both clearly and simply 正確。",
+    "either 要搭配 or。",
+    "neither 要搭配 nor。",
+    "not only 要搭配 but also。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "watching",
+    "watched",
+    "be watched",
+    "watch"
+   ],
+   "answer": 3,
+   "explain": "助動詞 may 後面接原形動詞，主詞是人，用主動。",
+   "notes": [
+    "may 後面不能接動名詞形式。",
+    "may 後面不能接過去式。",
+    "人是觀看的一方，不能用被動。",
+    "may watch 正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the article mainly about?",
+   "options": [
+    "The low use of salt substitutes among American adults",
+    "A new medicine for kidney disease",
+    "The best restaurants in Dallas",
+    "How salt is produced"
+   ],
+   "answer": 0,
+   "explain": "整篇討論美國成年人很少使用代鹽。",
+   "notes": [
+    "和全文主旨一致，正確。",
+    "文章沒有介紹新藥。",
+    "文章沒有介紹餐廳。",
+    "文章沒有談製鹽。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why should people with kidney disease be careful?",
+   "options": [
+    "Salt substitutes contain alcohol.",
+    "They cannot taste bitter food.",
+    "They may have trouble removing extra potassium.",
+    "They are not allowed to eat at restaurants."
+   ],
+   "answer": 2,
+   "explain": "第五段說腎臟病患者可能難以排出多餘的鉀。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第五段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the study NOT examine?",
+   "options": [
+    "How many adults used salt substitutes",
+    "Whether switching lowered blood pressure",
+    "How use changed over the years",
+    "Use among people with high blood pressure"
+   ],
+   "answer": 1,
+   "explain": "第六段說研究沒有檢視改用後血壓是否下降。",
+   "notes": [
+    "研究檢視了使用率。",
+    "和第六段一致，這是研究沒有檢視的，正確。",
+    "研究比較了不同年份的使用率。",
+    "第四段有說明高血壓患者的使用率。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "According to the last paragraph, where does most dietary sodium come from?",
+   "options": [
+    "Fresh fruit",
+    "Salt substitutes",
+    "Tap water",
+    "Packaged food and restaurant meals"
+   ],
+   "answer": 3,
+   "explain": "最後一段說鈉大多來自包裝食品和餐廳餐點。",
+   "notes": [
+    "文章沒有這樣說。",
+    "許多代鹽正是用來減少鈉。",
+    "文章沒有這樣說。",
+    "和最後一段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "figure": "數字",
+  "fall": "下降",
+  "present": "發表",
+  "association": "協會",
+  "contribute": "促成（contribute to）",
+  "lead": "領導",
+  "march": "三月",
+  "condition": "病情",
+  "rate": "比率",
+  "age": "年齡",
+  "account": "考量（take into account 納入考量）",
+  "body": "身體",
+  "medicine": "藥物",
+  "raise": "使上升",
+  "too": "太、過於",
+  "patient": "病人",
+  "study": "研究",
+  "report": "自述、回報",
+  "much": "許多（how much 多少）",
+  "keep": "使無法（keep from 阻止）"
+ }
+}

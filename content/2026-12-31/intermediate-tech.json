@@ -1,0 +1,243 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "Moon Soil Offers a Clue About Earth's Oceans",
+ "titleZh": "月球土壤，透露地球海洋來源的線索",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+  "date": "2026-12-29"
+ },
+ "paragraphs": [
+  {
+   "en": "Where did the water in Earth's oceans come from? One long-held idea is that meteorites full of water delivered much of it late in the planet's history. Now a study of soil from the Moon suggests that this can explain only a small part of the story.",
+   "zh": "地球海洋裡的水是從哪裡來的？一個長久以來的看法是，富含水分的隕石在地球歷史的較晚階段帶來了大部分的水。現在，一項針對月球土壤的研究顯示，這只能解釋其中一小部分。"
+  },
+  {
+   "en": "Earth is not a good place to look for signs of very old impacts. Its outer layer is always moving and being recycled, so most of the early evidence has disappeared. The Moon is different. The soil on its surface has kept a record of the objects that hit it over billions of years.",
+   "zh": "要尋找非常古老的撞擊痕跡，地球並不是理想的地方。地球的外層不斷移動和循環再生，因此早期的證據大多已經消失。月球則不同，它表面的土壤保存了數十億年來物體撞擊的紀錄。"
+  },
+  {
+   "en": "A team led by Tony Gargano tested soil samples from the Apollo missions. Earlier studies had looked at metals that are common in meteorites, but those results were hard to interpret. This time, the scientists measured three forms of oxygen. This helped them to separate material added by meteorites from changes caused by the impacts themselves.",
+   "zh": "由 Tony Gargano 領導的團隊檢測了阿波羅任務帶回的土壤樣本。先前的研究著眼於隕石中常見的金屬，但結果難以解讀。這次，科學家測量了三種形式的氧，藉此區分哪些是隕石帶來的物質，哪些是撞擊本身造成的變化。"
+  },
+  {
+   "en": "They found that at least about 1 percent of the soil came from objects that had hit the Moon. They then estimated how much water such objects could have brought to Earth, which was probably hit far more often. Even in an extreme case, the total over 4 billion years was only a few percent of one Earth ocean.",
+   "zh": "他們發現，至少約 1% 的土壤來自撞擊月球的物體。接著，他們估算這類物體能為地球帶來多少水，而地球受到撞擊的次數可能遠多於月球。即使在極端的假設下，40 億年來的總量也只有一個地球海洋的百分之幾。"
+  },
+  {
+   "en": "The study does not say that meteorites brought no water. It says that they were probably not the main source. The numbers for Earth also depend on the team's assumptions, so they are only estimates.",
+   "zh": "這項研究並沒有說隕石完全沒有帶來水，而是說隕石很可能不是主要來源。此外，關於地球的數字取決於團隊的假設，因此只是估計值。"
+  },
+  {
+   "en": "On the Moon itself, however, even small amounts of water matter. Water trapped in cold places could one day help to support astronauts and to make fuel.",
+   "zh": "不過，在月球上，即使是少量的水也很重要。困在寒冷地帶的水，將來或許能用來維持太空人的生活，並製造燃料。"
+  }
+ ],
+ "cloze": "Dear parents,\nOur school will hold a science night on Thursday, January 14. Students will (5) their projects in the main hall, and a guest speaker will talk about the Moon. The event is free, but seats are (6), so please reply by January 8.\nPark Middle School",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The rocks ____ back to Earth more than 50 years ago.",
+   "options": [
+    "brought",
+    "were brought",
+    "are bringing",
+    "have brought"
+   ],
+   "answer": 1,
+   "explain": "岩石是「被帶回」，又是過去的事，用 were brought。",
+   "notes": [
+    "岩石不會自己帶東西，要用被動。",
+    "were brought 是過去式被動，正確。",
+    "are bringing 是主動，時間也不對。",
+    "have brought 是主動，也不能配 ago。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The Moon is much ____ than the Earth.",
+   "options": [
+    "small",
+    "smallest",
+    "more small",
+    "smaller"
+   ],
+   "answer": 3,
+   "explain": "much 可以修飾比較級，small 的比較級是 smaller。",
+   "notes": [
+    "small 是原級，不能配 than。",
+    "smallest 是最高級，不能配 than。",
+    "small 的比較級不用 more。",
+    "much smaller than 正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Scientists are still not sure ____ the water came from.",
+   "options": [
+    "where",
+    "what",
+    "who",
+    "which"
+   ],
+   "answer": 0,
+   "explain": "come from 是問來源，用 where。",
+   "notes": [
+    "where the water came from 表示水從哪裡來，正確。",
+    "what 在這裡不能表示來源地。",
+    "who 指人，語意不通。",
+    "which 要有可選的對象，語意不通。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The team worked ____ to finish the project on time.",
+   "options": [
+    "hardly",
+    "harder than",
+    "hard",
+    "hardest than"
+   ],
+   "answer": 2,
+   "explain": "work hard 表示「努力工作」。",
+   "notes": [
+    "hardly 表示「幾乎不」，語意不通。",
+    "than 後面少了比較的對象。",
+    "hard 當副詞表示「努力地」，正確。",
+    "最高級不能配 than。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "presents",
+    "present",
+    "presenting",
+    "presented"
+   ],
+   "answer": 1,
+   "explain": "will 後面接原形動詞。",
+   "notes": [
+    "will 後面不能接加 s 的動詞。",
+    "will present 正確。",
+    "will 後面不能直接接動名詞形式。",
+    "will 後面不能接過去式。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "limit",
+    "limiting",
+    "limited",
+    "limits"
+   ],
+   "answer": 2,
+   "explain": "seats are limited 表示座位有限。",
+   "notes": [
+    "are 後面不能接原形動詞 limit。",
+    "limiting 表示「造成限制的」，語意不通。",
+    "limited 表示「有限的」，正確。",
+    "are 後面接 limits 語意不通。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why did the scientists study the Moon instead of Earth?",
+   "options": [
+    "The Moon has more oceans.",
+    "Earth has no metal.",
+    "The Moon is closer to the sun.",
+    "Most early evidence on Earth has disappeared."
+   ],
+   "answer": 3,
+   "explain": "第二段說地球外層不斷循環，早期證據大多消失。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the team measure this time?",
+   "options": [
+    "Three forms of oxygen",
+    "The size of the Moon",
+    "The age of the astronauts",
+    "The temperature of the oceans"
+   ],
+   "answer": 0,
+   "explain": "第三段說科學家測量了三種形式的氧。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the study say about meteorites?",
+   "options": [
+    "They brought all of Earth's water.",
+    "They never hit the Moon.",
+    "They were probably not the main source of Earth's water.",
+    "They are made only of water."
+   ],
+   "answer": 2,
+   "explain": "第五段說隕石很可能不是主要來源。",
+   "notes": [
+    "研究的結論正好相反。",
+    "月球土壤中就有隕石帶來的物質。",
+    "和第五段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why does water on the Moon matter?",
+   "options": [
+    "It could be sold on Earth.",
+    "It could help astronauts.",
+    "It makes the Moon brighter.",
+    "It keeps meteorites away."
+   ],
+   "answer": 1,
+   "explain": "第六段說水將來或許能支援太空人。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第六段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "hold": "抱持（long-held 長久抱持的）",
+  "full": "充滿的（full of）",
+  "much": "許多（much of 大部分的）",
+  "study": "研究",
+  "suggest": "顯示、指出",
+  "part": "部分",
+  "place": "地方",
+  "look": "尋找（look for）；研究、檢視（look at）",
+  "sign": "跡象",
+  "keep": "保存（keep a record 留下紀錄）",
+  "hit": "撞擊",
+  "lead": "領導",
+  "hard": "困難的",
+  "time": "次（this time 這次）",
+  "measure": "測量",
+  "form": "形式",
+  "then": "接著",
+  "far": "遠遠……得多（far more often）",
+  "matter": "重要",
+  "cold": "寒冷的",
+  "support": "維持（生命）"
+ }
+}
