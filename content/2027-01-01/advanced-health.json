@@ -1,0 +1,244 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "Early Trial Offers Hope Against Advanced Pancreatic Cancer",
+ "titleZh": "早期試驗為晚期胰臟癌帶來希望",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/30/early-clinical-trial-experimental-drug-plus-chemo-may-greatly-shrink-pancreatic-tumours",
+  "date": "2026-12-30"
+ },
+ "paragraphs": [
+  {
+   "en": "Pancreatic cancer is among the deadliest forms of the disease. It causes few symptoms at first, so it is often discovered only after it has spread, and it tends to resist existing treatments. Patients whose cancer has spread typically live for 8 to 11 months with standard chemotherapy, and only about 3 percent are alive five years after diagnosis.",
+   "zh": "胰臟癌是最致命的癌症之一。它初期幾乎沒有症狀，因此往往在擴散之後才被發現，而且通常對現有的治療有抗藥性。癌症已擴散的患者接受標準化療後，一般存活 8 到 11 個月，診斷五年後仍在世的只有約 3%。"
+  },
+  {
+   "en": "An early clinical trial now suggests that adding an experimental drug, daraxonrasib, to chemotherapy may improve the outlook. The drug blocks the active form of RAS, a protein that drives cancer cells to grow and survive. More than 90 percent of pancreatic cancers carry changes in RAS genes, which makes the protein an attractive target.",
+   "zh": "一項早期臨床試驗現在顯示，在化療之外加上實驗藥物 daraxonrasib，可能改善患者的前景。這種藥物會阻斷活化狀態的 RAS，也就是驅使癌細胞生長和存活的蛋白質。超過 90% 的胰臟癌帶有 RAS 基因變化，因此這種蛋白質是很有吸引力的治療標靶。"
+  },
+  {
+   "en": "The trial involved 61 patients whose cancer had already spread and who had not yet been treated for it. They were followed for an average of 18.3 months. Tumors shrank or disappeared in about 61 percent of the patients, compared with roughly 23 to 42 percent in patients who receive standard chemotherapy. In about 8 percent, tumors could no longer be seen on scans.",
+   "zh": "這項試驗有 61 名患者參加，他們的癌症已經擴散，但尚未接受過治療。他們平均被追蹤 18.3 個月。約 61% 的患者腫瘤縮小或消失，而接受標準化療的患者約為 23% 到 42%。另外，約 8% 的患者在掃描中已看不到腫瘤。"
+  },
+  {
+   "en": "The benefits also appeared to last longer. Half of the patients went at least 12.8 months before their disease got worse, whereas tumors usually start growing again after five or six months of standard treatment. About 77 percent of the patients were alive after one year.",
+   "zh": "療效似乎也維持得更久。半數患者至少 12.8 個月後病情才惡化，而在標準治療下，腫瘤通常五到六個月後就會再次生長。約 77% 的患者在一年後仍然在世。"
+  },
+  {
+   "en": "The combination was not free of side effects. Patients commonly experienced skin rashes, diarrhea, fatigue and lower blood cell counts. According to the researchers, these problems can be managed with standard care, and 5 percent of patients stopped treatment because of side effects linked to the new drug.",
+   "zh": "這種合併療法並非沒有副作用。患者常出現皮疹、腹瀉、疲倦和血球數下降。研究人員表示，這些問題可以用標準照護處理；有 5% 的患者因為與新藥有關的副作用而停止治療。"
+  },
+  {
+   "en": "Wongki Park of Memorial Sloan Kettering Cancer Center in New York led the research, which was presented in Barcelona in November. However, the results must be interpreted with caution. The trial was small and did not directly compare the combination with chemotherapy alone. Consequently, it cannot prove that the drug helps patients to live longer.",
+   "zh": "這項研究由紐約紀念斯隆凱特琳癌症中心的 Wongki Park 主持，並於十一月在巴塞隆納發表。不過，解讀這些結果時必須謹慎。試驗規模小，也沒有直接比較合併療法和單獨化療，因此無法證明這種藥物能讓患者活得更久。"
+  },
+  {
+   "en": "A large international trial should provide a clearer answer. It will compare chemotherapy alone with the drug, given either by itself or together with chemotherapy. Similar RAS changes are found in some lung and bowel cancers, but separate trials would be needed to determine whether the drug works against those diseases.",
+   "zh": "一項大型國際試驗應能提供更明確的答案。它將比較單獨化療，以及單獨使用這種藥物或與化療併用的效果。某些肺癌和腸癌也有類似的 RAS 變化，但需要另外的試驗，才能確定這種藥物對那些疾病是否有效。"
+  }
+ ],
+ "cloze": "Dear Dr. Evans,\nThank you for agreeing to speak at our conference in March. Your talk has been scheduled for 10 a.m. on the second day. Please send us a short summary of your presentation (5) February 5 so that it can be included in the program. Should you require any special equipment, do not hesitate (6) us.\nThe Conference Team",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "____ the trial was small, its results have attracted wide attention.",
+   "options": [
+    "Despite",
+    "Although",
+    "Because of",
+    "However"
+   ],
+   "answer": 1,
+   "explain": "後面是完整子句，且語意相反，用連接詞 Although。",
+   "notes": [
+    "Despite 後面接名詞，不接子句。",
+    "Although 可以接子句，正確。",
+    "Because of 後面接名詞，語意也不對。",
+    "However 是副詞，不能連接兩個子句。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new drug is still in the ____ stage and is not yet sold to the public.",
+   "options": [
+    "experiment",
+    "experimentally",
+    "experimental",
+    "experimenting"
+   ],
+   "answer": 2,
+   "explain": "修飾名詞 stage 用形容詞。",
+   "notes": [
+    "experiment 是名詞或動詞；固定說法用形容詞 experimental。",
+    "experimentally 是副詞，不能修飾名詞。",
+    "experimental stage 表示「實驗階段」，正確。",
+    "experimenting 不用來表示「實驗性的」階段。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Patients are required ____ a consent form before treatment begins.",
+   "options": [
+    "to sign",
+    "signing",
+    "sign",
+    "signed"
+   ],
+   "answer": 0,
+   "explain": "be required to 加原形動詞。",
+   "notes": [
+    "be required to sign 正確。",
+    "be required 後面不接動名詞。",
+    "少了 to。",
+    "be required 後面不接過去式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "All side effects must be reported to the research team ____.",
+   "options": [
+    "prompt",
+    "promptness",
+    "prompted",
+    "promptly"
+   ],
+   "answer": 3,
+   "explain": "修飾動詞 be reported，用副詞。",
+   "notes": [
+    "prompt 當形容詞時不能修飾動詞。",
+    "promptness 是名詞。",
+    "prompted 是動詞變化形，不能這樣用。",
+    "promptly 表示「立即地」，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "until",
+    "by",
+    "since",
+    "within"
+   ],
+   "answer": 1,
+   "explain": "「在二月五日前」交出，表示期限用 by。",
+   "notes": [
+    "until 表示動作持續到某時，不配 send。",
+    "by 表示期限，正確。",
+    "since 表示「自從」，要配完成式。",
+    "within 後面接一段時間，不接日期。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "contact",
+    "contacting",
+    "contacted",
+    "to contact"
+   ],
+   "answer": 3,
+   "explain": "hesitate 後面接 to 加原形動詞。",
+   "notes": [
+    "少了 to。",
+    "hesitate 後面不直接接動名詞。",
+    "hesitate 後面不接過去式。",
+    "do not hesitate to contact 正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why is pancreatic cancer often found late?",
+   "options": [
+    "It causes few symptoms at first.",
+    "Patients refuse to have scans.",
+    "It affects only young people.",
+    "Doctors do not know about it."
+   ],
+   "answer": 0,
+   "explain": "第一段說它初期幾乎沒有症狀。",
+   "notes": [
+    "和第一段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why is RAS considered an attractive target?",
+   "options": [
+    "It is found only in healthy cells.",
+    "It makes chemotherapy cheaper.",
+    "Changes in its genes appear in most pancreatic cancers.",
+    "It prevents side effects."
+   ],
+   "answer": 2,
+   "explain": "第二段說超過 90% 的胰臟癌帶有 RAS 基因變化。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is mentioned as a weakness of the trial?",
+   "options": [
+    "It lasted only a few days.",
+    "It did not include a direct comparison with chemotherapy alone.",
+    "It included patients with many different cancers.",
+    "Every patient stopped treatment."
+   ],
+   "answer": 1,
+   "explain": "第六段說試驗沒有直接和單獨化療比較。",
+   "notes": [
+    "患者平均被追蹤 18.3 個月。",
+    "和第六段一致，正確。",
+    "試驗對象都是胰臟癌患者。",
+    "只有 5% 因新藥的副作用停止治療。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What will the large international trial do?",
+   "options": [
+    "Replace all existing drugs",
+    "Study only lung cancer",
+    "Test the drug on healthy people",
+    "Compare the drug with chemotherapy"
+   ],
+   "answer": 3,
+   "explain": "最後一段說它將比較單獨化療和使用這種藥物的效果。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章說其他癌症需要另外的試驗。",
+    "文章沒有這樣說。",
+    "和最後一段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "form": "類型；型態（active form 活化狀態）",
+  "patient": "病人",
+  "suggest": "顯示、指出",
+  "block": "阻斷",
+  "drive": "驅使",
+  "treat": "治療",
+  "appear": "似乎",
+  "last": "持續",
+  "get": "變得（get worse 惡化）",
+  "free": "沒有……的（free of）",
+  "count": "數量（blood cell counts 血球數）",
+  "care": "照護",
+  "park": "Park（文中醫師的姓）",
+  "lead": "主持、帶領",
+  "present": "發表",
+  "caution": "謹慎",
+  "alone": "單獨、僅僅",
+  "work": "起作用、有效"
+ }
+}

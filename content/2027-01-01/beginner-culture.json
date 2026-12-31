@@ -1,0 +1,226 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Hong Kong Welcomes 2027 with Its Biggest Fireworks Show",
+ "titleZh": "香港用史上最大煙火秀迎接 2027 年",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
+  "date": "2026-12-31"
+ },
+ "paragraphs": [
+  {
+   "en": "Happy New Year! In Hong Kong, 2027 began with light and color. The city had the biggest fireworks show in its history. It was also the longest one.",
+   "zh": "新年快樂！在香港，2027 年在光與色彩中展開。這座城市舉辦了史上規模最大的煙火秀，也是時間最長的一次。"
+  },
+  {
+   "en": "The show was over Victoria Harbour, the water in the middle of the city. About 50,000 fireworks went up into the night sky. They came from 23 boats on the water. The show lasted 15 minutes.",
+   "zh": "煙火秀在市中心的維多利亞港上空舉行。大約 50,000 發煙火升上夜空，從海面上的 23 艘船發射。整場秀持續了 15 分鐘。"
+  },
+  {
+   "en": "More than 400,000 people came to watch. They stood on both sides of the harbor. Before the fireworks, singers and movie stars performed for them on a stage.",
+   "zh": "超過 40 萬人前來觀賞，他們站在港口的兩岸。煙火開始之前，歌手和電影明星在舞台上為大家表演。"
+  },
+  {
+   "en": "Some of the fireworks made pictures in the sky. People could see flowers, peacocks and butterflies. The pictures stood for new chances in 2027.",
+   "zh": "有些煙火在天空中排出圖案，民眾可以看到花朵、孔雀和蝴蝶。這些圖案象徵 2027 年的新機會。"
+  },
+  {
+   "en": "The Hong Kong Tourism Board planned the event. It brought local culture and new technology together in one show.",
+   "zh": "這場活動由香港旅遊發展局籌辦，在一場秀中結合了當地文化和新科技。"
+  }
+ ],
+ "cloze": "Hi Amy,\nHappy New Year! I watched the fireworks with my family last night. They (5) beautiful. How (6) you? Did you stay up late, too? Please write to me soon.\nLove,\nMei",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The show starts ____ midnight.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "of"
+   ],
+   "answer": 2,
+   "explain": "時刻前面用 at。",
+   "notes": [
+    "on 用在日期前面。",
+    "in 用在月份或年份前面。",
+    "at midnight 表示「在午夜」，正確。",
+    "of 不能表示時間點。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "We ____ a movie last night.",
+   "options": [
+    "watch",
+    "watched",
+    "watching",
+    "watches"
+   ],
+   "answer": 1,
+   "explain": "last night 表示過去，用過去式。",
+   "notes": [
+    "watch 是現在式。",
+    "watched 是過去式，正確。",
+    "少了 be 動詞。",
+    "watches 是現在式，也不配 we。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This is ____ photo in the book.",
+   "options": [
+    "the most beautiful",
+    "more beautiful",
+    "beautiful",
+    "beautifully"
+   ],
+   "answer": 0,
+   "explain": "表示「書中最漂亮的」，用最高級。",
+   "notes": [
+    "the most beautiful 是最高級，正確。",
+    "photo 前面少了 a，也沒有比較的對象。",
+    "photo 前面少了 a。",
+    "beautifully 是副詞，不能修飾名詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ people were at the party? About fifty.",
+   "options": [
+    "How much",
+    "How long",
+    "How old",
+    "How many"
+   ],
+   "answer": 3,
+   "explain": "問可數的人數，用 How many。",
+   "notes": [
+    "How much 問不可數的量。",
+    "How long 問時間或長度。",
+    "How old 問年齡。",
+    "How many 問數量，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "are",
+    "were",
+    "was",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "昨晚的事用過去式，They 配 were。",
+   "notes": [
+    "are 是現在式，但煙火是昨晚的事。",
+    "were 是過去式複數，正確。",
+    "was 配單數。",
+    "be 要變化成 were。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "about",
+    "for",
+    "with",
+    "from"
+   ],
+   "answer": 0,
+   "explain": "How about you? 表示「你呢？」。",
+   "notes": [
+    "How about you? 是固定用法，正確。",
+    "沒有 How for you? 的用法。",
+    "沒有 How with you? 的用法。",
+    "沒有 How from you? 的用法。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Where did the fireworks come from?",
+   "options": [
+    "Tall buildings",
+    "A stage",
+    "Boats on the water",
+    "A park"
+   ],
+   "answer": 2,
+   "explain": "第二段說煙火從 23 艘船上發射。",
+   "notes": [
+    "文章沒有這樣說。",
+    "舞台是歌手和明星表演的地方。",
+    "和第二段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How long was the show?",
+   "options": [
+    "23 minutes",
+    "50 minutes",
+    "27 minutes",
+    "15 minutes"
+   ],
+   "answer": 3,
+   "explain": "第二段說持續了 15 分鐘。",
+   "notes": [
+    "23 是船的數量。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happened before the fireworks?",
+   "options": [
+    "People ate dinner on boats.",
+    "Singers performed on a stage.",
+    "Everyone went home.",
+    "It started to rain."
+   ],
+   "answer": 1,
+   "explain": "第三段說煙火之前有歌手和電影明星表演。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What could people see in the sky?",
+   "options": [
+    "Butterflies",
+    "Dogs",
+    "Ships",
+    "Trains"
+   ],
+   "answer": 0,
+   "explain": "第四段說可以看到花朵、孔雀和蝴蝶的圖案。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "船在海面上，不在天空中。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "light": "光",
+  "last": "持續",
+  "watch": "觀看",
+  "perform": "表演",
+  "stage": "舞台",
+  "chance": "機會",
+  "board": "局、委員會（Tourism Board 旅遊發展局）",
+  "event": "活動"
+ }
+}

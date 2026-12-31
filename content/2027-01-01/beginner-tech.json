@@ -1,0 +1,231 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "Two Wild Cats Get Ready for Life in the Desert",
+ "titleZh": "兩隻野生貓科動物，準備回到沙漠生活",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+  "date": "2026-12-30"
+ },
+ "paragraphs": [
+  {
+   "en": "The caracal is a wild cat with long black hair on its ears. It can jump more than three meters high to catch a bird. It almost never needs to drink.",
+   "zh": "獰貓是一種野生貓科動物，耳朵上有長長的黑毛。牠能跳超過三公尺高去抓鳥，而且幾乎不需要喝水。"
+  },
+  {
+   "en": "Caracals once lived in the northwest of Saudi Arabia. But no one has seen them there since the 1990s. People hunted them, and they lost their homes and food.",
+   "zh": "獰貓以前生活在沙烏地阿拉伯西北部，但從 1990 年代以後，就沒有人在那裡見過牠們。人類獵捕牠們，牠們也失去了棲息地和食物。"
+  },
+  {
+   "en": "Now two caracals have moved to a large nature reserve in that area. The female is called Aziza, and the male is called Ater. For now, they live in separate places with cameras. Workers stay away from them, so the cats do not get used to people.",
+   "zh": "現在，有兩隻獰貓搬到了當地一個大型自然保護區。母的叫 Aziza，公的叫 Ater。目前牠們分開住，並有攝影機觀察。工作人員和牠們保持距離，讓牠們不會習慣人類。"
+  },
+  {
+   "en": "The cats are learning to hunt live animals, such as hares. If they do well, they will move to a new place for two or three months. After that, they may go free.",
+   "zh": "這兩隻獰貓正在學習獵捕活的動物，例如野兔。如果表現良好，牠們會搬到新的地方住兩到三個月，之後就可能重獲自由。"
+  },
+  {
+   "en": "If one of them is not ready, it will stay with people who help caracals have babies. Then its young may go free one day.",
+   "zh": "如果其中一隻還沒準備好，就會留在協助獰貓繁殖的計畫裡。將來有一天，牠的孩子或許能回到野外。"
+  }
+ ],
+ "cloze": "Welcome to the City Zoo!\nThe zoo is open from 9 a.m. (5) 5 p.m. every day. Please do not (6) the animals. Their food is chosen by our doctors. Have a great day!",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "There ____ two cats under the tree.",
+   "options": [
+    "is",
+    "be",
+    "are",
+    "was"
+   ],
+   "answer": 2,
+   "explain": "two cats 是複數，用 are。",
+   "notes": [
+    "is 配單數。",
+    "be 要變化成 are。",
+    "are 配複數，正確。",
+    "was 配單數。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This bird can ____ very high.",
+   "options": [
+    "fly",
+    "flies",
+    "flew",
+    "flying"
+   ],
+   "answer": 0,
+   "explain": "can 後面接原形動詞。",
+   "notes": [
+    "can fly 正確。",
+    "can 後面不能接加 s 的動詞。",
+    "can 後面不能接過去式。",
+    "can 後面不能接 flying。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "We saw many ____ at the farm.",
+   "options": [
+    "animal",
+    "an animal",
+    "animal's",
+    "animals"
+   ],
+   "answer": 3,
+   "explain": "many 後面接複數名詞。",
+   "notes": [
+    "many 後面不能接單數。",
+    "many 後面不能再加 an。",
+    "animal's 表示「動物的」，後面少了名詞。",
+    "animals 是複數，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "It is very hot today. Would you like something ____?",
+   "options": [
+    "drink",
+    "to drink",
+    "drank",
+    "drinks"
+   ],
+   "answer": 1,
+   "explain": "something to drink 表示「喝的東西」。",
+   "notes": [
+    "少了 to。",
+    "something to drink 正確。",
+    "過去式不能這樣接在 something 後面。",
+    "drinks 不能這樣接在 something 後面。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "by",
+    "at",
+    "in",
+    "to"
+   ],
+   "answer": 3,
+   "explain": "from ... to ... 表示「從……到……」。",
+   "notes": [
+    "from 不和 by 搭配表示營業時間。",
+    "from 不和 at 搭配。",
+    "from 不和 in 搭配。",
+    "from 9 a.m. to 5 p.m. 正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "feed",
+    "fed",
+    "feeding",
+    "feeds"
+   ],
+   "answer": 0,
+   "explain": "do not 後面接原形動詞。",
+   "notes": [
+    "do not feed 表示「不要餵」，正確。",
+    "do not 後面不能接過去式。",
+    "do not 後面不能接 feeding。",
+    "do not 後面不能接加 s 的動詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is special about the caracal?",
+   "options": [
+    "It has no ears.",
+    "It is very slow.",
+    "It can jump very high.",
+    "It drinks all day."
+   ],
+   "answer": 2,
+   "explain": "第一段說獰貓能跳超過三公尺高。",
+   "notes": [
+    "第一段說牠的耳朵上有長毛。",
+    "文章沒有這樣說。",
+    "和第一段一致，正確。",
+    "第一段說牠幾乎不需要喝水。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When were caracals last seen in the northwest of Saudi Arabia?",
+   "options": [
+    "In 2026",
+    "In the 1990s",
+    "In the 1950s",
+    "Last week"
+   ],
+   "answer": 1,
+   "explain": "第二段說 1990 年代以後就沒有人見過。",
+   "notes": [
+    "2026 年是報導的時間。",
+    "和第二段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Why do the workers stay away from the cats?",
+   "options": [
+    "They do not like cats.",
+    "The cats are sick.",
+    "They have no time.",
+    "They do not want the cats to get used to people."
+   ],
+   "answer": 3,
+   "explain": "第三段說這樣獰貓才不會習慣人類。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What are the cats learning to do now?",
+   "options": [
+    "To hunt",
+    "To swim",
+    "To open doors",
+    "To climb trees"
+   ],
+   "answer": 0,
+   "explain": "第四段說牠們正在學習獵捕活的動物。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "get": "變得（get ready 準備好；get used to 習慣）",
+  "drink": "喝",
+  "there": "那裡",
+  "lose": "失去",
+  "nature": "大自然",
+  "reserve": "保護區（nature reserve 自然保護區）",
+  "call": "叫做",
+  "place": "地方",
+  "free": "自由的（go free 重獲自由）",
+  "then": "然後、接著"
+ },
+ "forms": {
+  "lost": "lose"
+ }
+}

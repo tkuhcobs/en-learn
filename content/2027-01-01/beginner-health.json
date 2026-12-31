@@ -1,0 +1,227 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "Man Runs Every Day to Help a Hospice",
+ "titleZh": "男子天天跑步，為安寧療護機構募款",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+  "date": "2026-12-30"
+ },
+ "paragraphs": [
+  {
+   "en": "Mark Allison is a runner from England. In 2026, he ran a half marathon every day. That is about 21 kilometers each time. He began on January 1, and he planned his last run for December 31.",
+   "zh": "Mark Allison 是一位英國跑者。2026 年，他每天都跑一場半程馬拉松，每次大約 21 公里。他從 1 月 1 日開始，並計畫在 12 月 31 日跑最後一次。"
+  },
+  {
+   "en": "He did this to raise money for St Benedict's Hospice. A hospice cares for people who are near the end of their lives. It helps their families, too. Mark's mother died there in 1995.",
+   "zh": "他這麼做，是為了替聖本篤安寧療護院（St Benedict's Hospice）募款。安寧療護機構照顧生命接近終點的人，也幫助他們的家人。Mark 的母親 1995 年在那裡過世。"
+  },
+  {
+   "en": "Mark has a job and a family, so he had to find time to run. In winter, he sometimes ran on a machine in his garage. He ran alone for 157 days. Then, in June, an old coworker joined him.",
+   "zh": "Mark 有工作，也有家庭，所以必須找出時間跑步。冬天時，他有時在車庫的跑步機上跑。他獨自跑了 157 天，後來在六月，一位以前的同事加入了他。"
+  },
+  {
+   "en": "He did not stop for Christmas. That was run number 359. By December 28, people had given about 10,300 dollars.",
+   "zh": "聖誕節他也沒有停下來，那是第 359 次跑步。到 12 月 28 日為止，大家已經捐了大約 10,300 美元。"
+  },
+  {
+   "en": "Mark says that his legs are tired, but his heart is full. For him, the key is to show up day after day.",
+   "zh": "Mark 說他的雙腿很累，但內心很充實。對他來說，關鍵就是日復一日地出現、堅持去跑。"
+  }
+ ],
+ "cloze": "Dear neighbors,\nOur school will hold a charity run (5) Saturday morning. You can run or walk, and children are welcome. Please (6) a bottle of water with you.\nThank you,\nGreen Hill School",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "She runs ____ than her brother.",
+   "options": [
+    "fast",
+    "faster",
+    "fastest",
+    "the fast"
+   ],
+   "answer": 1,
+   "explain": "有 than，用比較級 faster。",
+   "notes": [
+    "fast 是原級，不能接 than。",
+    "faster than 表示「比……快」，正確。",
+    "最高級不能接 than。",
+    "這裡不能加 the，也不是比較級。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "My father ____ to work by bus every day.",
+   "options": [
+    "go",
+    "going",
+    "gone",
+    "goes"
+   ],
+   "answer": 3,
+   "explain": "主詞是第三人稱單數，又有 every day，用 goes。",
+   "notes": [
+    "主詞是單數，動詞要變化。",
+    "少了 be 動詞。",
+    "少了 has。",
+    "goes 配單數主詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "I was tired, ____ I went to bed early.",
+   "options": [
+    "so",
+    "but",
+    "or",
+    "because"
+   ],
+   "answer": 0,
+   "explain": "很累，「所以」早睡，用 so。",
+   "notes": [
+    "so 表示「所以」，正確。",
+    "but 表示「但是」，語意不通。",
+    "or 表示「或者」，語意不通。",
+    "because 會把因果說反。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The nurse is very kind. Everyone likes ____.",
+   "options": [
+    "she",
+    "hers",
+    "her",
+    "herself"
+   ],
+   "answer": 2,
+   "explain": "likes 後面接受格 her。",
+   "notes": [
+    "she 是主格，不能放在動詞後面。",
+    "hers 表示「她的東西」，和前句不合。",
+    "her 是受格，正確。",
+    "herself 不能用在主詞是 everyone 的句子。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "for"
+   ],
+   "answer": 1,
+   "explain": "特定某一天的早上用 on。",
+   "notes": [
+    "in the morning 才用 in；有星期幾時不用。",
+    "on Saturday morning 正確。",
+    "at 用在時刻前面。",
+    "for 表示一段時間，不合。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "bring",
+    "brings",
+    "brought",
+    "bringing"
+   ],
+   "answer": 0,
+   "explain": "Please 後面接原形動詞。",
+   "notes": [
+    "Please bring 是祈使句，正確。",
+    "祈使句不用加 s。",
+    "祈使句不用過去式。",
+    "祈使句不用 bringing。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How often did Mark run in 2026?",
+   "options": [
+    "Once a week",
+    "Once a month",
+    "Every day",
+    "Only at Christmas"
+   ],
+   "answer": 2,
+   "explain": "第一段說他每天都跑。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第一段一致，正確。",
+    "他聖誕節有跑，但不是只有那天。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does a hospice do?",
+   "options": [
+    "It teaches people to run.",
+    "It sells sports shoes.",
+    "It fixes old cars.",
+    "It cares for people near the end of life."
+   ],
+   "answer": 3,
+   "explain": "第二段說明安寧療護機構照顧生命接近終點的人。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who joined Mark in June?",
+   "options": [
+    "His mother",
+    "An old coworker",
+    "A doctor",
+    "His son"
+   ],
+   "answer": 1,
+   "explain": "第三段說六月有一位以前的同事加入。",
+   "notes": [
+    "他的母親在 1995 年過世。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did Mark do on Christmas Day?",
+   "options": [
+    "He went for a run.",
+    "He stayed in bed.",
+    "He started a new job.",
+    "He bought a machine."
+   ],
+   "answer": 0,
+   "explain": "第四段說他聖誕節也沒有停下來。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "time": "次（each time 每次）；時間（find time 找出時間）",
+  "last": "最後的",
+  "raise": "募集（raise money 募款）",
+  "care": "照顧（care for）",
+  "too": "也",
+  "there": "那裡",
+  "alone": "獨自",
+  "then": "然後、接著",
+  "full": "滿的（心中充實）"
+ }
+}

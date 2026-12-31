@@ -1,0 +1,240 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "Blood Test Could Prevent Many Mistakes in Alzheimer's Diagnosis",
+ "titleZh": "血液檢測可望減少阿茲海默症誤診",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+  "date": "2026-12-30"
+ },
+ "paragraphs": [
+  {
+   "en": "When an older person starts to forget things, it is not always easy to find out why. Alzheimer's disease is one possible cause, but there are others. A large study now suggests that a blood test can help doctors to make fewer mistakes.",
+   "zh": "年長者開始忘東忘西時，要找出原因並不總是容易。阿茲海默症是可能的原因之一，但還有其他原因。一項大型研究現在指出，一種血液檢測能幫助醫師減少誤判。"
+  },
+  {
+   "en": "The test, called PrecivityAD2, received official clearance in the US in August. It looks for signs of amyloid, a protein that collects in the brains of people with Alzheimer's. More than 3,300 people with memory or thinking problems took part in the study. They came from the US, Sweden, Taiwan and South Korea.",
+   "zh": "這項名為 PrecivityAD2 的檢測，八月在美國獲得官方許可。它尋找類澱粉蛋白的跡象，這種蛋白質會堆積在阿茲海默症患者的腦中。超過 3,300 名有記憶或思考問題的人參加了研究，他們來自美國、瑞典、台灣和南韓。"
+  },
+  {
+   "en": "In the main group, about 81 percent received a clear answer. Positive results were correct 94 percent of the time, and negative results were correct 92 percent of the time. The other 19 percent were told \"likely positive.\" The researchers say that these patients need more tests.",
+   "zh": "在主要的研究群體中，約 81% 的人得到明確的答案。陽性結果有 94% 正確，陰性結果有 92% 正確。其餘 19% 的結果是「可能為陽性」，研究人員表示這些患者需要進一步檢查。"
+  },
+  {
+   "en": "The team also studied 1,194 patients in Sweden. Without the test, doctors were wrong about the cause in about 26 percent of cases. The blood test pointed to the right answer in about three out of four of those cases.",
+   "zh": "團隊也研究了瑞典的 1,194 名患者。在沒有這項檢測的情況下，醫師對病因的判斷約有 26% 是錯的。而在這些誤判的病例中，血液檢測約有四分之三指向正確的答案。"
+  },
+  {
+   "en": "A correct answer matters because some new drugs can slow the disease in its early stage. Before using them, doctors must confirm that amyloid is present. Brain scans can do this, but they cost more and are harder to get.",
+   "zh": "正確的判斷很重要，因為有些新藥能在疾病早期減緩惡化。使用這些藥之前，醫師必須確認患者腦中有類澱粉蛋白。腦部掃描可以做到，但費用較高，也比較不容易取得。"
+  },
+  {
+   "en": "The study has limits. Most of the people in it were white, and all lived in high- or middle-income countries. The test is also not meant for healthy people without symptoms.",
+   "zh": "這項研究有其限制。參與者大多是白人，而且都住在高收入或中等收入國家。此外，這項檢測並不適用於沒有症狀的健康民眾。"
+  }
+ ],
+ "cloze": "To all patients:\nOur clinic will be closed on Monday, January 4, because the computer system is being updated. If you have an appointment on that day, our staff will call you to (5) a new time. We are sorry for any (6) this may cause.\nRiverside Clinic",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The doctor asked the patient ____ he had slept well.",
+   "options": [
+    "that",
+    "whether",
+    "what",
+    "which"
+   ],
+   "answer": 1,
+   "explain": "ask 後面用 whether 表示「是否」。",
+   "notes": [
+    "ask 這裡要用表示「是否」的字，不用 that。",
+    "whether 表示「是否」，正確。",
+    "what 要當主詞或受詞，但句子已經完整。",
+    "which 後面要有選擇的對象。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The results ____ to patients by email yesterday.",
+   "options": [
+    "sent",
+    "send",
+    "were sent",
+    "are sending"
+   ],
+   "answer": 2,
+   "explain": "結果是「被寄出」，又是昨天，用過去被動式。",
+   "notes": [
+    "少了 were，不是被動式。",
+    "send 是現在主動式。",
+    "were sent 是過去被動式，正確。",
+    "yesterday 不能配現在進行式，語態也不對。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This test is much ____ than a brain scan.",
+   "options": [
+    "cheaper",
+    "cheap",
+    "cheapest",
+    "cheaply"
+   ],
+   "answer": 0,
+   "explain": "much 後面接比較級，再接 than。",
+   "notes": [
+    "cheaper than 正確。",
+    "cheap 是原級，不能接 than。",
+    "最高級不能接 than。",
+    "cheaply 是副詞，不能放在 is 後面。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Please fill out this form ____ you see the doctor.",
+   "options": [
+    "during",
+    "until",
+    "by",
+    "before"
+   ],
+   "answer": 3,
+   "explain": "看醫師「之前」填表，用連接詞 before。",
+   "notes": [
+    "during 是介系詞，不能接句子。",
+    "until 表示「一直到」，和 fill out 語意不合。",
+    "by 是介系詞，不能接句子。",
+    "before 可以接句子，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "arrive",
+    "arrange",
+    "agree",
+    "appear"
+   ],
+   "answer": 1,
+   "explain": "arrange a time 表示「安排時間」。",
+   "notes": [
+    "arrive 是「抵達」，不能接 a new time。",
+    "arrange a new time 表示「另外安排時間」，正確。",
+    "agree 後面要先接 on。",
+    "appear 是「出現」，不能接受詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "convenient",
+    "inconvenient",
+    "inconvenience",
+    "conveniently"
+   ],
+   "answer": 2,
+   "explain": "any 後面需要名詞，「造成不便」用 inconvenience。",
+   "notes": [
+    "convenient 是形容詞。",
+    "inconvenient 是形容詞。",
+    "inconvenience 是名詞「不便」，正確。",
+    "conveniently 是副詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the test look for?",
+   "options": [
+    "A protein linked to Alzheimer's",
+    "A kind of bacteria",
+    "A broken bone",
+    "The patient's age"
+   ],
+   "answer": 0,
+   "explain": "第二段說它尋找類澱粉蛋白的跡象。",
+   "notes": [
+    "和第二段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What should happen to patients whose result is \"likely positive\"?",
+   "options": [
+    "They should stop seeing doctors.",
+    "They should move to Sweden.",
+    "They should take a drug at once.",
+    "They should have more tests."
+   ],
+   "answer": 3,
+   "explain": "第三段說這些患者需要進一步檢查。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How often were doctors in Sweden wrong without the test?",
+   "options": [
+    "In about 8 percent of cases",
+    "In about 19 percent of cases",
+    "In about 26 percent of cases",
+    "In about 81 percent of cases"
+   ],
+   "answer": 2,
+   "explain": "第四段說約 26% 的病例判斷錯誤。",
+   "notes": [
+    "文章沒有這樣說。",
+    "19% 是「可能為陽性」的比例。",
+    "和第四段一致，正確。",
+    "81% 是得到明確答案的比例。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who should NOT use this test, according to the article?",
+   "options": [
+    "Older people with memory problems",
+    "People with no symptoms",
+    "People with thinking problems",
+    "Patients at clinics"
+   ],
+   "answer": 1,
+   "explain": "第六段說檢測不適用於沒有症狀的健康民眾。",
+   "notes": [
+    "研究對象就是有記憶問題的人。",
+    "和第六段一致，正確。",
+    "研究對象包括有思考問題的人。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "there": "（there are）有",
+  "study": "研究",
+  "suggest": "顯示、指出",
+  "call": "稱為",
+  "official": "官方的",
+  "look": "尋找（look for）",
+  "sign": "跡象",
+  "part": "參加（take part in）",
+  "positive": "陽性的",
+  "correct": "正確的",
+  "time": "時候（94 percent of the time 94% 的情況）",
+  "patient": "病人",
+  "right": "正確的",
+  "matter": "重要",
+  "stage": "階段",
+  "present": "存在的",
+  "hard": "困難的",
+  "get": "取得"
+ }
+}

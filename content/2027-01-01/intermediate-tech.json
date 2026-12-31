@@ -1,0 +1,230 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "Tree Rings Show Forests Are Taking In More Carbon",
+ "titleZh": "樹木年輪顯示：森林吸收的碳變多了",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+  "date": "2026-12-31"
+ },
+ "paragraphs": [
+  {
+   "en": "Every year, a tree adds a new ring inside its trunk. These rings can tell us much more than a tree's age. An international team has used them to learn how forests have reacted to more than a century of rising carbon dioxide.",
+   "zh": "樹木每年都會在樹幹裡增加一圈新的年輪，而年輪能告訴我們的，遠不只是樹齡。一個國際團隊利用年輪，了解森林對一百多年來不斷增加的二氧化碳有什麼反應。"
+  },
+  {
+   "en": "The researchers studied rings from 144 kinds of trees in about 500 forests around the world. They found that forests now take in about 25 percent more carbon dioxide than they did at the start of the 1900s.",
+   "zh": "研究人員研究了全球約 500 座森林中 144 種樹木的年輪。他們發現，和二十世紀初相比，森林現在吸收的二氧化碳多了約 25%。"
+  },
+  {
+   "en": "Trees use sunlight, water and carbon dioxide to make their own food. This process is called photosynthesis. As the air has filled with more carbon dioxide, trees have become better at it. The strongest change compared with the past was in cold northern forests, while tropical forests showed the largest total increase.",
+   "zh": "樹木利用陽光、水和二氧化碳製造自己的養分，這個過程稱為光合作用。隨著空氣中的二氧化碳增加，樹木進行光合作用的能力也變強了。和過去相比，變化幅度最大的是寒冷的北方森林，而熱帶森林的總增加量最大。"
+  },
+  {
+   "en": "The findings also raise a question about computer models. One well-known model shows a small decrease in photosynthesis over the same period. The new data could help scientists to improve such models and make better predictions about the climate.",
+   "zh": "這些發現也對電腦模型提出了疑問。一個知名的模型顯示，光合作用在同一時期略微減少。新的資料可以幫助科學家改進這類模型，對氣候做出更好的預測。"
+  },
+  {
+   "en": "Forests take in about a quarter of the carbon that human activity produces each year. However, senior author Christopher Still warns that more photosynthesis does not always mean faster growth or more stored carbon. A tree may use the extra carbon for its roots, leaves or seeds, and tree rings cannot show this.",
+   "zh": "森林每年吸收人類活動所產生碳的大約四分之一。不過，資深作者 Christopher Still 提醒，光合作用增加，不一定代表樹長得更快或儲存更多碳。樹木可能把多餘的碳用在根、葉或種子上，而年輪無法顯示這些。"
+  }
+ ],
+ "cloze": "Notice to Residents\nThe city will plant 200 trees along Lake Road next week. During the work, one side of the road will be closed, (5) drivers should expect delays. We hope the trees will make the area cooler and more (6) in summer.\nCity Parks Office",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The number of trees in the park ____ increased since 2010.",
+   "options": [
+    "have",
+    "has",
+    "are",
+    "is"
+   ],
+   "answer": 1,
+   "explain": "主詞是 the number（單數），又有 since，用 has increased。",
+   "notes": [
+    "have 配複數，但 the number 是單數。",
+    "has increased 是現在完成式，正確。",
+    "are 配複數，意思也不對。",
+    "since 2010 要配完成式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Please pay attention ____ the signs in the forest.",
+   "options": [
+    "for",
+    "with",
+    "at",
+    "to"
+   ],
+   "answer": 3,
+   "explain": "pay attention to 表示「注意」。",
+   "notes": [
+    "pay attention 後面不接 for。",
+    "pay attention 後面不接 with。",
+    "pay attention 後面不接 at。",
+    "pay attention to 正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The scientist ____ wrote this report lives in Oregon.",
+   "options": [
+    "who",
+    "whose",
+    "which",
+    "whom"
+   ],
+   "answer": 0,
+   "explain": "先行詞是人，在子句中當主詞，用 who。",
+   "notes": [
+    "who 當主詞，正確。",
+    "whose 後面要接名詞。",
+    "which 用來指事物。",
+    "whom 只能當受詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The old bridge was ____ by a new one.",
+   "options": [
+    "replaced",
+    "replace",
+    "replacing",
+    "replacement"
+   ],
+   "answer": 0,
+   "explain": "be 動詞加過去分詞表示被動。",
+   "notes": [
+    "was replaced 表示「被取代」，正確。",
+    "was 後面不能接原形動詞。",
+    "was replacing 是主動，和 by 不合。",
+    "replacement 是名詞，語意不通。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "but",
+    "or",
+    "so",
+    "if"
+   ],
+   "answer": 2,
+   "explain": "道路封閉，「所以」駕駛人會遇到延誤，用 so。",
+   "notes": [
+    "but 表示相反，語意不合。",
+    "or 表示選擇，語意不合。",
+    "so 表示結果，正確。",
+    "if 表示條件，語意不合。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "comfort",
+    "comfortable",
+    "comfortably",
+    "comforts"
+   ],
+   "answer": 1,
+   "explain": "make the area 後面接形容詞，和 cooler 並列。",
+   "notes": [
+    "comfort 是名詞。",
+    "more comfortable 是形容詞比較級，正確。",
+    "comfortably 是副詞。",
+    "comforts 不是形容詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the researchers study?",
+   "options": [
+    "Tree rings",
+    "Ocean water",
+    "Animal bones",
+    "City air"
+   ],
+   "answer": 0,
+   "explain": "第二段說他們研究了 144 種樹木的年輪。",
+   "notes": [
+    "和第二段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Where was the largest total increase found?",
+   "options": [
+    "In city parks",
+    "In cold northern forests",
+    "In deserts",
+    "In tropical forests"
+   ],
+   "answer": 3,
+   "explain": "第三段說熱帶森林的總增加量最大。",
+   "notes": [
+    "文章沒有這樣說。",
+    "北方森林是「和過去相比」變化幅度最大。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How does one well-known model differ from the new data?",
+   "options": [
+    "It shows a much larger increase.",
+    "It includes only one forest.",
+    "It shows a small decrease.",
+    "It covers only one year."
+   ],
+   "answer": 2,
+   "explain": "第四段說該模型顯示光合作用略微減少。",
+   "notes": [
+    "第四段說模型顯示減少。",
+    "文章沒有這樣說。",
+    "和第四段一致，正確。",
+    "第四段說是同一時期。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does Still warn about?",
+   "options": [
+    "Trees will stop making food.",
+    "More photosynthesis may not mean faster growth.",
+    "Tree rings are always wrong.",
+    "Forests produce most of the carbon in the air."
+   ],
+   "answer": 1,
+   "explain": "第五段說光合作用增加不一定代表長得更快。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第五段一致，正確。",
+    "他只說年輪無法顯示某些用途。",
+    "文章說森林吸收碳。"
+   ]
+  }
+ ],
+ "senses": {
+  "much": "……得多（much more 多得多）",
+  "age": "年齡、樹齡",
+  "study": "研究",
+  "kind": "種類",
+  "call": "稱為",
+  "cold": "寒冷的",
+  "raise": "提出（raise a question）",
+  "model": "（電腦）模型",
+  "store": "儲存"
+ },
+ "forms": {
+  "lives": "live"
+ }
+}
