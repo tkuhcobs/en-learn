@@ -1,0 +1,233 @@
+{
+ "level": "intermediate",
+ "topic": "health",
+ "title": "Strawberry Leaves May Help Protect Nerve Cells, Mouse Study Suggests",
+ "titleZh": "小鼠研究顯示，草莓葉可能有助於保護神經細胞",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+  "date": "2026-12-30"
+ },
+ "paragraphs": [
+  {
+   "en": "When farmers grow strawberries, they usually throw the leaves away. A new study from Japan suggests that these leaves may be more useful than people think. In mice with symptoms like those of Parkinson's disease, an extract from strawberry leaves improved movement and reduced damage to nerve cells.",
+   "zh": "農民種植草莓時，通常會把葉子丟掉。日本的一項新研究顯示，這些葉子可能比大家想的更有用。在出現類似帕金森氏症症狀的小鼠身上，草莓葉萃取物改善了動作能力，也減少了神經細胞的損傷。"
+  },
+  {
+   "en": "Parkinson's disease affects millions of people around the world, and the number is rising as populations age. Scientists believe that oxidative stress plays a part in the loss of nerve cells. This happens when there are too many harmful molecules for the body to control. For this reason, researchers are interested in natural antioxidants, which help to protect cells.",
+   "zh": "全世界有數百萬人罹患帕金森氏症，而且隨著人口老化，人數持續增加。科學家認為，氧化壓力是神經細胞流失的原因之一。當有害分子太多，身體無法控制時，就會發生這種情況。因此，研究人員對有助於保護細胞的天然抗氧化物很感興趣。"
+  },
+  {
+   "en": "The team was led by Professor Akiko Kojima-Yuasa of Osaka Metropolitan University. She says that strawberry leaves contain more polyphenols, a type of antioxidant, than the fruit itself. However, scientists still know little about what these leaves can do in the body.",
+   "zh": "這個團隊由大阪公立大學的 Akiko Kojima-Yuasa 教授領導。她表示，草莓葉所含的多酚（一種抗氧化物）比果實本身還多。不過，科學家對這些葉子在體內能發揮什麼作用，所知仍然很少。"
+  },
+  {
+   "en": "In laboratory tests, the extract seemed to work in two ways. First, it turned on a protein that helps cells defend themselves. Second, it encouraged cells to clear away damaged mitochondria, the tiny parts that produce energy. Scientists suspect that these damaged parts add to nerve problems in the early stages of the disease.",
+   "zh": "在實驗室測試中，這種萃取物似乎透過兩種方式發揮作用。第一，它啟動了一種幫助細胞自我防禦的蛋白質。第二，它促使細胞清除受損的粒線體，也就是產生能量的微小構造。科學家懷疑，這些受損的構造在疾病早期會加重神經問題。"
+  },
+  {
+   "en": "There is one important limit. It is still unknown whether the extract would protect people in the same way. Even so, the researchers hope their work will offer a new way to think about preventing the disease. Using parts of plants that are now thrown away could also reduce waste.",
+   "zh": "這項研究有一個重要的限制：目前還不知道這種萃取物是否能以同樣方式保護人類。即使如此，研究人員仍希望這項成果能為預防這種疾病提供新的思考方向。利用現在被丟棄的植物部位，也可以減少浪費。"
+  }
+ ],
+ "cloze": "To: All Kitchen Staff\nFrom: Mark Hill\nFrom next Monday, please do not throw away fruit and vegetable waste. Put it in the green boxes (5) the back door. A local farm will (6) the boxes every evening. If you have any questions, please talk to me.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The new medicine is still being ____ in the laboratory.",
+   "options": [
+    "test",
+    "tested",
+    "testing",
+    "tests"
+   ],
+   "answer": 1,
+   "explain": "being 後面接過去分詞，表示「正在被測試」。",
+   "notes": [
+    "being 後面不能接原形。",
+    "is being tested 是現在進行被動式，正確。",
+    "being testing 不合文法。",
+    "being 後面不能接 tests 表示被動。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "____ the results look good, the medicine is not ready for use yet.",
+   "options": [
+    "Although",
+    "Because",
+    "Despite",
+    "Unless"
+   ],
+   "answer": 0,
+   "explain": "前後語意相反，且後面接子句，用 Although。",
+   "notes": [
+    "Although 表示「雖然」，後面接子句，正確。",
+    "Because 表示「因為」，語意不合。",
+    "Despite 後面接名詞，不接子句。",
+    "Unless 表示「除非」，語意不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The professor gave a clear ____ of how the cells work.",
+   "options": [
+    "explain",
+    "explained",
+    "explains",
+    "explanation"
+   ],
+   "answer": 3,
+   "explain": "a clear 後面接名詞。",
+   "notes": [
+    "explain 是動詞。",
+    "explained 是動詞變化形。",
+    "explains 是動詞變化形。",
+    "explanation 是名詞「說明」，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "Farmers can reduce waste ____ using every part of the plant.",
+   "options": [
+    "for",
+    "at",
+    "by",
+    "to"
+   ],
+   "answer": 2,
+   "explain": "by 加動名詞表示「藉由……方法」。",
+   "notes": [
+    "for using 表示用途，不表示方法。",
+    "at 不能這樣用。",
+    "by using 表示「藉由使用」，正確。",
+    "to 後面在這裡應接原形，不接 using。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "during",
+    "beside",
+    "among",
+    "since"
+   ],
+   "answer": 1,
+   "explain": "箱子放在後門「旁邊」，用 beside。",
+   "notes": [
+    "during 接一段時間。",
+    "beside the back door 表示「在後門旁」，正確。",
+    "among 用在三者以上之中。",
+    "since 接時間起點。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "collect",
+    "collects",
+    "collected",
+    "collecting"
+   ],
+   "answer": 0,
+   "explain": "will 後面接原形動詞。",
+   "notes": [
+    "will collect 正確。",
+    "will 後面的動詞不加 s。",
+    "will 後面不接過去式。",
+    "will 後面不直接接 collecting。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the article mainly about?",
+   "options": [
+    "How to grow better strawberries",
+    "Why mice eat strawberry leaves",
+    "A possible use for leaves that are usually thrown away",
+    "A new way to cook fruit"
+   ],
+   "answer": 2,
+   "explain": "全文談通常被丟棄的草莓葉可能有的用途。",
+   "notes": [
+    "文章沒有這樣說。",
+    "小鼠接受的是萃取物，文章沒有談牠們為何吃葉子。",
+    "和全文主旨一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does Professor Kojima-Yuasa say about the leaves?",
+   "options": [
+    "They are dangerous to eat.",
+    "They are sold in many stores.",
+    "They have no taste.",
+    "They contain more polyphenols than the fruit."
+   ],
+   "answer": 3,
+   "explain": "第三段說葉子的多酚比果實多。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the extract do in laboratory tests?",
+   "options": [
+    "It helped cells remove damaged parts.",
+    "It stopped cells from producing energy.",
+    "It made cells grow larger.",
+    "It turned cells green."
+   ],
+   "answer": 0,
+   "explain": "第四段說它促使細胞清除受損的粒線體。",
+   "notes": [
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is still unknown?",
+   "options": [
+    "Who led the study",
+    "Whether the extract would protect people",
+    "Whether the leaves contain antioxidants",
+    "Where the study was done"
+   ],
+   "answer": 1,
+   "explain": "第五段說還不知道是否能同樣保護人類。",
+   "notes": [
+    "第三段寫出了領導者。",
+    "和第五段一致，正確。",
+    "第三段說葉子含有抗氧化物。",
+    "第一段和第三段說明研究來自日本。"
+   ]
+  }
+ ],
+ "senses": {
+  "study": "研究",
+  "suggest": "顯示、指出",
+  "age": "變老、老化",
+  "stress": "壓力（oxidative stress 氧化壓力）",
+  "part": "作用（play a part in 是……的原因之一）；構造、部位",
+  "there": "（there is）有",
+  "too": "太（too many 太多）",
+  "body": "身體",
+  "lead": "領導",
+  "work": "發揮作用；研究成果",
+  "way": "方式",
+  "second": "第二",
+  "stage": "階段",
+  "plant": "植物",
+  "waste": "浪費、廢棄物"
+ }
+}

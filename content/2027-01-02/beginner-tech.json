@@ -1,0 +1,229 @@
+{
+ "level": "beginner",
+ "topic": "tech",
+ "title": "This \"Blind Snake\" Is Not a Snake",
+ "titleZh": "這種「盲蛇」其實不是蛇",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+  "date": "2026-12-31"
+ },
+ "paragraphs": [
+  {
+   "en": "It looks like a snake, but it is not one. It has no legs, and it lives under the ground. It is an amphibian, so its relatives are frogs and salamanders.",
+   "zh": "牠看起來像蛇，但並不是蛇。牠沒有腳，住在地底下。牠是兩棲動物，所以牠的親戚是青蛙和蠑螈。"
+  },
+  {
+   "en": "Scientists in Brazil have named this new species Siphonops maria. People call animals like this \"blind snakes.\" Their eyes are very small, and they cannot see well. Special parts of their heads help them find their way.",
+   "zh": "巴西的科學家把這個新物種命名為 Siphonops maria。人們把這類動物叫作「盲蛇」。牠們的眼睛非常小，看不太清楚，靠頭上的特殊構造來找路。"
+  },
+  {
+   "en": "Scientists found one of these animals in a national park in Rio de Janeiro in 2015. At first, they thought it was a kind they already knew. But Adriano Maciel saw that its teeth and the rings on its body were different. DNA tests also showed that it was a different animal.",
+   "zh": "2015 年，科學家在里約熱內盧的一座國家公園發現了其中一隻。一開始，他們以為那是已知的種類。但 Adriano Maciel 發現牠的牙齒和身上的環紋不一樣。DNA 檢測也顯示，牠是不同的動物。"
+  },
+  {
+   "en": "Maciel then looked at old animals in museums. One came from 1902. For more than 100 years, it had the wrong name.",
+   "zh": "Maciel 接著查看博物館裡的舊標本。其中一隻是 1902 年採集的，一百多年來都被叫錯名字。"
+  },
+  {
+   "en": "Why \"maria\"? More than 12 million people in Brazil are named Maria. The name also honors one special Maria. She was one of 11 enslaved people who planted over 100,000 trees in Rio in the 1800s.",
+   "zh": "為什麼叫「maria」？在巴西，有超過 1,200 萬人名叫 Maria。這個名字也是為了紀念一位特別的 Maria。1800 年代，有 11 位受奴役的人在里約種下超過 100,000 棵樹，她就是其中一位。"
+  }
+ ],
+ "cloze": "Dear students,\nOn Friday, we will visit the animal museum. The bus (5) at 9 a.m., so please do not be late. You can take photos, but you cannot (6) the animals.\nMs. Brown",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "A snake does not ____ any legs.",
+   "options": [
+    "has",
+    "having",
+    "have",
+    "had"
+   ],
+   "answer": 2,
+   "explain": "does not 後面接原形動詞。",
+   "notes": [
+    "does not 後面不能用 has。",
+    "does not 後面不能用 having。",
+    "have 是原形，正確。",
+    "does not 後面不能用過去式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "There is a small frog ____ the table. I can see its legs under there.",
+   "options": [
+    "under",
+    "between",
+    "into",
+    "from"
+   ],
+   "answer": 0,
+   "explain": "後句說在下面（under there），用 under。",
+   "notes": [
+    "under 表示「在……下面」，正確。",
+    "between 要在兩者之間，只有一張桌子不合。",
+    "into 表示「進入」，不合。",
+    "from 表示「從」，不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This is ____ old map. It is from 1902.",
+   "options": [
+    "a",
+    "two",
+    "many",
+    "an"
+   ],
+   "answer": 3,
+   "explain": "old 是母音開頭，前面用 an。",
+   "notes": [
+    "a 用在子音開頭的字前面。",
+    "two 要接複數。",
+    "many 要接複數。",
+    "an old map 正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "We ____ to the zoo last Sunday.",
+   "options": [
+    "go",
+    "went",
+    "goes",
+    "will go"
+   ],
+   "answer": 1,
+   "explain": "last Sunday 是過去，用過去式 went。",
+   "notes": [
+    "go 是現在式。",
+    "went 是過去式，正確。",
+    "goes 是現在式，也不配 we。",
+    "will go 是未來式。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "leave",
+    "leaving",
+    "left",
+    "leaves"
+   ],
+   "answer": 3,
+   "explain": "主詞 The bus 是單數，用 leaves 表示排定的時間。",
+   "notes": [
+    "主詞是單數，動詞要加 s。",
+    "少了 be 動詞。",
+    "活動還沒發生，不用過去式。",
+    "The bus leaves at 9 a.m. 正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "touch",
+    "touched",
+    "touches",
+    "touching"
+   ],
+   "answer": 0,
+   "explain": "cannot 後面接原形動詞。",
+   "notes": [
+    "cannot touch 正確。",
+    "cannot 後面不接過去式。",
+    "cannot 後面的動詞不加字尾。",
+    "cannot 後面不接 touching。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the animal?",
+   "options": [
+    "It has four long legs.",
+    "It lives in tall trees.",
+    "It is an amphibian.",
+    "It can see very well."
+   ],
+   "answer": 2,
+   "explain": "第一段說牠是兩棲動物。",
+   "notes": [
+    "第一段說牠沒有腳。",
+    "第一段說牠住在地底下。",
+    "和第一段一致，正確。",
+    "第二段說牠們看不太清楚。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Where did scientists find one in 2015?",
+   "options": [
+    "In a river in France",
+    "In a national park",
+    "In a school",
+    "On a farm"
+   ],
+   "answer": 1,
+   "explain": "第三段說是在里約熱內盧的一座國家公園。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What was different about the animal?",
+   "options": [
+    "Its teeth and body rings",
+    "Its long hair",
+    "Its loud voice",
+    "Its big ears"
+   ],
+   "answer": 0,
+   "explain": "第三段說牙齒和身上的環紋不同。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the special Maria do?",
+   "options": [
+    "She worked at a museum.",
+    "She found the animal.",
+    "She helped plant many trees.",
+    "She wrote a book about snakes."
+   ],
+   "answer": 2,
+   "explain": "最後一段說她是種下超過 100,000 棵樹的人之一。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和最後一段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "look": "看起來（look like）；查看（look at）",
+  "ground": "地面（under the ground 地底下）",
+  "relative": "親戚",
+  "call": "稱呼、叫作",
+  "part": "部位",
+  "way": "路（find their way 找路）",
+  "park": "公園（national park 國家公園）",
+  "kind": "種類",
+  "body": "身體",
+  "then": "然後、接著",
+  "plant": "種植"
+ }
+}

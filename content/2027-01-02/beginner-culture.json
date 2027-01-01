@@ -1,0 +1,230 @@
+{
+ "level": "beginner",
+ "topic": "culture",
+ "title": "Hot Dogs Help Bring a Lost Dog Home",
+ "titleZh": "靠著熱狗，走失的狗狗終於回家",
+ "source": {
+  "name": "Good News Network",
+  "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+  "date": "2026-12-31"
+ },
+ "paragraphs": [
+  {
+   "en": "Tucker is a gentle dog. On October 11, he went for a walk in the mountains of New York with his owner, Sam Talbot. When they stopped to rest, Tucker ran into the woods.",
+   "zh": "Tucker 是一隻溫和的狗。10 月 11 日，牠和飼主 Sam Talbot 一起到紐約州的山區健行。他們停下來休息時，Tucker 跑進了樹林。"
+  },
+  {
+   "en": "Sam called him for the rest of the day, but he did not come back. She made posters and asked for help online.",
+   "zh": "Sam 那天一直呼喚牠，但牠沒有回來。她製作了海報，也在網路上求助。"
+  },
+  {
+   "en": "Then a photo from a drone showed something strange. Tucker was with a mother coyote and her three babies! A coyote is a wild animal that looks like a small wolf. Sam left toys, clothes and his bed in that place. Later, someone saw the coyote with the toys in her mouth.",
+   "zh": "後來，一張無人機照片拍到了奇怪的畫面：Tucker 竟然和一隻郊狼媽媽以及牠的三隻寶寶在一起！郊狼是一種野生動物，長得像小型的狼。Sam 在那裡留下玩具、衣服和 Tucker 的床。之後，有人看到那隻郊狼嘴裡叼著那些玩具。"
+  },
+  {
+   "en": "Weeks later, Tucker came to Linda Piper's house. He was now about 16 miles from the place where he got lost. He ran away when he saw her. So Linda put hot dogs on the ground, all the way to a dog crate. Soon, Tucker was inside.",
+   "zh": "幾週後，Tucker 來到 Linda Piper 家，這時牠離走失的地方大約 16 英里。牠一看到她就跑走了。於是 Linda 把熱狗放在地上，一路排到狗籠。沒過多久，Tucker 就進了籠子。"
+  },
+  {
+   "en": "There are 46 high mountains in the area. Sam still hopes to climb them all with Tucker. He has already climbed 12!",
+   "zh": "那個地區有 46 座高山。Sam 仍然希望和 Tucker 一起爬完全部，而牠已經爬過 12 座了！"
+  }
+ ],
+ "cloze": "LOST CAT\nOur cat Coco (5) lost last Monday near Green Park. She is small and white. If you see (6), please call Amy at 555-0142. Thank you!",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "Please be quiet. The baby ____.",
+   "options": [
+    "sleep",
+    "is sleeping",
+    "slept",
+    "sleeping"
+   ],
+   "answer": 1,
+   "explain": "請安靜，因為寶寶「正在睡」，用現在進行式。",
+   "notes": [
+    "主詞是單數，sleep 要變化。",
+    "is sleeping 表示「正在睡」，正確。",
+    "slept 是過去式，和請安靜不合。",
+    "少了 be 動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "I have two dogs. ____ names are Max and Lucy.",
+   "options": [
+    "They",
+    "Them",
+    "Their",
+    "There"
+   ],
+   "answer": 2,
+   "explain": "名詞 names 前面用所有格 Their。",
+   "notes": [
+    "They 是主格，不能放在名詞前。",
+    "Them 是受格，不能放在名詞前。",
+    "Their names 表示「牠們的名字」，正確。",
+    "There 表示「那裡」，不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "My house is not far ____ the park.",
+   "options": [
+    "from",
+    "with",
+    "on",
+    "of"
+   ],
+   "answer": 0,
+   "explain": "「離……不遠」用 far from。",
+   "notes": [
+    "far from 正確。",
+    "沒有 far with 的用法。",
+    "沒有 far on the park 的用法。",
+    "「離某地遠」不說 far of。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "This mountain is ____ than that one.",
+   "options": [
+    "high",
+    "highest",
+    "very high",
+    "higher"
+   ],
+   "answer": 3,
+   "explain": "有 than，用比較級。",
+   "notes": [
+    "high 是原級，不能接 than。",
+    "最高級不能接 than。",
+    "very high 不是比較級。",
+    "higher than 表示「比……高」，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "get",
+    "got",
+    "gets",
+    "getting"
+   ],
+   "answer": 1,
+   "explain": "last Monday 是過去，用過去式 got。",
+   "notes": [
+    "get 是現在式，也不配單數主詞。",
+    "got lost 表示「走失了」，正確。",
+    "gets 是現在式，不配 last Monday。",
+    "少了 be 動詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "she",
+    "hers",
+    "her",
+    "his"
+   ],
+   "answer": 2,
+   "explain": "see 後面接受格 her。",
+   "notes": [
+    "she 是主格，不能放在 see 後面。",
+    "hers 表示「她的東西」，不合。",
+    "see her 正確。",
+    "his 表示「他的」，不合。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When did Tucker run into the woods?",
+   "options": [
+    "When he was at home",
+    "When he saw Linda's toys",
+    "When it was raining",
+    "When they stopped to rest"
+   ],
+   "answer": 3,
+   "explain": "第一段說他們停下來休息時，牠跑進樹林。",
+   "notes": [
+    "他們當時在山區。",
+    "文章沒有提到 Linda 有玩具。",
+    "文章沒有這樣說。",
+    "和第一段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What did the drone photo show?",
+   "options": [
+    "Tucker with a family of coyotes",
+    "Tucker in a river",
+    "Sam on a mountain",
+    "A box of hot dogs"
+   ],
+   "answer": 0,
+   "explain": "第三段說 Tucker 和郊狼媽媽及三隻寶寶在一起。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "熱狗是後來 Linda 用的。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How did Linda catch Tucker?",
+   "options": [
+    "She ran after him.",
+    "She used hot dogs.",
+    "She called a doctor.",
+    "She used a drone."
+   ],
+   "answer": 1,
+   "explain": "第四段說她把熱狗一路排到狗籠。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "無人機照片是之前拍的，不是她抓狗的方法。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does Sam want to do?",
+   "options": [
+    "Buy a new dog",
+    "Move to another town",
+    "Climb 46 mountains with Tucker",
+    "Give Tucker to Linda"
+   ],
+   "answer": 2,
+   "explain": "最後一段說 Sam 希望和 Tucker 爬完 46 座山。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和最後一段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "hot": "熱的（hot dog 熱狗）",
+  "dog": "狗（hot dog 熱狗）",
+  "lost": "走失的（get lost 走失）",
+  "call": "呼喚",
+  "park": "公園",
+  "then": "後來、接著",
+  "look": "看起來（look like 長得像）",
+  "place": "地方",
+  "get": "（get lost）走失",
+  "ground": "地面",
+  "way": "路（all the way to 一路到）",
+  "there": "（there are）有"
+ }
+}

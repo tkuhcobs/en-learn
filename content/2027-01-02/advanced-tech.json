@@ -1,0 +1,241 @@
+{
+ "level": "advanced",
+ "topic": "tech",
+ "title": "Webb Telescope Finds Clues to a Star's Final Hours",
+ "titleZh": "韋伯望遠鏡找到恆星最後幾小時的線索",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+  "date": "2026-12-31"
+ },
+ "paragraphs": [
+  {
+   "en": "When a massive star explodes, it leaves behind a cloud of gas and dust. One of these remnants, Cassiopeia A, has now given astronomers an unusual look at events deep inside a star, possibly just hours before it exploded. The results come from NASA's James Webb Space Telescope and were published in The Astrophysical Journal Letters.",
+   "zh": "大質量恆星爆炸後，會留下一團氣體和塵埃。其中一個這樣的殘骸「仙后座 A」，讓天文學家難得一窺恆星深處發生的事，而且可能就在它爆炸前幾個小時。這些成果來自 NASA 的詹姆斯．韋伯太空望遠鏡，並發表於《天文物理期刊通訊》。"
+  },
+  {
+   "en": "Stars produce energy by turning hydrogen into helium. When the hydrogen in the core runs out, the core shrinks and becomes hotter, and helium begins to form heavier elements. In massive stars, this process continues until the core contains iron. Meanwhile, lighter elements keep reacting in the surrounding layers, so the star develops a series of shells, one inside another.",
+   "zh": "恆星把氫轉變成氦來產生能量。當核心的氫用完時，核心會收縮並變得更熱，氦開始形成更重的元素。在大質量恆星中，這個過程會持續到核心含有鐵為止。與此同時，較輕的元素在外圍各層持續反應，因此恆星會形成一連串的殼層，一層包著一層。"
+  },
+  {
+   "en": "These shells do not always stay separate. According to lead author Tea Temim of Columbia University, the material inside them moves and circulates, which can cause shells to merge shortly before the explosion. Such a merger would change the mix of chemicals that is later found in the remnant.",
+   "zh": "這些殼層不一定會一直分開。根據第一作者、哥倫比亞大學的 Tea Temim，殼層內的物質會移動和循環，可能使殼層在爆炸前不久合併。這樣的合併會改變後來在殘骸中發現的化學成分組合。"
+  },
+  {
+   "en": "After the explosion, some of the scattered material turned into dust. The researchers used Webb to map the chemistry of clumps of dust about the size of our solar system. Data from an older telescope, Spitzer, were not sharp enough to show such small details, but they helped the team to choose three places to study. One was made mainly of silica dust and another mainly of carbon dust. The third, known as the Green Monster, was different: it formed from material that the star had released before it exploded.",
+   "zh": "爆炸之後，部分散開的物質變成了塵埃。研究人員利用韋伯望遠鏡，繪製出大小約如太陽系的塵埃團塊的化學分布圖。較舊的史匹哲望遠鏡所提供的資料不夠清晰，無法顯示這麼精細的細節，但幫助團隊選出三個研究地點。其中一處主要由矽石塵埃構成，另一處主要是碳塵埃。第三處被稱為「綠色怪獸」，它與眾不同：形成它的物質，是恆星在爆炸前就釋放出來的。"
+  },
+  {
+   "en": "The team combined Webb's dust map with X-ray data from two other observatories, Chandra and XRISM. Together, the observations suggest that a merger was already under way shortly before the core collapsed. Its chemical signature appears widely across the remnant. Dan Milisavljevic of Purdue University says the team thinks the dust reveals what was happening in the hours before the collapse.",
+   "zh": "研究團隊把韋伯的塵埃分布圖，和錢卓與 XRISM 兩座天文台的 X 光資料結合。這些觀測合起來顯示，核心塌縮前不久，合併就已經在進行。它的化學特徵廣泛出現在整個殘骸中。普渡大學的 Dan Milisavljevic 表示，團隊認為這些塵埃揭露了塌縮前幾個小時內發生的事。"
+  },
+  {
+   "en": "The astronomers did not see the event itself; they worked it out from the chemistry that was left behind. Even so, they say that the same method could help to reconstruct the inner structure of other stars that died long ago. The work also helps to explain which elements exploding stars release into their galaxies, where the material can become part of new stars and planets.",
+   "zh": "天文學家並沒有親眼看到這個事件，而是從留下來的化學成分推斷出來的。即使如此，他們表示，同樣的方法可能有助於重建其他很久以前死亡的恆星的內部結構。這項研究也有助於解釋爆炸的恆星會把哪些元素釋放到星系中，而這些物質可能成為新恆星和行星的一部分。"
+  }
+ ],
+ "cloze": "Dear Ms. Carter,\nThank you for booking a group visit to the Hill Observatory on March 6. Please note that the visit will take place (5) the weather is clear. If we have to cancel, you will receive a full (6) within five working days.\nHill Observatory",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The telescope was ____ designed to study very distant objects.",
+   "options": [
+    "special",
+    "specialize",
+    "specially",
+    "specialist"
+   ],
+   "answer": 2,
+   "explain": "修飾 designed，用副詞。",
+   "notes": [
+    "special 是形容詞。",
+    "specialize 是動詞。",
+    "specially designed 表示「專門設計」，正確。",
+    "specialist 是名詞「專家」。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "By the time the astronomers arrived, the sky ____ cloudy.",
+   "options": [
+    "had become",
+    "becomes",
+    "has become",
+    "will become"
+   ],
+   "answer": 0,
+   "explain": "By the time 加過去式，主要子句用過去完成式。",
+   "notes": [
+    "had become 表示到達之前就已變陰，正確。",
+    "becomes 是現在式，時態不合。",
+    "has become 是現在完成式，時態不合。",
+    "will become 是未來式，時態不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The two companies will ____ next year to form a single business.",
+   "options": [
+    "separate",
+    "merge",
+    "explode",
+    "scatter"
+   ],
+   "answer": 1,
+   "explain": "form a single business 表示「合併」。",
+   "notes": [
+    "separate 表示「分開」，和形成一家公司相反。",
+    "merge 表示「合併」，正確。",
+    "explode 表示「爆炸」，不合。",
+    "scatter 表示「散開」，不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The report was delayed because the printer had run ____ paper.",
+   "options": [
+    "out of",
+    "away from",
+    "up to",
+    "over to"
+   ],
+   "answer": 0,
+   "explain": "run out of 表示「用完」。",
+   "notes": [
+    "run out of paper 表示「紙用完了」，正確。",
+    "run away from 表示「逃離」，不合。",
+    "run up to 表示「跑向」，不合。",
+    "run over to 表示「跑過去」，不合。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "so that",
+    "even though",
+    "as if",
+    "only if"
+   ],
+   "answer": 3,
+   "explain": "觀星要天氣晴朗「才會」舉行，用 only if。",
+   "notes": [
+    "so that 表示目的，語意不合。",
+    "even though 表示「雖然」，語意不合。",
+    "as if 表示「好像」，語意不合。",
+    "only if 表示「只有在……時才」，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "recipe",
+    "refund",
+    "receipt",
+    "reform"
+   ],
+   "answer": 1,
+   "explain": "取消時會收到全額「退款」，用 refund。",
+   "notes": [
+    "recipe 是「食譜」，不合。",
+    "a full refund 表示「全額退款」，正確。",
+    "receipt 是「收據」，沒有 full receipt 這種補償。",
+    "reform 是「改革」，不合。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the article mainly about?",
+   "options": [
+    "Evidence of changes inside a star shortly before it exploded",
+    "The launch of a new space telescope",
+    "How planets move around the sun",
+    "Why older telescopes are more useful"
+   ],
+   "answer": 0,
+   "explain": "全文討論恆星爆炸前不久內部發生變化的證據。",
+   "notes": [
+    "和全文主旨一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "第四段說較舊的望遠鏡資料不夠清晰。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "According to Tea Temim, what can happen to the shells?",
+   "options": [
+    "They can turn into planets.",
+    "They can become colder than dust.",
+    "They can merge before the explosion.",
+    "They can escape from the galaxy."
+   ],
+   "answer": 2,
+   "explain": "第三段說殼層可能在爆炸前不久合併。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How is the Green Monster different from the other two places?",
+   "options": [
+    "It is made mainly of carbon dust.",
+    "It was discovered by a student.",
+    "It is smaller than the Earth.",
+    "It formed from material released before the explosion."
+   ],
+   "answer": 3,
+   "explain": "第四段說它來自恆星爆炸前釋放的物質。",
+   "notes": [
+    "主要是碳塵埃的是另一處。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "How did the team learn about the merger?",
+   "options": [
+    "They watched it happen.",
+    "They studied chemical evidence in the remnant.",
+    "They repeated it in a laboratory.",
+    "They read old reports about the star."
+   ],
+   "answer": 1,
+   "explain": "最後一段說他們從留下的化學成分推斷。",
+   "notes": [
+    "最後一段說他們沒有看到事件本身。",
+    "和第五、六段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "look": "觀察、一窺（give a look at）",
+  "event": "事件",
+  "space": "太空",
+  "light": "輕的",
+  "form": "形成",
+  "keep": "持續（keep reacting 持續反應）",
+  "lead": "主要的（lead author 第一作者）",
+  "tea": "（此處為人名 Tea Temim）",
+  "chemical": "化學物質；化學的",
+  "sharp": "清晰的",
+  "place": "地方",
+  "study": "研究",
+  "green": "綠色的（Green Monster 綠色怪獸）",
+  "release": "釋放",
+  "suggest": "顯示、指出",
+  "way": "（under way）進行中",
+  "appear": "出現",
+  "work": "研究；推斷（work out 推斷出）",
+  "part": "（become part of）成為……的一部分"
+ }
+}

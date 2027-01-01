@@ -1,0 +1,234 @@
+{
+ "level": "intermediate",
+ "topic": "tech",
+ "title": "German Scientists Want to Run AI with Light",
+ "titleZh": "德國科學家想用光來運作 AI",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light",
+  "date": "2027-01-01"
+ },
+ "paragraphs": [
+  {
+   "en": "Artificial intelligence needs a lot of electricity. According to one estimate, training a single advanced model can use about as much power as 100,000 German homes use in a year. Researchers in Germany are now studying a different approach: computers that use light.",
+   "zh": "人工智慧需要大量電力。根據一項估計，訓練一個先進模型所用的電，大約等於 100,000 戶德國家庭一年的用電量。德國的研究人員現在正在研究另一種做法：使用光的電腦。"
+  },
+  {
+   "en": "On December 23, the Max Planck Institute for the Science of Light announced a project called Luminous Intelligence Labs. It brings together three scientists, including Wolfram Pernice of Heidelberg University.",
+   "zh": "12 月 23 日，馬克斯．普朗克光科學研究所宣布了一項名為 Luminous Intelligence Labs 的計畫。這項計畫集合了三位科學家，包括海德堡大學的 Wolfram Pernice。"
+  },
+  {
+   "en": "How can light do math? In a photonic chip, light travels through very small channels. Its brightness can stand for a number, and different colors of light can handle different calculations at the same time. This could make important AI tasks faster and reduce the energy they need.",
+   "zh": "光要怎麼做數學運算？在光子晶片中，光會穿過非常細小的通道。光的亮度可以代表數字，而不同顏色的光可以同時處理不同的計算。這可能讓重要的 AI 工作變得更快，並減少所需的能源。"
+  },
+  {
+   "en": "There have been some promising results. In 2024, researchers at MIT built a photonic chip that finished key calculations in less than half a billionth of a second. In a test with vowel sounds, it was right 92.5 percent of the time, which matched a similar ordinary model. In Heidelberg, early experiments with image recognition have also worked. The team there is working with partners on self-driving electric cars, too.",
+   "zh": "這個領域已經有一些令人期待的成果。2024 年，麻省理工學院（MIT）的研究人員做出一種光子晶片，能在不到二十億分之一秒內完成關鍵計算。在一項母音辨識測試中，它的正確率是 92.5%，和類似的一般模型相當。在海德堡，早期的影像辨識實驗也成功了。那裡的團隊還和合作夥伴一起研究自駕電動車。"
+  },
+  {
+   "en": "However, light will not solve every problem. These systems would still need electricity to produce light and change signals, so the team is also looking at chips that combine light and electronics. It is not clear yet whether the technology can compete with today's largest AI models. Meanwhile, the International Energy Agency expects data centers around the world to use nearly twice as much electricity in 2030 as they did in 2025.",
+   "zh": "不過，光無法解決所有問題。這些系統仍然需要電力來產生光和轉換訊號，因此團隊也在研究結合光與電子元件的晶片。目前還不清楚這項技術能否和當今最大的 AI 模型競爭。與此同時，國際能源總署預計，全球資料中心在 2030 年的用電量會是 2025 年的將近兩倍。"
+  }
+ ],
+ "cloze": "Dear Customer,\nThank you for buying the Sun 200 desk lamp. Please read the guide (5) before you use the lamp. If the light does not turn on, check that the battery is (6) charged. For more help, visit our website.\nBright Home Team",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The new computer is twice as ____ as the old one.",
+   "options": [
+    "fast",
+    "faster",
+    "fastest",
+    "more fast"
+   ],
+   "answer": 0,
+   "explain": "twice as ... as 中間用原級。",
+   "notes": [
+    "twice as fast as 表示「兩倍快」，正確。",
+    "as ... as 中間不用比較級。",
+    "as ... as 中間不用最高級。",
+    "沒有 more fast 這種說法，as ... as 中間也不用比較級。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "We have to ____ our use of electricity to save money.",
+   "options": [
+    "grow",
+    "reduce",
+    "invite",
+    "borrow"
+   ],
+   "answer": 1,
+   "explain": "為了省錢要「減少」用電。",
+   "notes": [
+    "grow 表示「成長、種植」，和省錢不合。",
+    "reduce 表示「減少」，正確。",
+    "invite 表示「邀請」，不合。",
+    "borrow 表示「借入」，不合。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The project, ____ began in December, has three leaders.",
+   "options": [
+    "who",
+    "where",
+    "what",
+    "which"
+   ],
+   "answer": 3,
+   "explain": "先行詞是事物，逗號後的關係子句用 which。",
+   "notes": [
+    "who 用來指人。",
+    "where 用來指地點，後面不缺主詞。",
+    "what 不能引導這種關係子句。",
+    "which 指 the project，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The company ____ a new type of chip last year.",
+   "options": [
+    "develops",
+    "has developed",
+    "developed",
+    "will develop"
+   ],
+   "answer": 2,
+   "explain": "last year 表示過去，用過去式。",
+   "notes": [
+    "develops 是現在式。",
+    "現在完成式不和 last year 連用。",
+    "developed 是過去式，正確。",
+    "will develop 是未來式。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "careful",
+    "careless",
+    "care",
+    "carefully"
+   ],
+   "answer": 3,
+   "explain": "修飾動詞 read，用副詞 carefully。",
+   "notes": [
+    "careful 是形容詞。",
+    "careless 是形容詞，意思也相反。",
+    "care 是名詞或動詞。",
+    "read ... carefully 表示「仔細閱讀」，正確。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "full",
+    "fully",
+    "fuller",
+    "fullness"
+   ],
+   "answer": 1,
+   "explain": "修飾 charged，用副詞 fully。",
+   "notes": [
+    "full 是形容詞，不能修飾 charged。",
+    "fully charged 表示「充飽電」，正確。",
+    "fuller 是形容詞比較級。",
+    "fullness 是名詞。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What problem does the article begin with?",
+   "options": [
+    "AI uses a lot of electricity.",
+    "AI models are too small.",
+    "Germany has too many homes.",
+    "Few people study light."
+   ],
+   "answer": 0,
+   "explain": "第一段說人工智慧需要大量電力。",
+   "notes": [
+    "和第一段一致，正確。",
+    "文章沒有這樣說。",
+    "德國家庭只是用來比較用電量。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "In a photonic chip, what can show a number?",
+   "options": [
+    "The size of the chip",
+    "The sound of the computer",
+    "The brightness of the light",
+    "The name of the model"
+   ],
+   "answer": 2,
+   "explain": "第三段說光的亮度可以代表數字。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第三段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is true about the chip built at MIT?",
+   "options": [
+    "It was made in 2030.",
+    "It got every answer wrong.",
+    "It was used in a car.",
+    "It did as well as a similar ordinary model in a test."
+   ],
+   "answer": 3,
+   "explain": "第四段說它的正確率和類似的一般模型相當。",
+   "notes": [
+    "它是 2024 年做出來的。",
+    "它的正確率是 92.5%。",
+    "研究自駕車的是海德堡的團隊。",
+    "和第四段一致，正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What does the article say about the limits of these systems?",
+   "options": [
+    "They cannot produce any light.",
+    "They would still need some electricity.",
+    "They work only at night.",
+    "They are already larger than data centers."
+   ],
+   "answer": 1,
+   "explain": "第五段說仍需要電力來產生光和轉換訊號。",
+   "notes": [
+    "第五段說它們會用電來產生光。",
+    "和第五段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  }
+ ],
+ "senses": {
+  "light": "光",
+  "model": "（AI）模型",
+  "much": "許多（as much ... as 和……一樣多）",
+  "study": "研究",
+  "approach": "方法、做法",
+  "call": "叫作、名為",
+  "time": "時間（at the same time 同時）；次（92.5 percent of the time 有 92.5% 的次數）",
+  "there": "（there have been）有；那裡",
+  "second": "秒",
+  "sound": "聲音（vowel sounds 母音）",
+  "right": "正確的",
+  "match": "與……相當",
+  "work": "成功、行得通；工作（work with 合作）",
+  "drive": "駕駛（self-driving 自動駕駛的）",
+  "too": "也",
+  "look": "（look at）研究、考慮"
+ }
+}

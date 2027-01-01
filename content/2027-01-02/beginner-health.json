@@ -1,0 +1,222 @@
+{
+ "level": "beginner",
+ "topic": "health",
+ "title": "The UK Starts a Smoke-Free Generation",
+ "titleZh": "英國開始打造無菸世代",
+ "source": {
+  "name": "Euronews",
+  "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+  "date": "2027-01-01"
+ },
+ "paragraphs": [
+  {
+   "en": "A big change came to the UK on January 1, 2027. Shops can no longer sell cigarettes to anyone born on or after January 1, 2009. These young people will never be able to buy cigarettes legally, even when they are old.",
+   "zh": "2027 年 1 月 1 日，英國有了一項重大改變。商店不能再把香菸賣給 2009 年 1 月 1 日以後（含當天）出生的人。這些年輕人永遠無法合法購買香菸，就算老了也一樣。"
+  },
+  {
+   "en": "The law is about selling, not smoking. It does not punish people for smoking. But a shop that breaks the law may have to pay 200 pounds. People who buy cigarettes for others may have to pay, too.",
+   "zh": "這項法律管的是販賣，不是吸菸，並不會因為吸菸而處罰人。不過，違法的商店可能要付 200 英鎊罰款。替別人買香菸的人也可能要付罰款。"
+  },
+  {
+   "en": "Smoking kills about 75,000 people in the UK each year. Health groups say that most smokers start when they are teenagers. Cancer Research UK says the law will stop thousands of cancers in the future.",
+   "zh": "在英國，吸菸每年造成約 75,000 人死亡。健康團體表示，大多數吸菸者是在青少年時期開始的。英國癌症研究基金會（Cancer Research UK）表示，這項法律未來能防止數千例癌症。"
+  },
+  {
+   "en": "In 2025, about 4.9 million adults in the UK smoked. That is nearly one in ten.",
+   "zh": "2025 年，英國約有 490 萬名成年人吸菸，將近每十人就有一人。"
+  },
+  {
+   "en": "The UK is the first country in Europe to make this change. The Maldives was the first in the world. Its law started in 2025.",
+   "zh": "英國是歐洲第一個做出這項改變的國家。全世界第一個則是馬爾地夫，當地的法律在 2025 年上路。"
+  }
+ ],
+ "cloze": "Dear guests,\nOur hotel is now smoke-free. Please do not smoke (5) your room. If you want to smoke, you can (6) the garden behind the hotel.\nThank you for your help.\nSea View Hotel",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "My uncle stopped ____ ten years ago.",
+   "options": [
+    "smoke",
+    "smokes",
+    "smoking",
+    "smoked"
+   ],
+   "answer": 2,
+   "explain": "stop 後面接動名詞，表示「戒掉、停止做某事」。",
+   "notes": [
+    "stop 後面不能直接接原形。",
+    "stop 後面不能接第三人稱單數動詞。",
+    "stop smoking 表示「戒菸」，正確。",
+    "stop 後面不能接過去式。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "She was born ____ 2009.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 0,
+   "explain": "年份前面用 in。",
+   "notes": [
+    "in 加年份，正確。",
+    "on 用在特定某一天。",
+    "at 用在時刻前面。",
+    "to 不能這樣放在年份前表示出生時間。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "There are ____ shops on this street. There are only two.",
+   "options": [
+    "much",
+    "a little",
+    "many",
+    "few"
+   ],
+   "answer": 3,
+   "explain": "只有兩間，表示「很少」，shops 可數，用 few。",
+   "notes": [
+    "much 接不可數名詞。",
+    "a little 接不可數名詞。",
+    "many 表示「很多」，和只有兩間不合。",
+    "few 表示「很少」，接可數名詞，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "You ____ be 18 to enter this club. It is the rule.",
+   "options": [
+    "must",
+    "are",
+    "has",
+    "did"
+   ],
+   "answer": 0,
+   "explain": "規定「必須」，用 must 加原形動詞 be。",
+   "notes": [
+    "must be 表示「必須是」，正確。",
+    "are 後面不能再接 be。",
+    "has 不能直接接 be，也不配 you。",
+    "did 後面接 be 不合文法。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "at",
+    "in",
+    "to",
+    "of"
+   ],
+   "answer": 1,
+   "explain": "在房間裡用 in。",
+   "notes": [
+    "at 不用來說在自己的房間裡面。",
+    "in your room 表示「在你的房間裡」，正確。",
+    "to 表示方向，不合。",
+    "of 表示「……的」，不合。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "using",
+    "used",
+    "uses",
+    "use"
+   ],
+   "answer": 3,
+   "explain": "can 後面接原形動詞。",
+   "notes": [
+    "can 後面不接 using。",
+    "can 後面不接過去式。",
+    "can 後面的動詞不加 s。",
+    "can use 正確。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Who can never buy cigarettes legally in the UK?",
+   "options": [
+    "People who live in cities",
+    "People born on or after January 1, 2009",
+    "People who are over 60",
+    "People from the Maldives"
+   ],
+   "answer": 1,
+   "explain": "第一段說 2009 年 1 月 1 日以後出生的人永遠不能合法購買。",
+   "notes": [
+    "文章沒有這樣說。",
+    "和第一段一致，正確。",
+    "文章沒有這樣說。",
+    "馬爾地夫只是另一個有類似法律的國家。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What may happen to a shop that breaks the law?",
+   "options": [
+    "It must give away food.",
+    "It must move to a new street.",
+    "It may have to pay money.",
+    "It can sell only books."
+   ],
+   "answer": 2,
+   "explain": "第二段說違法商店可能要付 200 英鎊。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和第二段一致，正確。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "When do most smokers start?",
+   "options": [
+    "When they are teenagers",
+    "When they get their first job",
+    "When they are very old",
+    "When they have children"
+   ],
+   "answer": 0,
+   "explain": "第三段說大多數人在青少年時期開始。",
+   "notes": [
+    "和第三段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "Which country was the first in the world to make this change?",
+   "options": [
+    "The UK",
+    "France",
+    "Japan",
+    "The Maldives"
+   ],
+   "answer": 3,
+   "explain": "最後一段說馬爾地夫是全世界第一個。",
+   "notes": [
+    "英國是歐洲第一個，不是世界第一個。",
+    "文章沒有提到法國。",
+    "文章沒有提到日本。",
+    "和最後一段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "smoke": "抽菸；香菸的煙（smoke-free 無菸的）",
+  "free": "沒有……的（smoke-free 無菸的）",
+  "break": "違反（break the law 違法）",
+  "too": "也"
+ }
+}

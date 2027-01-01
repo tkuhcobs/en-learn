@@ -1,0 +1,245 @@
+{
+ "level": "advanced",
+ "topic": "health",
+ "title": "Tiny Particles in the Blood May Carry the Brain Benefits of Exercise",
+ "titleZh": "血液中的微小顆粒，可能是運動護腦的關鍵",
+ "source": {
+  "name": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+  "date": "2026-12-30"
+ },
+ "paragraphs": [
+  {
+   "en": "Exercise has been linked to better brain health, but how do active muscles help an organ that is so far away? New research points to microscopic particles in the blood. The study, published in Nature Aging, suggests that these particles deliver a key protein to the brain, and that the protein achieves little without them.",
+   "zh": "運動和較好的大腦健康有關，但活動中的肌肉要如何幫助距離這麼遠的器官？新研究把焦點指向血液中的微小顆粒。這項發表於《Nature Aging》的研究顯示，這些顆粒會把一種關鍵蛋白質送到大腦，而少了它們，這種蛋白質幾乎起不了作用。"
+  },
+  {
+   "en": "The protein is called irisin. Muscles produce it during exercise, and it has been linked to protection against neurological conditions such as Alzheimer's disease. Yet simply raising the amount of irisin in the blood does not appear to bring the expected benefits. The researchers, whose team included scientists in Brazil and Canada, propose an explanation: irisin has to be packed inside extracellular vesicles, tiny containers that carry proteins and other molecules between tissues.",
+   "zh": "這種蛋白質叫作鳶尾素（irisin）。肌肉在運動時會製造它，它也和預防阿茲海默症等神經疾病有關。然而，單純提高血液中的鳶尾素含量，似乎無法帶來預期的好處。這個包含巴西和加拿大科學家的研究團隊提出了解釋：鳶尾素必須包裝在細胞外囊泡裡，也就是在組織之間運送蛋白質和其他分子的微小容器。"
+  },
+  {
+   "en": "Most of the evidence comes from animals. When vesicles from animals that had exercised were given to older mice, the mice did better on memory tests. They also had more BDNF, a substance that supports connections between brain cells, in the front part of the brain. In animals used to study Alzheimer's, four injections of these vesicles prevented memory problems.",
+   "zh": "大部分證據來自動物。研究人員把運動過的動物體內的囊泡注入年老小鼠後，這些小鼠在記憶測驗中表現較好。牠們大腦前側的 BDNF 也增加了，這是一種支持腦細胞之間連結的物質。在用來研究阿茲海默症的動物身上，注射四次這種囊泡就防止了記憶問題。"
+  },
+  {
+   "en": "Further experiments showed how important the packaging is. When the team separated the vesicles from blood plasma, the protective effect disappeared, even though irisin was still present. The researchers also studied mice that could not make the molecule from which irisin is formed. Even after these mice had exercised, their vesicles brought no improvement in memory.",
+   "zh": "進一步的實驗顯示了這層包裝有多重要。研究團隊把囊泡從血漿中分離出來後，保護效果就消失了，即使鳶尾素仍然存在。研究人員也研究了無法製造鳶尾素前驅分子的小鼠。即使這些小鼠運動過，牠們的囊泡也沒有改善記憶。"
+  },
+  {
+   "en": "The scientists also found irisin inside vesicles in the fluid around the brain and spinal cord of 11 monkeys. Vesicles are able to cross the barrier that separates the blood from the brain, which may explain how irisin gets there.",
+   "zh": "科學家也在 11 隻猴子腦部和脊髓周圍的液體中，發現囊泡裡含有鳶尾素。囊泡能夠穿過隔開血液與大腦的屏障，這或許能解釋鳶尾素是如何到達那裡的。"
+  },
+  {
+   "en": "The evidence in people is far more limited. Fourteen young adults completed six weeks of high-intensity interval training. Afterward, the amount of irisin inside their vesicles had risen significantly, although the total number of vesicles had not changed. Participants with more of this irisin also tended to have more BDNF in their blood. However, the study did not directly measure their memory, so it does not show that the same process improves memory in humans.",
+   "zh": "在人體方面的證據就有限得多。十四名年輕成人完成了六週的高強度間歇訓練。之後，他們囊泡內的鳶尾素含量顯著上升，不過囊泡的總數並沒有改變。這種鳶尾素較多的受試者，血液中的 BDNF 往往也較多。然而，這項研究並沒有直接測量他們的記憶，因此無法證明同樣的過程能改善人類的記憶。"
+  },
+  {
+   "en": "Researchers can now test whether vesicles that carry irisin could one day reproduce some benefits of exercise for people who are unable to be active. Before that can happen, they will have to establish that the approach is both safe and effective in humans.",
+   "zh": "研究人員現在可以測試，攜帶鳶尾素的囊泡未來能否為無法活動的人重現運動的部分好處。在那之前，他們必須先確定這種做法對人類既安全又有效。"
+  }
+ ],
+ "cloze": "To: All Members\nFrom: Riverside Gym\nOur gym will offer a free six-week training program starting on January 18. Places are limited to 20 people, so early (5) is recommended. Members who have a medical condition should (6) their doctor before they sign up. Details are available at the front desk.",
+ "questions": [
+  {
+   "type": "vocab",
+   "q": "The results of the study ____ in a medical journal last month.",
+   "options": [
+    "have published",
+    "published",
+    "were published",
+    "are publishing"
+   ],
+   "answer": 2,
+   "explain": "研究結果「被發表」，且 last month 是過去，用過去被動式。",
+   "notes": [
+    "主動語態不合，現在完成式也不和 last month 連用。",
+    "結果是「被發表」，不能用主動語態。",
+    "were published 是過去被動式，正確。",
+    "主動語態不合，時態也不配 last month。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The trainer recommended that the class ____ moved to a larger room.",
+   "options": [
+    "be",
+    "is",
+    "was",
+    "being"
+   ],
+   "answer": 0,
+   "explain": "recommend that 後面的子句用原形動詞。",
+   "notes": [
+    "recommend that 後面用 (should) be moved，正確。",
+    "這裡正式用法不用 is。",
+    "這裡正式用法不用 was。",
+    "being 不能當子句的主要動詞。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The results were promising; ____, the number of participants was very small.",
+   "options": [
+    "therefore",
+    "similarly",
+    "for example",
+    "however"
+   ],
+   "answer": 3,
+   "explain": "結果有希望，但人數很少，前後轉折用 however。",
+   "notes": [
+    "therefore 表示「因此」，語意不合。",
+    "similarly 表示「同樣地」，語意不合。",
+    "for example 表示「例如」，語意不合。",
+    "however 表示「然而」，正確。"
+   ]
+  },
+  {
+   "type": "vocab",
+   "q": "The new treatment has proved highly ____ in early tests on animals.",
+   "options": [
+    "effect",
+    "effective",
+    "effectively",
+    "effectiveness"
+   ],
+   "answer": 1,
+   "explain": "prove 在這裡後面接形容詞，又被 highly 修飾。",
+   "notes": [
+    "effect 是名詞。",
+    "effective 是形容詞「有效的」，正確。",
+    "effectively 是副詞。",
+    "effectiveness 是名詞。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (5).",
+   "options": [
+    "registration",
+    "register",
+    "registered",
+    "registers"
+   ],
+   "answer": 0,
+   "explain": "early 修飾名詞，且動詞 is 是單數，用 registration。",
+   "notes": [
+    "early registration 表示「提早報名」，正確。",
+    "register 當名詞是「登記簿」，語意不合。",
+    "registered 不是名詞。",
+    "registers 是複數或動詞，和 is 不合。"
+   ]
+  },
+  {
+   "type": "cloze",
+   "q": "Choose the best word for blank (6).",
+   "options": [
+    "consult",
+    "discuss",
+    "speak",
+    "talk"
+   ],
+   "answer": 0,
+   "explain": "「諮詢醫師」用 consult，後面直接接受詞。",
+   "notes": [
+    "consult their doctor 表示「諮詢醫師」，正確。",
+    "discuss 後面接討論的事情，不接人。",
+    "speak 後面接人要加 to 或 with。",
+    "talk 後面接人要加 to 或 with。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is the main finding of the study?",
+   "options": [
+    "Older mice exercise more than young mice.",
+    "Irisin can be made only in the brain.",
+    "Irisin seems to need tiny containers to protect the brain.",
+    "Exercise reduces the number of vesicles."
+   ],
+   "answer": 2,
+   "explain": "第一、二段說明鳶尾素必須包在囊泡裡才有保護作用。",
+   "notes": [
+    "文章沒有這樣說。",
+    "第二段說是肌肉在運動時製造。",
+    "和第一、二段一致，正確。",
+    "第六段說囊泡總數沒有改變。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What happened when the vesicles were separated from the plasma?",
+   "options": [
+    "The irisin disappeared as well.",
+    "The protective effect was lost.",
+    "The mice ran faster.",
+    "The amount of BDNF doubled."
+   ],
+   "answer": 1,
+   "explain": "第四段說保護效果消失了。",
+   "notes": [
+    "第四段說鳶尾素仍然存在。",
+    "和第四段一致，正確。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What is stated about the 14 young adults?",
+   "options": [
+    "They completed six weeks of training.",
+    "They were given four injections.",
+    "They had Alzheimer's disease.",
+    "They did better on memory tests."
+   ],
+   "answer": 0,
+   "explain": "第六段說他們完成六週的訓練。",
+   "notes": [
+    "和第六段一致，正確。",
+    "注射是用在動物身上。",
+    "文章沒有這樣說。",
+    "第六段說研究沒有直接測量他們的記憶。"
+   ]
+  },
+  {
+   "type": "reading",
+   "q": "What must researchers do before the approach can be used in people?",
+   "options": [
+    "Find a larger group of monkeys",
+    "Build a new kind of gym",
+    "Stop the production of irisin",
+    "Show that it is safe and effective"
+   ],
+   "answer": 3,
+   "explain": "最後一段說必須確定它安全又有效。",
+   "notes": [
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "文章沒有這樣說。",
+    "和最後一段一致，正確。"
+   ]
+  }
+ ],
+ "senses": {
+  "exercise": "運動",
+  "far": "遠的（so far away 那麼遠）；……得多（far more limited 有限得多）",
+  "study": "研究",
+  "nature": "（Nature Aging）期刊名《自然—老化》",
+  "age": "（Nature Aging）老化",
+  "suggest": "顯示、指出",
+  "call": "叫作",
+  "condition": "疾病",
+  "raise": "提高",
+  "appear": "似乎",
+  "support": "支持",
+  "part": "部分、部位",
+  "present": "存在的",
+  "form": "形成",
+  "get": "到達（get there 到達那裡）",
+  "there": "那裡",
+  "complete": "完成",
+  "measure": "測量",
+  "approach": "方法、做法"
+ }
+}
